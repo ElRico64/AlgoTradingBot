@@ -17449,8 +17449,10 @@
    "market check: model 71.6% vs books 69.9% -> 70.3% (keeps 22% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-11-28T08:56:25+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "withdrawn",
+  "profit": null,
+  "withdrawn_at": "2026-11-28T21:45:00+00:00",
+  "note": "Withdrawn before start: probability 68.6% below 70%"
  },
  {
   "id": "confidence:2026-11-28:NBA-20261128-OKC-MIL-20:moneyline:away",
@@ -17524,6 +17526,44 @@
    "market check: model 80.7% vs books 81.8% -> 81.6% (keeps 19% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-11-28T08:56:34+00:00",
+  "status": "pending",
+  "profit": null
+ },
+ {
+  "id": "confidence:2026-11-28:NBA-20261128-BKN-CHA-18:moneyline:home",
+  "tier": "confidence",
+  "date": "2026-11-28",
+  "league": "NBA",
+  "game_id": "NBA-20261128-BKN-CHA-18",
+  "start": "2026-11-28T23:00:00",
+  "home": "CHA",
+  "away": "BKN",
+  "label": "CHA ML",
+  "market": "moneyline",
+  "side": "home",
+  "line": null,
+  "price": -263.0,
+  "p": 0.7032,
+  "lower": 0.7027,
+  "p_model": 0.7,
+  "upper": 0.7038,
+  "fair": 0.704,
+  "edge": -0.0008,
+  "ev": -0.0294,
+  "value_line": -229,
+  "stake": 0.0,
+  "reasons": [
+   "calibrated P(win)=70.3% \u2265 70%",
+   "80% credible band 70.3%\u201370.4% (lower \u2265 62%)",
+   "price -263 needs 72.5%; EV -2.9% per unit",
+   "no-vig market 70.4% \u2192 edge -0.1%",
+   "home-win components: kalman 74.3%, elo 79.5%, pattern 74.3%",
+   "adjustments: back_to_back +1.50, news_margin_mean +0.85, rest +0.61, travel +0.18",
+   "news: Moritz Wagner (BKN, out) P(plays)=5% impact\u22480.90\u00b10.32",
+   "news: Kon Knueppel (CHA, out, G) P(plays)=99% impact\u22480.36\u00b10.30",
+   "market check: model 70.0% vs books 70.4% -> 70.3% (keeps 20% of the model's disagreement, learned from graded games)"
+  ],
+  "published_at": "2026-11-28T21:45:02+00:00",
   "status": "pending",
   "profit": null
  }
