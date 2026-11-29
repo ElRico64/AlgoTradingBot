@@ -23483,5 +23483,115 @@ null,
 "spread": 1.5,
 "total": 6.5,
 "under_price": 124.0
+},
+"NHL-20261129-MIN-CHI-14": {
+"away_ml": -258.0,
+"away_spread_price": 110.0,
+"home_ml": 210.0,
+"home_spread_price": -130.0,
+"model": [
+[
+"moneyline",
+"home",
+null,
+0.2365,
+0.301
+],
+[
+"moneyline",
+"away",
+null,
+0.7635,
+0.699
+],
+[
+"spread",
+"home",
+1.5,
+0.5004,
+0.5445
+],
+[
+"spread",
+"away",
+1.5,
+0.4996,
+0.4555
+],
+[
+"total",
+"over",
+6.5,
+0.4938,
+0.4339
+],
+[
+"total",
+"under",
+6.5,
+0.5062,
+0.5661
+]
+],
+"over_price": 120.0,
+"source": "DraftKings",
+"spread": 1.5,
+"total": 6.5,
+"under_price": -142.0
+},
+"NHL-20261129-VAN-BOS-17": {
+"away_ml": 240.0,
+"away_spread_price": -102.0,
+"home_ml": -298.0,
+"home_spread_price": -118.0,
+"model": [
+[
+"moneyline",
+"home",
+null,
+0.7625,
+0.7273
+],
+[
+"moneyline",
+"away",
+null,
+0.2375,
+0.2727
+],
+[
+"spread",
+"home",
+-1.5,
+0.4759,
+0.5182
+],
+[
+"spread",
+"away",
+-1.5,
+0.5241,
+0.4818
+],
+[
+"total",
+"over",
+6.5,
+0.5084,
+0.4955
+],
+[
+"total",
+"under",
+6.5,
+0.4916,
+0.5045
+]
+],
+"over_price": -108.0,
+"source": "DraftKings",
+"spread": -1.5,
+"total": 6.5,
+"under_price": -112.0
 }
 }
