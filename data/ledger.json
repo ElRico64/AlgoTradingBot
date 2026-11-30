@@ -17622,8 +17622,12 @@
    "market check: model 76.3% vs books 72.7% -> 73.5% (keeps 21% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-11-29T08:49:34+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.3356,
+  "graded_at": "2026-11-30T02:57:11+00:00",
+  "final": "VAN 3 \u2013 BOS 4",
+  "close_price": -310.0,
+  "clv": 0.0074
  },
  {
   "id": "confidence:2026-11-29:NHL-20261129-MIN-CHI-14:moneyline:away",
@@ -17706,8 +17710,12 @@
    "market check: model 80.7% vs books 79.9% -> 80.0% (keeps 20% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-11-29T08:49:45+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.2212,
+  "graded_at": "2026-11-30T02:57:12+00:00",
+  "final": "NO 109 \u2013 POR 112",
+  "close_price": -518.0,
+  "clv": 0.0193
  },
  {
   "id": "confidence:2026-11-29:NBA-20261129-MIN-SAC-21:moneyline:away",
@@ -17982,8 +17990,12 @@
    "market check: model 69.0% vs books 74.6% -> 72.6% (keeps 37% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-11-29T08:50:00+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.3058,
+  "graded_at": "2026-11-30T02:57:16+00:00",
+  "final": "WSH 27 \u2013 ARI 17",
+  "close_price": -332.0,
+  "clv": 0.0027
  },
  {
   "id": "confidence:2026-11-29:NFL-20261129-LV-CLE-20:moneyline:home",
@@ -18061,7 +18073,10 @@
     "lo": 0.591,
     "hi": 0.7472,
     "fair": 0.6143,
-    "status": "pending"
+    "status": "won",
+    "profit": 0.5747,
+    "graded_at": "2026-11-30T02:57:18+00:00",
+    "final": "NE 35 \u2013 LAC 10"
    },
    {
     "league": "NFL",
@@ -18080,7 +18095,10 @@
     "lo": 0.5205,
     "hi": 0.7377,
     "fair": 0.5307,
-    "status": "pending"
+    "status": "lost",
+    "profit": -1.0,
+    "graded_at": "2026-11-30T02:57:18+00:00",
+    "final": "SEA 17 \u2013 SF 20"
    }
   ],
   "price": 185,
@@ -18100,9 +18118,10 @@
    "the sportsbooks' prices make it 33% likely; the model says 43%"
   ],
   "published_at": "2026-11-29T08:53:30+00:00",
-  "status": "pending",
-  "profit": null,
-  "p_now": 0.4323
+  "status": "lost",
+  "profit": -1.0,
+  "p_now": 0.4323,
+  "final": "NE ML won \u00b7 SEA ML lost"
  },
  {
   "id": "confidence:2026-11-29:NFL-20261129-NYG-IND-13:moneyline:away",
