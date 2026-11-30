@@ -692,6 +692,11 @@ def _read_engine(path: str) -> Optional[LeagueEngine]:
 PLAYER_LEAGUES = ("NBA", "NHL", "NFL")
 # box-score games needed before player values are used (the engine learns how much they matter)
 MIN_PLAYER_GAMES = {"NBA": 200, "NHL": 600, "NFL": 150}
+# leagues whose player values did not improve out-of-sample predictions: box scores keep
+# downloading so the test can be repeated, but injuries keep the league defaults
+ABSENCES_OFF = {
+    "NHL": "no out-of-sample gain on 1,778 games (Nov 30, 2026): goalies +0.0001, skaters -0.0019 log-loss",
+}
 
 
 def _player_rows(data_dir: str, league: str) -> list[dict]:
@@ -705,7 +710,7 @@ def league_absences(data_dir: str, league: str) -> dict:
     """Walk-forward absence cost of every past game in the box scores (empty without enough of them)."""
     from .models.player_value import absence_features
 
-    if league not in PLAYER_LEAGUES:
+    if league not in PLAYER_LEAGUES or league in ABSENCES_OFF:
         return {}
     try:
         rows = _player_rows(data_dir, league)
@@ -726,6 +731,8 @@ def impact_registry(data_dir: str, league: str, scale: float, base=None):
     from .models.player_value_nfl import COVERED_ROLES
     from .news.impact import PlayerImpactRegistry
 
+    if league in ABSENCES_OFF:
+        return base
     try:
         rows = _player_rows(data_dir, league)
         if not rows:
@@ -815,8 +822,10 @@ def _load_engine(league: str, data_dir: str, day: date, bootstrap_days: int,
         eng = _read_engine(os.path.join(cache_dir, name))
         if eng is not None:
             break
-    if eng is not None and len(lineup) > 1.5 * getattr(eng, "lineup_trained", 0) + 100:
-        eng = None  # many more box scores than it learned from: learn the absences on the whole history
+    trained = getattr(eng, "lineup_trained", 0) if eng is not None else 0
+    if eng is not None and (len(lineup) > 1.5 * trained + 100 or (trained and not lineup)):
+        # many more box scores than it learned from, or absences switched off: relearn the whole history
+        eng = None
     if eng is not None and eng.history:
         seen = {g.game_id for g in eng.history}
         last = eng.history[-1].start_time

@@ -357,3 +357,22 @@ def test_nhl_real_espn_columns_shootout_goals_are_not_shots():
     assert (sk["s"], sk["g"], sk["a"], sk["pm"], round(sk["toi"], 2)) == (4, 1, 1, -1, 20.82)
     (g,) = [r for r in rows if r["pos"] == "G"]
     assert (g["sa"], g["ga"], g["sv"]) == (32, 4, 28)
+
+
+def test_leagues_without_an_out_of_sample_gain_keep_their_defaults(tmp_path):
+    """NHL player values did not beat the engine without them on real games: the daily run neither
+    learns NHL absences nor prices NHL injuries from the table, though box scores keep coming."""
+    import csv
+    from sportsedge import daily
+    from sportsedge.props.boxscores import fields
+
+    rows = synth_nhl(days=150)
+    (tmp_path / "players").mkdir()
+    with open(tmp_path / "players" / "NHL.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields("NHL"))
+        w.writeheader()
+        w.writerows({k: ("" if r.get(k) is None else r.get(k, "")) for k in fields("NHL")} for r in rows)
+    assert "NHL" in daily.ABSENCES_OFF
+    assert daily.league_absences(str(tmp_path), "NHL") == {}
+    assert daily.impact_registry(str(tmp_path), "NHL", 1.0, None) is None
+    assert PV.absence_features(rows, league="NHL")  # the model itself still works for a re-test

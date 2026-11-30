@@ -144,10 +144,11 @@ fictional teams and players, so you can see it before anything is set up.
 
 ### NBA injuries and spreads
 
-* **Injuries are priced by who the player is** in the NBA, NHL and NFL.
-  NHL: skaters plus each team's starting goalie. NFL: starting quarterbacks,
-  running backs and receivers. Each player's value comes from box scores
-  (`docs/METHODOLOGY.md` §8e–8f). The
+* **Injuries are priced by who the player is** in the NBA and NFL (NFL:
+  starting quarterbacks, running backs and receivers). Each player's value
+  comes from box scores (`docs/METHODOLOGY.md` §8e–8f). The NHL version was
+  built and tested on real games but did not predict better, so NHL injuries
+  keep their defaults until a re-test shows a gain. The
   engine learns from its own misses how much an absence moves results. The
   injury report sets each player's chance of playing. Tonight's tables are in
   `data/players/<LEAGUE>_impacts.csv`.

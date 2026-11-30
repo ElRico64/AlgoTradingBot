@@ -619,7 +619,7 @@ The fix follows the NBA's (§8e): box scores give each player a value, the
 engine learns how much absences move results, and the injury report sets
 who plays.
 
-**NHL.**
+**NHL** (built and tested, then switched off; see the result below).
 * *Skaters:* the same regularised plus-minus as the NBA, on time on ice and
   goals. The box-score prior uses goals, assists, shots, +/-, blocks, hits,
   takeaways and giveaways per 60. Five skaters, 60 minutes.
@@ -682,10 +682,25 @@ On games with posted odds the market scored 0.6098.
   conservative prior says.
 * Kept on. The evidence is positive but thin, and the scale keeps learning.
 
-**NHL** first downloads read ESPN's "SOG" column (shootout goals) as shots,
-so every skater showed 0 shots. Keys now decide over labels, and the stored
-NHL box scores re-download under a new format version. The NHL test runs
-once 600 games are back.
+**NHL result: switched off** (November 30, 2026).
+* The first downloads read ESPN's "SOG" column (shootout goals) as shots.
+  Keys now decide over labels, and the box scores were downloaded again:
+  1,372 games, Dec 2025–Nov 2026.
+* Walk-forward on 1,778 scored games (stacker fitted on the earlier 40%):
+
+  | variant | stacked log-loss | gain (95% interval) | learned scale |
+  |---|---|---|---|
+  | without absences | 0.6881 | | |
+  | skaters and goalies | 0.6902 | −0.0021 | 0.35 |
+  | goalies only | 0.6880 | +0.0001 (−0.0030 to +0.0032) | 0.79 |
+  | skaters only | 0.6899 | −0.0019 (−0.0043 to +0.0006) | 0.27 |
+
+* Skater plus-minus from about 1,300 games is mostly noise. The goalies' save
+  percentage edge, shrunk as it must be, adds nothing the team ratings and
+  the market do not already have.
+* NHL injuries keep their defaults (skater 0.06 goals, goalie 0.25). Box
+  scores keep downloading, and the test will be repeated with a full second
+  season. `ABSENCES_OFF` in `daily.py` records the decision.
 
 ## 8d. Methods considered (November 2026)
 
