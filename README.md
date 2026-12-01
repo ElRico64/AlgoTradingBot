@@ -120,7 +120,7 @@ fictional teams and players, so you can see it before anything is set up.
 
 * **First run of the day:** downloads yesterday's results, retrains every
   model and caches them for the day.
-* **Each refresh after that** (10 a day on GitHub around game times, or
+* **Each refresh after that** (11 a day on GitHub, most in the hours before evening tip-offs, or
   every 30 minutes with `python run.py --watch` on your own computer):
   * pulls the scoreboard (upcoming, live and final games), fresh odds and
     fresh injury news. When the scoreboard has no moneyline for a game, it

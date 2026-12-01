@@ -376,3 +376,64 @@ def test_leagues_without_an_out_of_sample_gain_keep_their_defaults(tmp_path):
     assert daily.league_absences(str(tmp_path), "NHL") == {}
     assert daily.impact_registry(str(tmp_path), "NHL", 1.0, None) is None
     assert PV.absence_features(rows, league="NHL")  # the model itself still works for a re-test
+
+
+def _b2b_league(seed=5, blocks=40):
+    """Teams play two nights in a row, then rest two days. Star A-0 sits 60% of second nights and 5%
+    of other games; everyone else always plays."""
+    rng = np.random.default_rng(seed)
+    rows, start = [], datetime(2025, 10, 22, 23)
+    for b in range(blocks):
+        for night in (0, 1):
+            when = start + timedelta(days=4 * b + night)
+            for home, away in (("A", "B"), ("C", "D")) if night == 0 else (("B", "A"), ("D", "C")):
+                gid = f"NBA-{when:%Y%m%d}-{away}-{home}-19"
+                for t, o in ((home, away), (away, home)):
+                    for j in range(8):
+                        p = f"{t}-{j}"
+                        if p == "A-0" and rng.random() < (0.6 if night == 1 else 0.05):
+                            continue
+                        m = [36, 34, 32, 30, 28, 26, 26, 28][j]
+                        rows.append({"game_id": gid, "date": when.isoformat(), "team": t, "opp": o, "home": int(t == home),
+                                     "player_id": p, "player": f"Player {t} " + "abcdefgh"[j], "pos": "F", "min": float(m),
+                                     "pts": float(rng.poisson(m / 2)), "reb": 5.0, "ast": 3.0, "stl": 1.0, "blk": 0.0,
+                                     "tov": 1.0, "fg3m": 1.0})
+    return rows
+
+
+def test_back_to_back_rest_risk_is_learned_and_warns_on_picks():
+    from types import SimpleNamespace
+    from sportsedge import daily
+    from sportsedge.news.impact import PlayerImpactRegistry
+    from sportsedge.types import Game, NewsEvent
+
+    rows = _b2b_league()
+    risks = PV.rest_risks(rows)
+    star = risks["A-0"]
+    assert star["risk"] > 0.3 and star["b2b"][1] == 40 and star["b2b"][0] > 15
+    assert all(r["risk"] < 0.05 for p, r in risks.items() if p != "A-0")
+
+    reg = PlayerImpactRegistry()
+    reg.add("NBA", "Player A a", 8.0, 2.8)
+    reg.add("NBA", "Player A b", 1.0, 0.4)
+    tonight = Game("NBA-20251201-B-A-19", "NBA", datetime(2025, 12, 2, 0), "A", "B")
+    sched = SimpleNamespace(rest_days=lambda team, when: 1.0 if team == "A" else 3.0)  # A on a back-to-back
+    engine = SimpleNamespace(sched=sched)
+    orig = daily._player_rows
+    daily._player_rows = lambda d, lg: rows
+    try:
+        f, warns = daily.nba_rest_factors("unused", engine, [tonight], [], reg)
+        (fa,) = [x for x in f if x.player == "Player A a"]
+        assert abs(fa.play_prob - (1 - star["risk"])) < 1e-9 and fa.impact == 8.0 and "rest risk" in fa.label
+        assert "Confirm Player A a plays" in warns[tonight.game_id]["A"][0]
+        # once he is on the injury report, the report decides, not the rest model
+        listed = [NewsEvent("NBA", "A", "Player A a", "injury", "available")]
+        f2, w2 = daily.nba_rest_factors("unused", engine, [tonight], listed, reg)
+        assert not [x for x in f2 if x.player == "Player A a"] and not w2
+    finally:
+        daily._player_rows = orig
+    ledger = [{"league": "NBA", "status": "pending", "game_id": tonight.game_id, "home": "A", "away": "B", "side": "home"},
+              {"league": "NBA", "status": "pending", "game_id": tonight.game_id, "home": "A", "away": "B", "side": "away",
+               "warn": ["stale"]}]
+    daily.attach_warnings(ledger, "NBA", warns, {tonight.game_id})
+    assert ledger[0]["warn"] == warns[tonight.game_id]["A"] and "warn" not in ledger[1]

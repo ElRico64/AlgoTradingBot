@@ -408,3 +408,53 @@ def player_impacts(rows: list[dict], scale: float = 1.0, as_of: Optional[datetim
                                 "impact": round(c, 3), "impact_sd": round(max(spec.sd_floor, 0.4 * c), 3),
                                 "value_per48": round(gk.gsaa(u), 4), "minutes": 60.0, "role": "G"})
     return sorted(out, key=lambda x: -x["impact"])
+
+
+# ------------------------------------------------------------------ back-to-back rest (NBA)
+REST_K = 20.0  # pseudo-games at the league rate: walk-forward on real games, 5 / 10 / 20 gave Brier skill +0.7 / +1.3 / +1.6%
+
+
+def rest_risks(rows: list[dict], k: float = REST_K) -> dict:
+    """Second night of a back-to-back: each current regular's extra chance of sitting, from box scores.
+
+        p_b2b   = (sat on 2nd nights + k * league rate) / (2nd nights + k)
+        p_other = (sat other games  + k * league rate) / (other games + k)
+        risk    = max(0, p_b2b - p_other)
+
+    The usual absence rate (injuries) mostly reaches the injury report in time; the extra on second
+    nights is largely rest decided on game day, after the board may have last updated. Regulars:
+    24+ expected minutes and 40%+ of recent games. Returns {player_id: {...}}."""
+    games = build_games(rows)
+    names = {r["player_id"]: r["player"] for r in rows}
+    mt = MinutesTracker()
+    last: dict = {}
+    cnt: dict = defaultdict(lambda: [0, 0, 0, 0])   # 2nd nights, sat; other games, sat
+    lg = [0, 0, 0, 0]
+
+    def regulars(team):
+        # 40%: a star who rests a lot still counts (his own rests pull his recent share down)
+        return {p: m for p, m in mt.roster(team).items() if mt.played_share.get(p, 0.0) >= 0.4 and m >= 24}
+    for g in games:
+        for t in (g.home, g.away):
+            prev = last.get(t)
+            j = 0 if prev is not None and (g.when.date() - prev.date()).days == 1 else 2
+            for p in regulars(t):
+                sat = p not in g.minutes[t]
+                cnt[p][j] += 1
+                cnt[p][j + 1] += sat
+                lg[j] += 1
+                lg[j + 1] += sat
+            last[t] = g.when
+        mt.update(g, names)
+    if not lg[0] or not lg[2]:
+        return {}
+    rb, ro = lg[1] / lg[0], lg[3] / lg[2]
+    out = {}
+    for team in set(mt.team.values()):
+        for p in regulars(team):
+            c = cnt[p]
+            pb = (c[1] + k * rb) / (c[0] + k)
+            po = (c[3] + k * ro) / (c[2] + k)
+            out[p] = {"team": team, "player": mt.name.get(p, names.get(p, p)), "risk": max(0.0, pb - po),
+                      "b2b": (c[1], c[0]), "other": (c[3], c[2])}
+    return out

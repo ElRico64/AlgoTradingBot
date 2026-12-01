@@ -896,6 +896,63 @@ losses than in wins (33% vs 32%). The difference was who: Tatum and White
 (BOS), Holmgren and Jalen Williams (OKC), Sengun (HOU), Irving (DAL). All
 were priced at the flat 0.8 points. This led to §8e.
 
+## 9d. A late scratch: San Antonio at Milwaukee, November 30, 2026
+
+* **The pick.** "SA ML" was published at 09:55 UTC (about 5 am ET) at 86.4%,
+  with the books at −710 (85.6% no-vig). The only injury listed was Myles
+  Turner (MIL, out). It was the Spurs' second night of a back-to-back.
+* **The update gap.** The last update before tip-off ran at 17:29 UTC (12:29
+  pm ET). Victor Wembanyama was not on the injury report then, and the books
+  still had San Antonio at −700. GitHub skipped every scheduled evening slot
+  after that.
+* **The result.** Wembanyama did not play. Milwaukee won 132–125.
+* **What the model would have done.** It values Wembanyama at about 8.3
+  points, the most in the league (§8e). Once he was listed out, the next
+  update would have dropped San Antonio well under 70% and withdrawn the
+  pick.
+
+**What changed:**
+1. **Back-to-back rest risk** (`player_value.rest_risks`). On the second
+   night of a back-to-back, regulars sit more often: 13–16% of second nights
+   vs 10–15% of other games, and much more for some players.
+
+   | player | sat on 2nd nights | sat in other games |
+   |---|---|---|
+   | Embiid | 11 of 15 | 13 of 40 |
+   | LeBron James | 10 of 31 | 16 of 134 |
+   | Wembanyama | 8 of 33 | 13 of 108 |
+
+   Each regular's extra rest chance is p_b2b − p_other, both shrunk to the
+   league rate with 20 pseudo-games. A regular has 24+ expected minutes and
+   played 40%+ of recent games; a star who rests a lot still counts.
+
+   Walk-forward on 2,874 second-night player-games (earlier games only):
+
+   | said | sat |
+   |---|---|
+   | 15.4% | 16.6% |
+   | 24.2% | 26.8% |
+   | 34.5% | 30.5% |
+
+   Brier skill over the league rate: +2.8%. Pseudo-game counts of 5 and 10
+   gave less.
+
+   On a second night, every regular not on the injury report becomes an
+   availability factor with that chance of sitting and his data-priced
+   value. A pick on his team carries a warning when a star (3+ points) has
+   a 5%+ risk: "Confirm Wembanyama plays …". The bettor can check the lineup
+   before betting; the board cannot react between updates.
+2. **"Last re-checked" note.** Within 4 hours of tip-off, a pick card shows
+   when the board last updated if it was over 2 hours ago.
+3. **More evening updates.** Eleven slots a day, at odd minutes (:07, :37),
+   which GitHub delays less than :15/:45. Most now sit between 3 pm and 11 pm
+   ET, when injury and rest news lands. Before the change only about one slot
+   in three ran on time.
+
+The model cannot see news that breaks after its last update. A bettor
+checking the lineup in the last hour is the final safeguard, and the board
+now says so.
+
 ## 10. Known limitations
 
 * Default coefficients (rest, travel, weather, key numbers, status priors)

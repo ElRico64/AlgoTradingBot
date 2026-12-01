@@ -160,6 +160,7 @@ details.why ul { margin: 0; padding-left: 18px; color: var(--ink-2); font-size: 
 .pcard.parlay .pc-pick .m { white-space: normal; }
 .pcard.parlay::before { background: linear-gradient(90deg, var(--gold), var(--accent)); }
 .note-line { font-size: 12.5px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 8px; }
+.note-line.warn { color: var(--ink); font-weight: 600; }
 .empty { background: var(--surface); border: 1px dashed var(--line); border-radius: 16px; padding: 22px; color: var(--ink-2); display: grid; gap: 6px; }
 .empty b { font-family: var(--display); font-size: 22px; color: var(--ink); }
 
@@ -513,6 +514,8 @@ footer p { margin: 0; max-width: 92ch; }
       '<div class="pc-main"><div class="pc-pick"><div style="min-width:0"><div class="l">' + esc(e.label) + '</div><div class="m">Pays ' + Number(e.decimal).toFixed(2) + "x your stake · model band " + pct(e.lower, 0) + "–" + pct(e.upper, 0) + "</div></div></div>" + ring(e.p, 64) + "</div>" +
       '<div class="legs">' + legs + "</div>" +
       '<div class="pc-row"><div class="kv"><div class="k">Payout</div><div class="v mono">' + (S.fmt === "dec" ? Number(e.decimal).toFixed(2) : odds(e.price)) + '</div></div><div class="kv"><div class="k">Books say</div><div class="v">' + (e.fair == null ? "—" : pct(e.fair, 0)) + '</div></div><div class="kv"><div class="k">Value</div><div class="v ' + (e.ev > 0 ? "good" : "") + '">' + sgnPct(e.ev) + "</div></div></div>" +
+      (st === "pending" && e.warn ? e.warn.map(function (w) { return '<div class="note-line warn">⚠ ' + esc(w) + "</div>"; }).join("") : "") +
+      (st === "pending" && g.state === "pre" ? staleNote(e) : "") +
       (e.note ? '<div class="note-line">' + esc(e.note) + "</div>" : "") + why + "</article>";
   }
   var STAT = { pts: "PTS", reb: "REB", ast: "AST", fg3m: "3PM" };
@@ -574,6 +577,12 @@ footer p { margin: 0; max-width: 92ch; }
     }
     $("picks").innerHTML = '<div class="pick-grid">' + list.map(pickCard).join("") + "</div>";
   }
+  function staleNote(e) {
+    // the board cannot react to news that breaks after its last update: say so close to tip-off
+    var upd = new Date(DATA.generated_at).getTime(), now = Date.now(), tip = new Date(e.start).getTime();
+    if (!(upd && tip) || tip - now > 4 * 3600e3 || now - upd < 2 * 3600e3) return "";
+    return '<div class="note-line">Last re-checked ' + ago(DATA.generated_at) + ". Injury and rest news since then is not in this pick: check the lineup before betting.</div>";
+  }
   function pickCard(e) {
     var g = gameById(e.game_id, e.league) || { home: { abbr: e.home, name: e.home, color: "#394455" }, away: { abbr: e.away, name: e.away, color: "#394455" }, state: "pre" };
     var m = marketFor(e);
@@ -594,6 +603,8 @@ footer p { margin: 0; max-width: 92ch; }
       '<div class="pc-row"><div class="kv"><div class="k">Price</div><div class="v mono">' + odds(e.price) + '</div></div><div class="kv"><div class="k">Worth it at</div><div class="v mono ' + (e.price != null ? (ok ? "good" : "bad") : "") + '">' + odds(e.value_line) + '</div></div>' +
       ((e.tier || "value") === "value" ? '<div class="kv"><div class="k">Stake</div><div class="v">' + (e.stake < 0.001 ? "&lt;0.1%" : pct(e.stake, 1)) + "</div></div>" : '<div class="kv"><div class="k">Value</div><div class="v ' + (e.ev != null && e.ev > 0 ? "good" : "") + '">' + (e.ev == null ? "—" : sgnPct(e.ev)) + "</div></div>") + "</div>" +
       (e.price != null && !ok && (e.tier || "value") === "confidence" ? '<div class="note-line">At ' + odds(e.price) + " this favourite is priced above its value. Wait for " + odds(e.value_line) + " or better, or skip it.</div>" : "") +
+      (st === "pending" && e.warn ? e.warn.map(function (w) { return '<div class="note-line warn">⚠ ' + esc(w) + "</div>"; }).join("") : "") +
+      (st === "pending" && g.state === "pre" ? staleNote(e) : "") +
       (e.note ? '<div class="note-line">' + esc(e.note) + "</div>" : "") +
       (nowPrice != null && e.price != null && Math.round(nowPrice) !== Math.round(e.price) && g.state === "pre" ? '<div class="note-line">Price now ' + odds(nowPrice) + " (published at " + odds(e.price) + ").</div>" : "") + why + "</article>";
   }

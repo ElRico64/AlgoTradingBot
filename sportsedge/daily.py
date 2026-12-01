@@ -762,6 +762,63 @@ def nba_impact_registry(data_dir: str, scale: float, base=None):
     return impact_registry(data_dir, "NBA", scale, base)
 
 
+REST_MIN_RISK = 0.03     # extra chance of sitting before a rest factor is added
+WARN_MIN_RISK = 0.05     # ... and before a pick on his team carries a warning
+WARN_MIN_IMPACT = 3.0    # points: stars only
+
+
+def nba_rest_factors(data_dir: str, engine, games: list, events: list, reg) -> tuple[list, dict]:
+    """Second night of a back-to-back: regulars not on the injury report get an availability factor
+    with their data-learned extra chance of resting (models/player_value.rest_risks), and a pick on
+    their team carries a warning when a star is at risk. Rest is often decided on game day, after
+    the board's last update before tip-off. Returns (factors, {game_id: {team: [warnings]}})."""
+    from .models.player_value import rest_risks
+    from .news.impact import AvailabilityFactor, _key
+
+    if reg is None or not games:
+        return [], {}
+    try:
+        risks = rest_risks(_player_rows(data_dir, "NBA"))
+    except Exception as e:
+        log.warning("NBA rest risks unavailable: %s", e)
+        return [], {}
+    listed = {(ev.team, _key(ev.player)) for ev in events if ev.player}
+    factors, warns = [], {}
+    for g in games:
+        for team in (g.home, g.away):
+            rd = engine.sched.rest_days(team, g.start_time)
+            if rd is None or rd >= 1.5:
+                continue
+            for x in risks.values():
+                imp = reg.get("NBA", x["player"])
+                if x["team"] != team or x["risk"] < REST_MIN_RISK or imp is None or (team, _key(x["player"])) in listed:
+                    continue
+                (sb, nb), (so, no) = x["b2b"], x["other"]
+                factors.append(AvailabilityFactor(
+                    team=team, player=x["player"], play_prob=1.0 - x["risk"], impact=imp[0], impact_sd=imp[1],
+                    defensive=False,
+                    label=f"{x['player']} ({team}, back-to-back) rest risk {x['risk']:.0%}: sat {sb} of {nb} "
+                          f"second nights vs {so} of {no} other games; impact≈{imp[0]:.2f}"))
+                if x["risk"] >= WARN_MIN_RISK and imp[0] >= WARN_MIN_IMPACT:
+                    warns.setdefault(g.game_id, {}).setdefault(team, []).append(
+                        f"Confirm {x['player']} plays: second night of a back-to-back, and he sat {sb} of {nb} "
+                        f"of those (vs {so} of {no} other games). Rest is often announced shortly before tip-off.")
+    return factors, warns
+
+
+def attach_warnings(ledger: list[dict], league: str, warns: dict, upcoming_ids: set) -> None:
+    """Pending picks on a team with a star at rest risk carry the warning (refreshed every update)."""
+    for e in ledger:
+        if e.get("league") != league or e.get("status") != "pending" or e["game_id"] not in upcoming_ids:
+            continue
+        team = e.get("home") if e.get("side") == "home" else e.get("away") if e.get("side") == "away" else None
+        w = (warns.get(e["game_id"]) or {}).get(team) if team else None
+        if w:
+            e["warn"] = w
+        else:
+            e.pop("warn", None)
+
+
 def update_player_boxscores(data_dir: str, day: date, leagues) -> dict:
     """NHL and NFL box scores (NBA's come with the props step), newest first, time-budgeted.
     Never fails the update."""
@@ -893,6 +950,11 @@ def run_league(league: str, data_dir: str, day: date, policy: PickPolicy, ledger
         if league in PLAYER_LEAGUES:
             reg = impact_registry(data_dir, league, engine.lineup_scale, reg)
         factors = build_factors(events, get_config(league), datetime.now(timezone.utc), reg)
+    warns: dict = {}
+    if league == "NBA" and upcoming:
+        rest, warns = nba_rest_factors(data_dir, engine, [g for g in upcoming if game_day(g) <= day.isoformat()],
+                                       events, reg)
+        factors = list(factors) + rest
     board_path = os.path.join(data_dir, ".cache", f"board-{league}.json")
     previous = {}
     if os.path.exists(board_path):
@@ -901,6 +963,7 @@ def run_league(league: str, data_dir: str, day: date, policy: PickPolicy, ledger
         previous = {g["id"]: g for g in saved.get("games", [])}
     run = predict_games(engine, games, odds_map, events, factors, policy, day.isoformat(), ledger,
                         previous=previous, shares=shares)
+    attach_warnings(ledger, league, warns, {g.game_id for g in upcoming})
     run.finals = finals
     if odds_map:
         run.odds_source = "the-odds-api"
