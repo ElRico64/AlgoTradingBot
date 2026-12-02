@@ -41,6 +41,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write   # a run may start the next one (see the `next` job)
 
 concurrency:
   group: daily-picks
@@ -143,3 +144,26 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # GitHub starts only about four scheduled runs a day, roughly six hours apart, whatever the
+  # schedule says, and often none in the US evening, when late injury and rest news lands. So a run
+  # in the afternoon or evening (US) starts the next one itself: about every 30 minutes from 20:00
+  # to 04:00 UTC (3 pm to 11 pm ET), every 2 hours from 12:00 to 20:00 UTC, and none overnight,
+  # when the schedule restarts the chain the next day. Free on public repositories.
+  next:
+    needs: [refresh, pages]
+    if: ${{ always() }}   # runs come only from the schedule (default branch) or a dispatch to it
+    runs-on: ubuntu-latest
+    timeout-minutes: 140
+    steps:
+      - name: Wait, then start the next refresh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          h=$((10#$(date -u +%H)))
+          if [ "$h" -ge 20 ] || [ "$h" -lt 4 ]; then wait=25
+          elif [ "$h" -ge 12 ]; then wait=110
+          else echo "No games now: the schedule starts the next refresh."; exit 0; fi
+          sleep $((wait * 60))
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/daily-picks.yml/dispatches" \
+            -f ref="${{ github.ref_name }}"

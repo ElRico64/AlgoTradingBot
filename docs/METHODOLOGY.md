@@ -997,10 +997,18 @@ were priced at the flat 0.8 points. This led to §8e.
    before betting; the board cannot react between updates.
 2. **"Last re-checked" note.** Within 4 hours of tip-off, a pick card shows
    when the board last updated if it was over 2 hours ago.
-3. **More evening updates.** Eleven slots a day, at odd minutes (:07, :37),
-   which GitHub delays less than :15/:45. Most now sit between 3 pm and 11 pm
-   ET, when injury and rest news lands. Before the change only about one slot
-   in three ran on time.
+3. **Evening updates that actually run.** GitHub's scheduler started about
+   four runs a day, roughly six hours apart, whatever the schedule listed:
+   10 slots, 3–5 runs, Nov 16–Dec 1. The evening run was often missing,
+   including Nov 30 and Dec 1. Adding slots does not change that. So each
+   afternoon or evening run starts the next one itself (workflow dispatch,
+   allowed from the workflow's own token):
+   * about every 30 minutes from 20:00 to 04:00 UTC (3 pm to 11 pm ET);
+   * every 2 hours from 12:00 to 20:00 UTC;
+   * none overnight. The next day's first scheduled run restarts the chain.
+
+   It is free on public repositories. The schedule's eleven slots (odd
+   minutes) remain as the starter.
 
 The model cannot see news that breaks after its last update. A bettor
 checking the lineup in the last hour is the final safeguard, and the board
