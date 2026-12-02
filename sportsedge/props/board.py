@@ -33,7 +33,7 @@ PROP_POLICY = ParlayPolicy(min_decimal=2.0, min_probability=0.65, min_ev=0.0, mi
 MIN_ROWS = 3000          # box-score rows before the model projects anything
 MIN_MINUTES = 20.0       # projected minutes for a leg
 MIN_PLAYER_GAMES = 15    # games in the data before a player can be a leg (thin records disagree with books out of ignorance)
-MODEL_VERSION = 3        # bump when PropModel's fitted fields change
+MODEL_VERSION = 4        # bump when PropModel's fitted fields change
 MAX_DISAGREEMENT = 0.20  # model vs books gap beyond which a price is treated as a data problem, not an edge
 INJURED = ("out", "doubtful", "questionable", "ir", "suspended")
 
@@ -140,6 +140,24 @@ def _injured(news: list[dict]) -> set:
     return {norm_name(n.get("player") or "") for n in news if (n.get("status") or "") in INJURED and n.get("player")}
 
 
+def _absences(model: PropModel, news: list[dict], teams: set) -> dict:
+    """team -> {player_id: chance he sits}, from tonight's injury report (league play probabilities)."""
+    from ..config import get_config
+
+    q = get_config("NBA").status_play_prob
+    by_name = {(norm_name(p.name), p.team): pid for pid, p in model.players.items() if p.team in teams}
+    out: dict = {}
+    for n in news:
+        st, team = (n.get("status") or "").lower(), n.get("team")
+        if not n.get("player") or team not in teams:
+            continue
+        pid = by_name.get((norm_name(n["player"]), team))
+        sit = 1.0 - q.get(st, q.get("unknown", 0.85))
+        if pid is not None and sit > 0.02:
+            out.setdefault(team, {})[pid] = sit
+    return out
+
+
 def _player_index(model: PropModel, day: date) -> dict:
     """(normalized name, team) -> player id, for players active in the last 20 days."""
     idx = {}
@@ -153,6 +171,7 @@ def _player_index(model: PropModel, day: date) -> dict:
 def build_legs(model: PropModel, games: list[dict], priced: dict, news: list[dict], share: float,
                day: date, learn: dict) -> list[dict]:
     idx, hurt, legs = _player_index(model, day), _injured(news), []
+    absences = _absences(model, news, {t for g in games for t in (g["home"]["abbr"], g["away"]["abbr"])})
     active = {(pid, t) for (_, t), pid in idx.items()}
     for g in games:
         home, away = g["home"]["abbr"], g["away"]["abbr"]
@@ -172,10 +191,11 @@ def build_legs(model: PropModel, games: list[dict], priced: dict, news: list[dic
             if (pl.min_ewma or 0) < MIN_MINUTES or pl.games < MIN_PLAYER_GAMES:
                 continue
             opp = away if pl.team == home else home
-            mu = model.mean(pid, pr["stat"], opp)
+            absent = absences.get(pl.team)
+            mu = model.mean(pid, pr["stat"], opp, absent=absent)
             if mu is None:
                 continue
-            p_over = model.p_over(pr["stat"], mu, pr["line"])
+            p_over = model.p_over(pr["stat"], mu, pr["line"], model.expected_minutes(pid, absent))
             learn[f"{g['id']}|{pid}|{pr['stat']}|{pr['line']}"] = [g["id"], pid, pr["stat"], pr["line"],
                                                                     round(p_over, 4), round(pr["fair"], 4)]
             for side in ("over", "under"):
@@ -253,7 +273,7 @@ def espn_orientation(data_dir: str, model: PropModel, pairs_today: dict, rows: l
             if mu is None:
                 continue
             xs.append(_logit(q1(pr)))
-            ms.append(_logit(model.p_over(pr["stat"], mu, pr["line"])))
+            ms.append(_logit(model.p_over(pr["stat"], mu, pr["line"], p.min_ewma)))
     r_model = float(np.corrcoef(xs, ms)[0, 1]) if len(xs) >= 30 and np.std(xs) > 0 and np.std(ms) > 0 else None
     by_game: dict = {}
     for r in rows:
@@ -299,6 +319,7 @@ def espn_orientation(data_dir: str, model: PropModel, pairs_today: dict, rows: l
 
 def projections(model: PropModel, games: list[dict], news: list[dict], day: date, top: int = 15) -> list[dict]:
     hurt, cutoff, out = _injured(news), datetime.combine(day, datetime.min.time()) - timedelta(days=20), []
+    absences = _absences(model, news, {t for g in games for t in (g["home"]["abbr"], g["away"]["abbr"])})
     for g in games:
         home, away = g["home"]["abbr"], g["away"]["abbr"]
         for pid, p in model.players.items():
@@ -307,11 +328,12 @@ def projections(model: PropModel, games: list[dict], news: list[dict], day: date
             if norm_name(p.name) in hurt:
                 continue
             opp = away if p.team == home else home
-            proj = {s: model.mean(pid, s, opp) for s in PROP_STATS}
+            absent = absences.get(p.team)
+            proj = {s: model.mean(pid, s, opp, absent=absent) for s in PROP_STATS}
             if any(v is None for v in proj.values()):
                 continue
             out.append({"player": p.name, "team": p.team, "opp": opp, "game_id": g["id"], "start": g["start"],
-                        "min": round(p.min_ewma, 1), **{s: round(v, 1) for s, v in proj.items()}})
+                        "min": round(model.expected_minutes(pid, absent), 1), **{s: round(v, 1) for s, v in proj.items()}})
     out.sort(key=lambda r: -r["pts"])
     return out[:top]
 

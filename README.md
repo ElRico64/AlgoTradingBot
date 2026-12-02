@@ -161,7 +161,9 @@ fictional teams and players, so you can see it before anything is set up.
 
 The **Player props** tab (NBA) shows tonight's player projections (minutes,
 points, rebounds, assists, threes) and props parlays that pay at least 2x
-with a 65%+ chance. Player box scores download automatically from ESPN; the
+with a 65%+ chance. Projections rise for teammates of players on tonight's
+injury report (how much is learned from past games), and the chances allow
+for a player's minutes being cut short. Player box scores download automatically from ESPN; the
 first two seasons fill in over the first few days.
 
 Prop *prices* come free from ESPN's listings, once the board has confirmed

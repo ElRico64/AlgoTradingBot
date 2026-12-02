@@ -475,6 +475,59 @@ overconfident: calibration slopes were 0.5–0.85, because the estimated rates
 are themselves uncertain. After calibration, every bucket matched within
 sampling error.
 
+**Refinements (December 2, 2026).** Both were tested on the latest 20% of
+61,230 real player-games, which the model never saw.
+
+1. **Teammates out.** When a regular sits, the others pick up his minutes
+   and his share of the team's production:
+
+       mu' = mu × (1 + a_s·f_m) × (1 + b_s·u_s)
+
+   * f_m = (minutes of regulars out) / (minutes of regulars playing), capped
+     at 0.6.
+   * u_s = the share of the team's expected production of stat s that is
+     out.
+   * Each absence is weighted by share^6, where share is how often he has
+     played lately. A teammate out for weeks is already in the others'
+     recent minutes and rates; only fresh absences count. Powers 1, 3, 6 and
+     12 were tried, and 6 was best on every stat.
+   * a_s and b_s are learned walk-forward by a decayed ridge regression on
+     the model's own misses, after each day's predictions. The prior is
+     (0.5, 0.5), worth 300 player-games.
+   * On real games the minutes term is small (0–0.28) and the usage term
+     large (0.9–1.5): teammates of a missing star mostly shoot more rather
+     than play much more. Example: with Wembanyama out, each Spur's points
+     projection rises about 13%.
+   * Live, tonight's injury report gives each teammate's chance of sitting,
+     using the league's status probabilities.
+2. **Minutes uncertainty.** Blowouts, foul trouble and early exits make the
+   low end fatter than a single count distribution allows:
+
+       X | minutes ~ NegBin(mu × r, φ_c),   r ~ quantiles of actual/expected minutes
+
+   * r uses 11 quantiles per expected-minutes bucket (<20, 20–28, 28–34,
+     34+), from the training games. For stars, r runs 0.67 to 1.15.
+   * φ_c (dispersion given minutes) is fitted by maximum likelihood on the
+     mixture.
+   * The beta and isotonic calibration sits on top as before.
+
+| holdout | points | rebounds | assists | threes |
+|---|---|---|---|---|
+| log-loss, main line: before | 0.6864 | 0.6782 | 0.6801 | 0.6200 |
+| log-loss, main line: after | 0.6850 | 0.6748 | 0.6785 | 0.6196 |
+| log-loss, all lines: before | 0.5269 | 0.5017 | 0.5017 | 0.4576 |
+| log-loss, all lines: after | 0.5186 | 0.4984 | 0.4999 | 0.4561 |
+| count NLL: before | 3.112 | 2.184 | 1.780 | 1.346 |
+| count NLL: after | 3.071 | 2.163 | 1.771 | 1.341 |
+| mean abs. error: before | 4.662 | 1.873 | 1.361 | 0.933 |
+| mean abs. error: after | 4.646 | 1.869 | 1.359 | 0.931 |
+| 60%+ calls, worst gap: before | 7.4 | 0.2 | 0.6 | 0.8 |
+| 60%+ calls, worst gap: after | 1.2 | 1.7 | 1.0 | 2.2 |
+
+"All lines" covers the five lines around each player's average, where most
+ESPN prices are. Points pass the health gate again: their 90%+ calls had
+been hitting 83%.
+
 **Prices.** Prices are never invented.
 * **ESPN** (free, no key) lists player props from its sportsbook partner,
   confirmed on a live run: 1,190 props for one game. ESPN's player ids are

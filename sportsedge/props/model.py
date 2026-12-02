@@ -50,6 +50,16 @@ K_OPP = 4000.0        # pseudo player-minutes at the league rate
 MIN_GAMES = 5         # games played before a player gets projections
 MIN_CAL_ROWS = 2000   # out-of-sample rows per stat before it can be published
 DRIFT_HALF_LIFE = 750.0   # player-games: how fast the model corrects its own recent level error (~4 days)
+# teammates out: their minutes and their share of the team's production go to the others
+CTX_PRIOR = (0.5, 0.5)    # prior (minutes, usage) coefficients before the data speaks
+CTX_PRIOR_ROWS = 300.0    # prior strength, in typical player-games
+CTX_HALF_LIFE = 6000.0    # player-games
+CTX_MAX_FREED = 0.6       # cap on freed minutes / present minutes (whole lineups out are rare and odd)
+REG_SHARE = 0.5           # a regular plays in at least half of his team's recent games ...
+REG_MINUTES = 12.0        # ... for at least 12 expected minutes
+MIN_BUCKETS = (0.0, 20.0, 28.0, 34.0, 1e9)   # expected minutes: bench, rotation, starter, star
+MIN_NODES = 11            # quantiles of actual / expected minutes per bucket
+CTX_SHARE_POWER = 6.0     # absence weight = (share of recent games he played) ** power; 1, 3, 6, 12 tried: 6 best on every stat
 
 
 def _group(pos: str) -> str:
@@ -68,6 +78,7 @@ class _Player:
     games: int = 0
     last: Optional[datetime] = None
     name: str = ""
+    share: float = 1.0      # EW share of his team's games he played
 
 
 @dataclass
@@ -85,6 +96,10 @@ class PropModel:
     oos: dict = field(default_factory=lambda: defaultdict(list))          # stat -> [(mu, line, actual)]
     reliability: dict = field(default_factory=dict)
     drift_state: dict = field(default_factory=dict)  # stat -> [EW sum actual, EW sum projected, EW rows]
+    ctx_state: dict = field(default_factory=dict)    # stat -> [XtX (2x2), Xty (2), rows]: absence coefficients
+    oos_min: dict = field(default_factory=lambda: defaultdict(list))  # stat -> [(expected min, actual min)]
+    min_nodes: dict = field(default_factory=dict)    # minutes bucket -> quantiles of actual / expected minutes
+    phi_c: dict = field(default_factory=dict)        # stat -> count dispersion given the minutes played
     n_games: int = 0
 
     # ------------------------------------------------------------ helpers
@@ -126,9 +141,86 @@ class PropModel:
         st[1] = st[1] * d + projected
         st[2] = st[2] * d + 1.0
 
-    def mean(self, pid: str, s: str, opp: str, minutes: Optional[float] = None) -> Optional[float]:
+    def mean(self, pid: str, s: str, opp: str, minutes: Optional[float] = None,
+             absent: Optional[dict] = None) -> Optional[float]:
+        """Projected stat. `absent`: {teammate_id: chance he sits} from the injury report; his minutes
+        and his share of the team's production go to the others (coefficients learned from data)."""
         mu = self._raw_mean(pid, s, opp, minutes)
-        return None if mu is None else max(0.05, mu * self.drift(s))
+        if mu is None:
+            return None
+        if absent:
+            p = self.players[pid]
+            ctx = self.context(p.team, absent=absent)
+            mu *= self.ctx_factor(s, ctx.get("f_m", 0.0), ctx.get("u", {}).get(s, 0.0))
+        return max(0.05, mu * self.drift(s))
+
+    def expected_minutes(self, pid: str, absent: Optional[dict] = None) -> Optional[float]:
+        """Expected minutes, raised when teammates are out (learned minutes coefficient)."""
+        p = self.players.get(pid)
+        if p is None or p.min_ewma is None:
+            return None
+        if not absent:
+            return p.min_ewma
+        f_m = self.context(p.team, absent=absent).get("f_m", 0.0)
+        a = float(np.mean([self.ctx_coef(s)[0] for s in PROP_STATS]))
+        return p.min_ewma * (1.0 + a * f_m)
+
+    # ------------------------------------------------------------ teammates out
+    def regulars(self, team: str) -> dict:
+        """Current regulars of `team`: {player_id: expected minutes}."""
+        return {pid: p.min_ewma for pid, p in self.players.items()
+                if p.team == team and p.games >= MIN_GAMES and p.min_ewma is not None
+                and p.min_ewma >= REG_MINUTES and getattr(p, "share", 1.0) >= REG_SHARE}
+
+    def _rate(self, p: _Player, s: str) -> float:
+        return (p.S[s] + K_PLAYER * self._league_rate(p.group, s)) / (p.M + K_PLAYER)
+
+    def context(self, team: str, present: Optional[set] = None, absent: Optional[dict] = None) -> dict:
+        """Freed minutes share f_m = sum(out minutes) / sum(present minutes) and, per stat, the share u of
+        the team's expected production that is out. Either `present` (who played: walk-forward) or
+        `absent` ({id: chance he sits}: live) decides who is out."""
+        regs = self.regulars(team)
+        if not regs:
+            return {}
+        # a teammate out for a while is already in the others' recent minutes and rates: weigh each
+        # absence by how often he has been playing lately
+        sh = {pid: min(1.0, getattr(self.players[pid], "share", 1.0)) for pid in regs}
+        if present is not None:
+            w = {pid: (0.0 if pid in present else sh[pid] ** CTX_SHARE_POWER) for pid in regs}
+        else:
+            w = {pid: float((absent or {}).get(pid, 0.0)) * sh[pid] ** CTX_SHARE_POWER for pid in regs}
+        out_m = sum(regs[p] * w[p] for p in regs)
+        in_m = sum(regs[p] * (1 - w[p]) for p in regs)
+        if out_m <= 0 or in_m <= 0:
+            return {}
+        u = {}
+        for s in PROP_STATS:
+            prod = {p: regs[p] * self._rate(self.players[p], s) for p in regs}
+            tot = sum(prod.values())
+            u[s] = sum(prod[p] * w[p] for p in regs) / tot if tot > 0 else 0.0
+        return {"f_m": min(out_m / in_m, CTX_MAX_FREED), "u": u}
+
+    def ctx_coef(self, s: str) -> tuple[float, float]:
+        st = getattr(self, "ctx_state", {}).get(s)
+        a0 = np.array(CTX_PRIOR)
+        if not st or st[2] <= 0:
+            return float(a0[0]), float(a0[1])
+        XtX, Xty, n = np.array(st[0]), np.array(st[1]), st[2]
+        lam = CTX_PRIOR_ROWS * np.diag(XtX) / max(n, 1.0) + 1e-9  # prior worth CTX_PRIOR_ROWS typical rows
+        coef = np.linalg.solve(XtX + np.diag(lam), Xty + lam * a0)
+        return float(np.clip(coef[0], 0.0, 1.5)), float(np.clip(coef[1], 0.0, 1.5))
+
+    def ctx_factor(self, s: str, f_m: float, u_s: float) -> float:
+        a, b = self.ctx_coef(s)
+        return (1.0 + a * f_m) * (1.0 + b * u_s)
+
+    def _learn_ctx(self, s: str, actual: float, base: float, f_m: float, u_s: float) -> None:
+        d = 0.5 ** (1.0 / CTX_HALF_LIFE)
+        st = self.ctx_state.setdefault(s, [[[0.0, 0.0], [0.0, 0.0]], [0.0, 0.0], 0.0])
+        x = np.array([base * f_m, base * u_s])
+        st[0] = (np.array(st[0]) * d + np.outer(x, x)).tolist()
+        st[1] = (np.array(st[1]) * d + x * (actual - base)).tolist()
+        st[2] = st[2] * d + 1.0
 
     def _raw_mean(self, pid: str, s: str, opp: str, minutes: Optional[float] = None) -> Optional[float]:
         p = self.players.get(pid)
@@ -151,13 +243,33 @@ class PropModel:
         return math.floor(p.avg[s]) + 0.5
 
     # ------------------------------------------------------------ probabilities
-    def p_over_raw(self, s: str, mu: float, line: float) -> float:
-        phi = self.phi.get(s, 20.0)
+    @staticmethod
+    def _bucket(minutes: Optional[float]) -> Optional[int]:
+        if minutes is None:
+            return None
+        return max(i for i in range(len(MIN_BUCKETS) - 1) if minutes >= MIN_BUCKETS[i])
+
+    def _nodes(self, minutes: Optional[float]) -> Optional[np.ndarray]:
+        nodes = getattr(self, "min_nodes", {}) or {}
+        b = self._bucket(minutes)
+        if b is not None and b in nodes:
+            return np.asarray(nodes[b])
+        return np.asarray(nodes["all"]) if "all" in nodes else None
+
+    def p_over_raw(self, s: str, mu: float, line: float, minutes: Optional[float] = None) -> float:
+        """P(stat > line). With a minutes model: the count given the minutes he plays, mixed over how
+        his minutes turn out (blowouts, foul trouble, early exits fatten the low end)."""
         k = math.floor(line)
+        nodes = self._nodes(minutes)
+        phi_c = getattr(self, "phi_c", {}).get(s)
+        if nodes is not None and phi_c:
+            m = np.maximum(mu * nodes, 1e-3)
+            return float(np.mean(nbinom.sf(k, phi_c, phi_c / (phi_c + m))))
+        phi = self.phi.get(s, 20.0)
         return float(nbinom.sf(k, phi, phi / (phi + mu)))
 
-    def p_over(self, s: str, mu: float, line: float) -> float:
-        p = min(max(self.p_over_raw(s, mu, line), 1e-6), 1 - 1e-6)
+    def p_over(self, s: str, mu: float, line: float, minutes: Optional[float] = None) -> float:
+        p = min(max(self.p_over_raw(s, mu, line, minutes), 1e-6), 1 - 1e-6)
         if s not in self.cal:
             return p
         c = self.cal[s]
@@ -204,6 +316,16 @@ class PropModel:
         p.games += 1
         p.last = when
 
+    def _update_shares(self, present: dict) -> None:
+        """Each team's players: who played today (share of team games played, exponentially weighted)."""
+        d = self._decay()
+        played_by_team = defaultdict(set)
+        for (gid, team), ids in present.items():
+            played_by_team[team] |= ids
+        for pid, p in self.players.items():
+            if p.team in played_by_team:
+                p.share = d * getattr(p, "share", 1.0) + (1 - d) * (pid in played_by_team[p.team])
+
     def _team_scores(self, day_rows: list[dict]) -> None:
         tot = defaultdict(float)
         for r in day_rows:
@@ -223,22 +345,40 @@ class PropModel:
             by_day[r["date"][:10]].append(r)
         if not hasattr(self, "drift_state"):
             self.drift_state = {}
+        if not hasattr(self, "ctx_state"):
+            self.ctx_state = {}
+        if not hasattr(self, "oos_min"):
+            self.oos_min = defaultdict(list)
         for day in sorted(by_day):
             day_rows = by_day[day]
             seen = []
+            present = defaultdict(set)
+            for r in day_rows:
+                present[(r["game_id"], r["team"])].add(r["player_id"])
+            ctxs = {k: self.context(k[1], present=v) for k, v in present.items()}
             for r in day_rows:
                 pid = r["player_id"]
+                ctx = ctxs.get((r["game_id"], r["team"])) or {}
+                f_m = ctx.get("f_m", 0.0)
                 for s in PROP_STATS:
                     raw = self._raw_mean(pid, s, r["opp"])
                     line = self.line_for(pid, s)
                     if raw is not None and line is not None and r.get(s) is not None:
-                        self.oos[s].append((max(0.05, raw * self.drift(s)), line, r[s]))
-                        seen.append((s, r[s], raw))
-            for s, actual, raw in seen:  # after the day's predictions: the model learns its own miss
-                self._learn_drift(s, actual, raw)
+                        u_s = (ctx.get("u") or {}).get(s, 0.0)
+                        adj = raw * self.ctx_factor(s, f_m, u_s)
+                        self.oos[s].append((max(0.05, adj * self.drift(s)), line, r[s]))
+                        m_hat = self.players[pid].min_ewma * (1.0 + self.ctx_coef(s)[0] * f_m)
+                        self.oos_min[s].append((m_hat, float(r.get("min") or 0.0)))
+                        seen.append((s, r[s], raw, adj, f_m, u_s))
+            # after the day's predictions: the model learns its own miss, and how much absences matter
+            for s, actual, raw, adj, f_m, u_s in seen:
+                self._learn_drift(s, actual, adj)
+                if f_m > 0 or u_s > 0:
+                    self._learn_ctx(s, actual, raw * self.drift(s), f_m, u_s)
             when = datetime.fromisoformat(day_rows[0]["date"])
             for r in day_rows:
                 self._update(r, when)
+            self._update_shares(present)
             self._team_scores(day_rows)
             self.n_games += len({r["game_id"] for r in day_rows})
         self._fit_distributions()
@@ -250,6 +390,8 @@ class PropModel:
             if len(rows) < 300:
                 continue
             mu = np.array([r[0] for r in rows]); x = np.array([r[2] for r in rows])
+            mins = (getattr(self, "oos_min", {}) or {}).get(s, [])[-30000:]
+            use_mix = len(mins) == len(rows)
 
             def nll(lphi):
                 phi = math.exp(lphi)
@@ -267,7 +409,19 @@ class PropModel:
             L, M, Xs = L[keep], M[keep], Xs[keep]
             y = (Xs > L).astype(float)
             phi = self.phi[s]
-            praw = np.clip(nbinom.sf(np.floor(L), phi, phi / (phi + M)), 1e-6, 1 - 1e-6)
+            cut0 = int(0.8 * len(mu))
+            if use_mix:
+                mh = np.array([m[0] for m in mins]); ma = np.array([m[1] for m in mins])
+                nodes = self._fit_minutes(mh[:cut0], ma[:cut0])
+                b = np.array([self._bucket(v) for v in mh])
+                R = np.array([nodes.get(int(k), nodes["all"]) for k in b])           # rows x nodes
+                self.phi_c[s] = self._fit_phi_mix(mu[:cut0], x[:cut0], R[:cut0])
+                Rr = np.tile(R, (5, 1))[keep]
+                pc_ = self.phi_c[s]
+                Mm = np.maximum(M[:, None] * Rr, 1e-3)
+                praw = np.clip(nbinom.sf(np.floor(L)[:, None], pc_, pc_ / (pc_ + Mm)).mean(axis=1), 1e-6, 1 - 1e-6)
+            else:
+                praw = np.clip(nbinom.sf(np.floor(L), phi, phi / (phi + M)), 1e-6, 1 - 1e-6)
             # beta calibration (Kull et al. 2017): logit p* = c + a ln p - b ln(1-p); bends each tail.
             # With enough rows, isotonic regression on top corrects any remaining monotone distortion
             # (points: minutes swings make the count distribution's shape wrong at the high end).
@@ -293,14 +447,51 @@ class PropModel:
             # health gate: legs need 60%+ predictions that hit within 3 points on the unseen latest games
             gaps = [b["said"] - b["hit"] for b in bins if b["said"] >= 0.6 and b["n"] >= 100]
             worst = max([abs(g) for g in gaps], default=None)
+            pcl = np.clip(pc, 1e-4, 1 - 1e-4)
+            lls = -(yh * np.log(pcl) + (1 - yh) * np.log(1 - pcl))
+            main = (np.tile(np.repeat([-2, -1, 0, 1, 2], 1), 1).repeat(len(mu)) == 0)[keep][~train]
+            hmu, hx = mu[cut:], x[cut:]
+            if use_mix:
+                nll_count = -float(np.mean(self._mix_logpmf(hmu, hx, R[cut:], self.phi_c[s])))
+            else:
+                nll_count = -np.mean(gammaln(hx + phi) - gammaln(phi) - gammaln(hx + 1)
+                                     + phi * np.log(phi / (phi + hmu)) + hx * np.log(hmu / (phi + hmu)))
             self.health[s] = {"ok": worst is not None and worst <= 0.03,
-                              "worst_gap_60plus": None if worst is None else round(worst, 4)}
+                              "worst_gap_60plus": None if worst is None else round(worst, 4),
+                              # proper scores on the unseen latest games: lower is better
+                              "ll_main": round(float(lls[main].mean()), 4), "ll_all": round(float(lls.mean()), 4),
+                              "nll_count": round(float(nll_count), 4),
+                              "mae": round(float(np.mean(np.abs(hx - hmu))), 3)}
             # final maps on everything, recent games weighted up
             w = 0.5 ** ((len(mu) - rec) / max(0.25 * len(mu), 1.0))
             self.cal[s] = self._fit_beta(praw, y, w)
             if iso is not None:
                 self.iso[s] = IsotonicCalibrator().fit(self._beta(self.cal[s], praw), y, w)
             self.reliability[s] = bins
+
+    def _fit_minutes(self, m_hat: np.ndarray, m_act: np.ndarray) -> dict:
+        """Quantiles of actual / expected minutes, per expected-minutes bucket (and pooled)."""
+        ok = m_hat > 1.0
+        ratio = np.clip(m_act[ok] / m_hat[ok], 0.0, 2.5)
+        b = np.array([self._bucket(v) for v in m_hat[ok]])
+        q = (np.arange(MIN_NODES) + 0.5) / MIN_NODES
+        nodes = {"all": np.quantile(ratio, q).tolist()}
+        for k in range(len(MIN_BUCKETS) - 1):
+            if (b == k).sum() >= 300:
+                nodes[k] = np.quantile(ratio[b == k], q).tolist()
+        self.min_nodes = nodes
+        return nodes
+
+    @staticmethod
+    def _mix_logpmf(mu: np.ndarray, x: np.ndarray, R: np.ndarray, phi: float) -> np.ndarray:
+        from scipy.special import logsumexp
+        m = np.maximum(mu[:, None] * R, 1e-3)
+        lp = nbinom.logpmf(x[:, None], phi, phi / (phi + m))
+        return logsumexp(lp, axis=1) - math.log(R.shape[1])
+
+    def _fit_phi_mix(self, mu: np.ndarray, x: np.ndarray, R: np.ndarray) -> float:
+        f = lambda lphi: -float(np.sum(self._mix_logpmf(mu, x, R, math.exp(lphi))))
+        return float(math.exp(minimize_scalar(f, bounds=(math.log(0.5), math.log(2000)), method="bounded").x))
 
     @staticmethod
     def _fit_beta(praw: np.ndarray, y: np.ndarray, sw: Optional[np.ndarray] = None) -> tuple:

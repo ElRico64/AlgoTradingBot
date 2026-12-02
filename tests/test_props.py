@@ -1,5 +1,6 @@
 """NBA player props: box-score parsing and storage, player model, prop prices, props parlays, grading."""
 import json
+import math
 from datetime import date, datetime, timedelta
 
 import numpy as np
@@ -328,3 +329,57 @@ def test_espn_milestone_ladders_must_match_the_full_game_line():
     # a trailing one-step ladder at the main line ("13+" after the ladder) is consistent and kept
     _, miles, _ = parse_espn_propbets(pair + full + _ladder(3155942, "Rebounds Milestones", [(13, -117)]))
     assert {m["line"] for m in miles} >= {12.5, 15.5}
+
+
+def _absence_league(days=150, seed=7):
+    """Simulated league where each team's star (j = 0) sits 20% of games. When he does, teammates play
+    15% more minutes and score 10% more per minute. Minutes also collapse now and then (blowouts)."""
+    rng = np.random.default_rng(seed)
+    teams = [f"T{i}" for i in range(10)]
+    rate = {f"{t}-{j}": {"pts": (0.9 if j == 0 else 0.45), "reb": 0.2, "ast": 0.15, "fg3m": 0.05} for t in teams for j in range(8)}
+    mins = {f"{t}-{j}": [36, 32, 30, 28, 26, 24, 22, 20][j] for t in teams for j in range(8)}
+    rows, start = [], datetime(2025, 10, 22, 23)
+    for d in range(days):
+        order = rng.permutation(teams)
+        when = start + timedelta(days=d)
+        for k in range(0, 10, 2):
+            home, away = order[k], order[k + 1]
+            gid = f"NBA-{when:%Y%m%d}-{away}-{home}-19"
+            for t, opp in ((home, away), (away, home)):
+                star_out = rng.random() < 0.2
+                for j in range(8):
+                    pid = f"{t}-{j}"
+                    if j == 0 and star_out:
+                        continue
+                    boost = 1.15 if star_out else 1.0
+                    m = mins[pid] * boost * (rng.uniform(0.3, 0.7) if rng.random() < 0.08 else rng.normal(1, 0.08))
+                    m = float(np.clip(m, 3, 46))
+                    rec = {"game_id": gid, "espn_id": gid, "date": when.isoformat(), "team": t, "opp": opp,
+                           "home": int(t == home), "player_id": pid, "player": _name(pid), "pos": "F", "starter": int(j < 5),
+                           "min": m, "stl": 1.0, "blk": 0.0, "tov": 1.0}
+                    for s in PROP_STATS:
+                        mu = m * rate[pid][s] * (1.10 if star_out else 1.0)
+                        rec[s] = float(rng.negative_binomial(8.0, 8.0 / (8.0 + mu)))
+                    rows.append(rec)
+    return rows
+
+
+def test_teammates_out_raise_the_others_projection_and_minutes_risk_fattens_the_low_tail():
+    rows = _absence_league()
+    model = PropModel().fit(rows)
+    a, b = model.ctx_coef("pts")
+    assert a > 0.05 or b > 0.05, (a, b)             # learned from the data: absences matter
+    pid, star = "T3-2", "T3-0"
+    base = model.mean(pid, "pts", "T4")
+    with_out = model.mean(pid, "pts", "T4", absent={star: 1.0})
+    assert with_out > base * 1.04, (base, with_out)
+    assert model.expected_minutes(pid, {star: 1.0}) > model.expected_minutes(pid)
+    assert model.mean(pid, "pts", "T4", absent={star: 0.5}) < with_out  # a questionable star counts half
+    # minutes model: the chance of clearing a low line is lower than a plain count model says
+    assert model.min_nodes and "pts" in model.phi_c
+    mu, m = base, model.players[pid].min_ewma
+    low = math.floor(0.35 * mu) + 0.5
+    phi = model.phi["pts"]
+    plain = float(__import__("scipy").stats.nbinom.sf(math.floor(low), phi, phi / (phi + mu)))
+    assert model.p_over_raw("pts", mu, low, m) < plain
+    assert model.health["pts"]["ll_all"] > 0 and "nll_count" in model.health["pts"]
