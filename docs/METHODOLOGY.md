@@ -1005,10 +1005,12 @@ were priced at the flat 0.8 points. This led to §8e.
    allowed from the workflow's own token):
    * about every 30 minutes from 20:00 to 04:00 UTC (3 pm to 11 pm ET);
    * every 2 hours from 12:00 to 20:00 UTC;
-   * none overnight. The next day's first scheduled run restarts the chain.
+   * every 4 hours overnight.
 
-   It is free on public repositories. The schedule's eleven slots (odd
-   minutes) remain as the starter.
+   The chain never depends on the schedule. That matters: after the
+   schedule changed on Dec 1, GitHub started no scheduled run at all for 18
+   hours. Scheduled runs only add to the chain, and concurrency keeps one
+   run at a time. It is free on public repositories.
 
 The model cannot see news that breaks after its last update. A bettor
 checking the lineup in the last hour is the final safeguard, and the board
