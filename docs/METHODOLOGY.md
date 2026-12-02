@@ -1008,8 +1008,8 @@ were priced at the flat 0.8 points. This led to §8e.
    * every 4 hours overnight.
 
    The chain never depends on the schedule. That matters: after the
-   schedule changed on Dec 1, GitHub started no scheduled run at all for 18
-   hours. Scheduled runs only add to the chain, and concurrency keeps one
+   schedule changed on Dec 1, GitHub started no scheduled run at all for
+   over a day, so the old schedule lines were restored. Scheduled runs only add to the chain, and concurrency keeps one
    run at a time. It is free on public repositories.
 
 The model cannot see news that breaks after its last update. A bettor
