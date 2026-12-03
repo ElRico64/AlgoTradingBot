@@ -3,9 +3,10 @@
 
     python3 run.py                  menu
     python3 run.py --live           update today's board, then show it
-    python3 run.py --watch          show the board and keep it updated every 30 minutes
+    python3 run.py --watch          show the board and keep it updated (more often right before games)
     python3 run.py --open           just open your board (no update)
-    python3 run.py --background on  keep updating every 30 minutes even when Terminal is closed (Mac)
+    python3 run.py --background on  keep updating even when Terminal is closed (Mac): every 30 min,
+                                    every 10 min in the hour before a game, every 5 min in the last 20
     python3 run.py --background off stop the background updates
     python3 run.py --demo           demo board (fictional teams)
     python3 run.py --check          test which data sources this computer can reach
@@ -254,6 +255,54 @@ def build_live(leagues: list[str], quiet: bool = False) -> bool:
         return True
 
 
+# ------------------------------------------------------- when to refresh
+# Predictions should be fresh when a game starts: injury and rest news (late scratches) lands in
+# the last hour or so. The background job wakes every CHECK_MINUTES and refreshes when one is due.
+CHECK_MINUTES = 5
+BASE_MINUTES = 30       # always at least this often
+PRE_GAME_WINDOW = 75    # minutes before a start: refresh every PRE_GAME_EVERY minutes
+PRE_GAME_EVERY = 10
+FINAL_WINDOW = 20       # last minutes before a start: refresh every FINAL_EVERY minutes
+FINAL_EVERY = 5
+
+
+def _utc(s: str):
+    from datetime import datetime, timezone
+
+    d = datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)  # board start times are UTC
+
+
+def refresh_due(site: str = None, now=None, base: float = None) -> tuple[bool, str]:
+    """Is a refresh due? Every 30 minutes; every 10 minutes in the 75 minutes before a game starts;
+    every 5 minutes in the last 20. Reads the last board's update time and game start times."""
+    import json
+    from datetime import datetime, timezone
+
+    now = now or datetime.now(timezone.utc)
+    try:
+        with open(os.path.join(site or SITE, "data.json"), encoding="utf-8") as f:
+            data = json.load(f)
+        age = (now - _utc(data["generated_at"])).total_seconds() / 60.0
+    except (OSError, ValueError, KeyError, TypeError):
+        return True, "no board yet"
+    starts = []
+    for g in data.get("games") or []:
+        try:
+            if g.get("state", "pre") == "pre" and g.get("start"):
+                starts.append((_utc(g["start"]) - now).total_seconds() / 60.0)
+        except (ValueError, TypeError):
+            continue
+    soon = min((m for m in starts if m > -FINAL_EVERY), default=None)
+    if age >= (base or BASE_MINUTES) - 0.5:
+        return True, f"last update {age:.0f} min ago"
+    if soon is not None and soon <= FINAL_WINDOW and age >= FINAL_EVERY - 0.5:
+        return True, f"a game starts in {max(soon, 0):.0f} min"
+    if soon is not None and soon <= PRE_GAME_WINDOW and age >= PRE_GAME_EVERY - 0.5:
+        return True, f"a game starts in {soon:.0f} min"
+    return False, ""
+
+
 # ------------------------------------------------------- background (macOS)
 PROTECTED = [os.path.expanduser(p) for p in ("~/Desktop", "~/Documents", "~/Downloads")]
 
@@ -295,6 +344,13 @@ def sync_background_copy() -> None:
     if _vkey(mine) > _vkey(theirs):
         install_code(app)
         say(f"Background updates now use this version ({mine}).")
+        try:
+            with open(PLIST) as f:
+                old_job = f"<integer>{CHECK_MINUTES * 60}</integer>" not in f.read()
+        except OSError:
+            old_job = False
+        if old_job:  # set up by an earlier version: every 30 minutes, blind to game times
+            background(True)
     elif _vkey(mine) < _vkey(theirs):
         say(f"Note: this folder has an older version ({mine or 'before 2026.09.28'}) than your background "
             f"updates ({theirs}). Use the newest download folder.")
@@ -303,8 +359,9 @@ def sync_background_copy() -> None:
 def background(on: bool) -> None:
     if sys.platform != "darwin":
         say("Background updates are set up automatically on macOS only.")
-        say(f"On Linux, add this line with `crontab -e`:  */30 * * * * {sys.executable} {os.path.join(HERE, 'run.py')} --refresh-once")
-        say("On Windows, create a Task Scheduler task that runs:  py run.py --refresh-once  every 30 minutes.")
+        say(f"On Linux, add this line with `crontab -e`:  */5 * * * * {sys.executable} {os.path.join(HERE, 'run.py')} --refresh-once")
+        say("On Windows, create a Task Scheduler task that runs:  py run.py --refresh-once  every 5 minutes "
+            "(it refreshes only when due: more often right before games).")
         return
     uid = os.getuid()
     subprocess.run(["launchctl", "bootout", f"gui/{uid}", PLIST], capture_output=True)
@@ -339,7 +396,7 @@ def background(on: bool) -> None:
   <array><string>{python}</string><string>{os.path.join(app, 'run.py')}</string><string>--refresh-once</string></array>
   <key>WorkingDirectory</key><string>{app}</string>
   <key>EnvironmentVariables</key><dict><key>SPORTSEDGE_HOME</key><string>{HOME}</string></dict>
-  <key>StartInterval</key><integer>1800</integer>
+  <key>StartInterval</key><integer>{CHECK_MINUTES * 60}</integer>
   <key>RunAtLoad</key><true/>
   <key>ProcessType</key><string>Background</string>
   <key>StandardOutPath</key><string>{log}</string>
@@ -355,7 +412,8 @@ def background(on: bool) -> None:
     if r.returncode != 0:
         say(f"Could not start the background job: {r.stderr.strip()}")
         return
-    say("Background updates are ON: every 30 minutes while your Mac is awake, even with Terminal closed.")
+    say("Background updates are ON while your Mac is awake, even with Terminal closed: every 30 minutes, "
+        "every 10 minutes in the hour before a game, and every 5 minutes in the last 20 minutes before tip-off.")
     say(f"Open your board any time with:  python3 run.py --open   (or open {os.path.join(SITE, 'index.html')})")
     say(f"Activity log: {log}")
     say("When you download a new version, just start it once: the background updates switch to it automatically.")
@@ -365,7 +423,7 @@ def background(on: bool) -> None:
 MENU = """
 Sportsedge
   1) Live board: update now, then show it
-  2) Live board: show it and keep it updated every 30 minutes (while this window is open)
+  2) Live board: show it and keep it updated, more often right before games (while this window is open)
   3) Just open my board (no update)
   4) Background updates ON  (keeps picks and track record updated even when Terminal is closed)
   5) Background updates OFF
@@ -386,7 +444,8 @@ def main() -> None:
     g.add_argument("--demo", action="store_true", help="demo board with fictional teams")
     g.add_argument("--check", action="store_true", help="test which data sources this computer can reach")
     g.add_argument("--record", action="store_true", help="print your saved picks and how they were graded")
-    ap.add_argument("--every", type=int, default=30, help="minutes between updates with --watch")
+    ap.add_argument("--every", type=int, default=30, help="longest gap between updates with --watch, in minutes "
+                    "(updates come more often right before games)")
     ap.add_argument("--league", nargs="+", default=["MLB", "NHL", "NBA", "NFL"])
     ap.add_argument("--no-browser", action="store_true")
     a = ap.parse_args()
@@ -421,8 +480,10 @@ def main() -> None:
         background(a.background == "on")
         return
     if a.refresh_once:
-        say(time.strftime("background update %Y-%m-%d %H:%M"))
-        build_live(a.league, quiet=True)
+        due, why = refresh_due()
+        if due:
+            say(time.strftime("background update %Y-%m-%d %H:%M") + f" ({why})")
+            build_live(a.league, quiet=True)
         return
     if a.demo:
         build_demo()
@@ -448,8 +509,11 @@ def main() -> None:
             show(SITE, not a.no_browser)
         while True:
             if a.watch:
-                time.sleep(a.every * 60)
-                build_live(a.league)
+                time.sleep(CHECK_MINUTES * 60)
+                due, why = refresh_due(base=a.every)
+                if due:
+                    say(f"Updating ({why})...")
+                    build_live(a.league)
             else:
                 time.sleep(3600)
     except KeyboardInterrupt:

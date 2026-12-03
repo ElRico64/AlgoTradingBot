@@ -1012,6 +1012,17 @@ were priced at the flat 0.8 points. This led to §8e.
    over a day, so the old schedule lines were restored. Scheduled runs only add to the chain, and concurrency keeps one
    run at a time. It is free on public repositories.
 
+4. **Game-aware refreshes on your computer** (December 3). The background
+   job wakes every 5 minutes and refreshes when one is due:
+   * every 30 minutes;
+   * every 10 minutes in the 75 minutes before any game;
+   * every 5 minutes in the last 20 minutes before tip-off.
+
+   The rule (`run.py: refresh_due`) reads the last board's update time and
+   game start times, so a check that finds nothing due costs nothing. A pick
+   whose chance falls below the bar on late news is withdrawn before the
+   start. The prediction locks at tip-off with the latest news in it.
+
 The model cannot see news that breaks after its last update. A bettor
 checking the lineup in the last hour is the final safeguard, and the board
 now says so.
