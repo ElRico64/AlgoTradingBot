@@ -18864,8 +18864,12 @@
    "market check: model 78.4% vs books 79.4% -> 79.2% (keeps 15% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-06T08:12:10+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.2283,
+  "graded_at": "2026-12-06T23:07:11+00:00",
+  "final": "PHX 110 \u2013 HOU 121",
+  "close_price": -438.0,
+  "clv": 0.0
  },
  {
   "id": "confidence:2026-12-06:NBA-20261206-LAC-MIN-19:moneyline:home",
@@ -18901,8 +18905,10 @@
    "market check: model 72.0% vs books 72.7% -> 72.6% (keeps 15% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-06T08:12:10+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "withdrawn",
+  "profit": null,
+  "withdrawn_at": "2026-12-06T23:07:14+00:00",
+  "note": "Withdrawn before start: probability 69.3% below 70%"
  },
  {
   "id": "value:2026-12-06:NFL-20261206-DET-ATL-13:moneyline:away",
