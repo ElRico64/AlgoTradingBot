@@ -18956,8 +18956,12 @@
    "market check: model 88.5% vs books 73.8% -> 79.2% (keeps 30% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-06T08:12:17+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.3195,
+  "graded_at": "2026-12-06T21:21:46+00:00",
+  "final": "DET 20 \u2013 ATL 12",
+  "close_price": -319.0,
+  "clv": 0.0035
  },
  {
   "id": "confidence:2026-12-06:NFL-20261206-MIA-DEN-16:moneyline:home",
@@ -19108,8 +19112,12 @@
    "market check: model 88.5% vs books 73.8% -> 79.2% (keeps 30% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-06T08:12:17+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.3195,
+  "graded_at": "2026-12-06T21:21:46+00:00",
+  "final": "DET 20 \u2013 ATL 12",
+  "close_price": -319.0,
+  "clv": 0.0035
  },
  {
   "id": "confidence:2026-12-06:NFL-20261206-CIN-CLE-13:moneyline:away",
@@ -19151,8 +19159,12 @@
    "market check: model 76.1% vs books 76.3% -> 76.2% (keeps 30% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-06T08:12:17+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "lost",
+  "profit": -1.0,
+  "graded_at": "2026-12-06T21:21:46+00:00",
+  "final": "CIN 10 \u2013 CLE 27",
+  "close_price": -348.0,
+  "clv": -0.0063
  },
  {
   "id": "confidence:2026-12-06:NFL-20261206-SF-NYG-13:moneyline:away",
@@ -19201,8 +19213,12 @@
    "market check: model 74.2% vs books 76.7% -> 76.0% (keeps 30% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-06T08:12:17+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.2703,
+  "graded_at": "2026-12-06T21:21:46+00:00",
+  "final": "SF 33 \u2013 NYG 23",
+  "close_price": -355.0,
+  "clv": -0.007
  },
  {
   "id": "confidence:2026-12-06:NFL-20261206-CAR-MIN-16:moneyline:home",
@@ -19301,8 +19317,12 @@
    "market check: model 77.2% vs books 72.0% -> 73.6% (keeps 30% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-06T08:12:17+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.3497,
+  "graded_at": "2026-12-06T21:21:46+00:00",
+  "final": "LAC 12 \u2013 TB 20",
+  "close_price": -284.0,
+  "clv": -0.0013
  },
  {
   "id": "confidence:2026-12-06:NFL-20261206-GB-NO-13:moneyline:away",
@@ -19350,8 +19370,12 @@
    "market check: model 78.3% vs books 70.8% -> 73.2% (keeps 30% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-06T08:12:17+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.3731,
+  "graded_at": "2026-12-06T21:21:46+00:00",
+  "final": "GB 33 \u2013 NO 20",
+  "close_price": -300.0,
+  "clv": 0.0217
  },
  {
   "id": "parlay:2026-12-06:58fc85a2a438",
@@ -19382,7 +19406,10 @@
     "lo": 0.7642,
     "hi": 0.8307,
     "fair": 0.7377,
-    "status": "pending"
+    "status": "won",
+    "profit": 0.3195,
+    "graded_at": "2026-12-06T21:21:48+00:00",
+    "final": "DET 20 \u2013 ATL 12"
    },
    {
     "league": "NFL",
@@ -19401,7 +19428,10 @@
     "lo": 0.655,
     "hi": 0.7128,
     "fair": 0.6332,
-    "status": "pending"
+    "status": "lost",
+    "profit": -1.0,
+    "graded_at": "2026-12-06T21:21:48+00:00",
+    "final": "WSH 20 \u2013 TEN 27"
    }
   ],
   "price": 102,
@@ -19421,9 +19451,10 @@
    "the sportsbooks' prices make it 47% likely; the model says 54%"
   ],
   "published_at": "2026-12-06T08:13:14+00:00",
-  "status": "pending",
-  "profit": null,
-  "p_now": 0.5445
+  "status": "lost",
+  "profit": -1.0,
+  "p_now": 0.5445,
+  "final": "DET ML won \u00b7 WSH ML lost"
  },
  {
   "id": "value:2026-12-06:NFL-20261206-WSH-TEN-13:moneyline:away",
@@ -19574,7 +19605,11 @@
    "market check: model 86.6% vs books 73.0% -> 78.0% (keeps 31% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-06T17:38:44+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.3333,
+  "graded_at": "2026-12-06T21:21:46+00:00",
+  "final": "GB 33 \u2013 NO 20",
+  "close_price": -300.0,
+  "clv": 0.0
  }
 ]
