@@ -19919,8 +19919,12 @@
    "market check: model 83.5% vs books 78.9% -> 79.7% (keeps 17% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-10T08:15:10+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "lost",
+  "profit": -1.0,
+  "graded_at": "2026-12-11T07:54:56+00:00",
+  "final": "MIN 106 \u2013 SAC 109",
+  "close_price": -440.0,
+  "clv": 0.0057
  },
  {
   "id": "confidence:2026-12-10:NBA-20261210-HOU-LAC-22:moneyline:away",
@@ -19955,8 +19959,12 @@
    "market check: model 82.8% vs books 78.3% -> 79.2% (keeps 17% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-10T08:15:10+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.2439,
+  "graded_at": "2026-12-11T07:54:56+00:00",
+  "final": "HOU 127 \u2013 LAC 113",
+  "close_price": -405.0,
+  "clv": -0.0019
  },
  {
   "id": "confidence:2026-12-10:NBA-20261210-CHI-ORL-19:moneyline:home",
@@ -20082,6 +20090,51 @@
    "market check: model 76.4% vs books 68.3% -> 70.3% (keeps 24% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-10T12:07:06+00:00",
+  "status": "won",
+  "profit": 0.4202,
+  "graded_at": "2026-12-11T07:54:46+00:00",
+  "final": "NSH 5 \u2013 VAN 1",
+  "close_price": -270.0,
+  "clv": 0.0256
+ },
+ {
+  "id": "confidence:2026-12-11:NHL-20261211-NYI-CAR-19:moneyline:home",
+  "tier": "confidence",
+  "date": "2026-12-11",
+  "league": "NHL",
+  "game_id": "NHL-20261211-NYI-CAR-19",
+  "start": "2026-12-12T00:00:00",
+  "home": "CAR",
+  "away": "NYI",
+  "label": "CAR ML",
+  "market": "moneyline",
+  "side": "home",
+  "line": null,
+  "price": -395.0,
+  "p": 0.7939,
+  "lower": 0.7939,
+  "p_model": 0.8415,
+  "upper": 0.7939,
+  "fair": 0.777,
+  "edge": 0.0169,
+  "ev": -0.0051,
+  "value_line": -367,
+  "stake": 0.0,
+  "reasons": [
+   "calibrated P(win)=79.4% \u2265 70%",
+   "80% credible band 79.4%\u201379.4% (lower \u2265 62%)",
+   "price -395 needs 79.8%; EV -0.5% per unit",
+   "no-vig market 77.7% \u2192 edge +1.7%",
+   "home-win components: kalman 75.1%, elo 76.0%, count 63.8%, pattern 75.1%",
+   "adjustments: back_to_back +0.15, rest +0.06, news_margin_mean +0.03, travel +0.01",
+   "news: Nikolaj Ehlers (CAR, day-to-day) P(plays)=72% impact\u22480.06\u00b10.06",
+   "news: William Carrier (CAR, day-to-day) P(plays)=72% impact\u22480.06\u00b10.06",
+   "news: Ryan Pulock (NYI, out) P(plays)=5% impact\u22480.06\u00b10.06",
+   "news: Anthony Duclair (NYI, ir) P(plays)=93% impact\u22480.02\u00b10.02",
+   "news: Kyle Palmieri (NYI, ir) P(plays)=96% impact\u22480.02\u00b10.02",
+   "market check: model 84.1% vs books 77.7% -> 79.4% (keeps 24% of the model's disagreement, learned from graded games)"
+  ],
+  "published_at": "2026-12-11T07:54:48+00:00",
   "status": "pending",
   "profit": null
  }
