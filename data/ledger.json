@@ -20613,5 +20613,42 @@
   "status": "pending",
   "profit": null,
   "p_now": 0.4241
+ },
+ {
+  "id": "confidence:2026-12-13:NBA-20261213-LAC-SA-19:moneyline:home",
+  "tier": "confidence",
+  "date": "2026-12-13",
+  "league": "NBA",
+  "game_id": "NBA-20261213-LAC-SA-19",
+  "start": "2026-12-14T00:00:00",
+  "home": "SA",
+  "away": "LAC",
+  "label": "SA ML",
+  "market": "moneyline",
+  "side": "home",
+  "line": null,
+  "price": -279.0,
+  "p": 0.711,
+  "lower": 0.7098,
+  "p_model": 0.6889,
+  "upper": 0.7119,
+  "fair": 0.7156,
+  "edge": -0.0046,
+  "ev": -0.0342,
+  "value_line": -238,
+  "stake": 0.0,
+  "reasons": [
+   "calibrated P(win)=71.1% \u2265 70%",
+   "80% credible band 71.0%\u201371.2% (lower \u2265 62%)",
+   "price -279 needs 73.6%; EV -3.4% per unit",
+   "no-vig market 71.6% \u2192 edge -0.5%",
+   "home-win components: kalman 71.5%, elo 81.7%, pattern 71.5%",
+   "adjustments: news_margin_mean -3.77, rest -0.27, timezones -0.25, travel -0.17",
+   "news: Victor Wembanyama (SA, day-to-day) P(plays)=62% impact\u22489.95\u00b13.48",
+   "market check: model 68.9% vs books 71.6% -> 71.1% (keeps 18% of the model's disagreement, learned from graded games)"
+  ],
+  "published_at": "2026-12-13T15:50:53+00:00",
+  "status": "pending",
+  "profit": null
  }
 ]
