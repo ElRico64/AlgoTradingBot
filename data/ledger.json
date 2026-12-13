@@ -20269,8 +20269,12 @@
    "market check: model 84.1% vs books 77.7% -> 79.4% (keeps 24% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-13T08:16:16+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.2532,
+  "graded_at": "2026-12-13T21:34:52+00:00",
+  "final": "BOS 1 \u2013 CAR 4",
+  "close_price": -440.0,
+  "clv": 0.0168
  },
  {
   "id": "confidence:2026-12-13:NBA-20261213-HOU-CHI-18:moneyline:away",
@@ -20395,8 +20399,12 @@
    "market check: model 94.2% vs books 92.5% -> 93.1% (keeps 30% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-13T08:16:34+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.0568,
+  "graded_at": "2026-12-13T21:35:00+00:00",
+  "final": "CHI 29 \u2013 MIA 23",
+  "close_price": -1580.0,
+  "clv": -0.0058
  },
  {
   "id": "confidence:2026-12-13:NFL-20261213-TEN-DET-13:moneyline:home",
@@ -20447,8 +20455,12 @@
    "market check: model 89.3% vs books 83.2% -> 85.3% (keeps 30% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-13T08:16:34+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.1736,
+  "graded_at": "2026-12-13T21:35:00+00:00",
+  "final": "TEN 24 \u2013 DET 31",
+  "close_price": -535.0,
+  "clv": -0.0096
  },
  {
   "id": "confidence:2026-12-13:NFL-20261213-NYG-SEA-16:moneyline:home",
@@ -20539,8 +20551,12 @@
    "market check: model 71.6% vs books 70.0% -> 70.5% (keeps 30% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-13T08:16:34+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.3891,
+  "graded_at": "2026-12-13T21:35:00+00:00",
+  "final": "NO 35 \u2013 CAR 52",
+  "close_price": -278.0,
+  "clv": 0.0156
  },
  {
   "id": "parlay:2026-12-13:ca80660fc103",
@@ -20571,7 +20587,10 @@
     "lo": 0.6369,
     "hi": 0.6743,
     "fair": 0.5966,
-    "status": "pending"
+    "status": "won",
+    "profit": 0.6211,
+    "graded_at": "2026-12-13T21:35:01+00:00",
+    "final": "DEN 24 \u2013 NYJ 22"
    },
    {
     "league": "NFL",
@@ -20590,7 +20609,10 @@
     "lo": 0.6152,
     "hi": 0.6577,
     "fair": 0.6091,
-    "status": "pending"
+    "status": "won",
+    "profit": 0.5882,
+    "graded_at": "2026-12-13T21:35:01+00:00",
+    "final": "ATL 13 \u2013 CLE 27"
    }
   ],
   "price": 157,
@@ -20610,9 +20632,10 @@
    "the sportsbooks' prices make it 36% likely; the model says 42%"
   ],
   "published_at": "2026-12-13T08:17:21+00:00",
-  "status": "pending",
-  "profit": null,
-  "p_now": 0.4221
+  "status": "won",
+  "profit": 1.5747,
+  "p_now": 0.4221,
+  "final": "DEN ML won \u00b7 CLE ML won"
  },
  {
   "id": "confidence:2026-12-13:NBA-20261213-LAC-SA-19:moneyline:home",
