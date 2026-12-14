@@ -9,27 +9,27 @@
 },
 "odds": {
 "american": {
-"value": "-109",
+"value": "-118",
 "open": "-109"
 },
 "decimal": {
-"value": "1.91",
+"value": "1.84",
 "open": "1.91"
 },
 "fraction": {
-"value": "100/109",
+"value": "50/59",
 "open": "100/109"
 },
 "total": {
-"value": "7.5",
+"value": "6.5",
 "open": "7.5"
 }
 },
-"lastUpdated": "2026-12-14T09:55Z",
+"lastUpdated": "2026-12-14T11:53Z",
 "current": {
 "target": {
-"value": 7.5,
-"displayValue": "7.5"
+"value": 6.5,
+"displayValue": "6.5"
 }
 },
 "open": {
@@ -49,27 +49,27 @@
 },
 "odds": {
 "american": {
-"value": "-117",
+"value": "-108",
 "open": "-117"
 },
 "decimal": {
-"value": "1.85",
+"value": "1.92",
 "open": "1.85"
 },
 "fraction": {
-"value": "100/117",
+"value": "25/27",
 "open": "100/117"
 },
 "total": {
-"value": "7.5",
+"value": "6.5",
 "open": "7.5"
 }
 },
-"lastUpdated": "2026-12-14T09:55Z",
+"lastUpdated": "2026-12-14T11:53Z",
 "current": {
 "target": {
-"value": 7.5,
-"displayValue": "7.5"
+"value": 6.5,
+"displayValue": "6.5"
 }
 },
 "open": {
@@ -89,15 +89,15 @@
 },
 "odds": {
 "american": {
-"value": "-107",
+"value": "-111",
 "open": "-107"
 },
 "decimal": {
-"value": "1.93",
+"value": "1.90",
 "open": "1.93"
 },
 "fraction": {
-"value": "100/107",
+"value": "100/111",
 "open": "100/107"
 },
 "total": {
@@ -105,7 +105,7 @@
 "open": "29.5"
 }
 },
-"lastUpdated": "2026-12-14T09:55Z",
+"lastUpdated": "2026-12-14T11:21Z",
 "current": {
 "target": {
 "value": 29.5,
@@ -129,15 +129,15 @@
 },
 "odds": {
 "american": {
-"value": "-119",
+"value": "-115",
 "open": "-119"
 },
 "decimal": {
-"value": "1.84",
+"value": "1.86",
 "open": "1.84"
 },
 "fraction": {
-"value": "100/119",
+"value": "20/23",
 "open": "100/119"
 },
 "total": {
@@ -145,7 +145,7 @@
 "open": "29.5"
 }
 },
-"lastUpdated": "2026-12-14T09:55Z",
+"lastUpdated": "2026-12-14T11:21Z",
 "current": {
 "target": {
 "value": 29.5,
@@ -169,15 +169,15 @@
 },
 "odds": {
 "american": {
-"value": "-118",
+"value": "-105",
 "open": "-118"
 },
 "decimal": {
-"value": "1.84",
+"value": "1.95",
 "open": "1.84"
 },
 "fraction": {
-"value": "50/59",
+"value": "20/21",
 "open": "50/59"
 },
 "total": {
@@ -209,15 +209,15 @@
 },
 "odds": {
 "american": {
-"value": "-108",
+"value": "-122",
 "open": "-108"
 },
 "decimal": {
-"value": "1.92",
+"value": "1.81",
 "open": "1.92"
 },
 "fraction": {
-"value": "25/27",
+"value": "50/61",
 "open": "25/27"
 },
 "total": {
@@ -236,6 +236,406 @@
 "target": {
 "value": 14.5,
 "displayValue": "14.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "2",
+"name": "Total Assists"
+},
+"odds": {
+"american": {
+"value": "-109",
+"open": "-109"
+},
+"decimal": {
+"value": "1.91",
+"open": "1.91"
+},
+"fraction": {
+"value": "100/109",
+"open": "100/109"
+},
+"total": {
+"value": "6.5",
+"open": "6.5"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 6.5,
+"displayValue": "6.5"
+}
+},
+"open": {
+"target": {
+"value": 6.5,
+"displayValue": "6.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "2",
+"name": "Total Assists"
+},
+"odds": {
+"american": {
+"value": "-121",
+"open": "-121"
+},
+"decimal": {
+"value": "1.82",
+"open": "1.82"
+},
+"fraction": {
+"value": "100/121",
+"open": "100/121"
+},
+"total": {
+"value": "6.5",
+"open": "6.5"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 6.5,
+"displayValue": "6.5"
+}
+},
+"open": {
+"target": {
+"value": 6.5,
+"displayValue": "6.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "2",
+"name": "Total Assists"
+},
+"odds": {
+"american": {
+"value": "-111",
+"open": "-114"
+},
+"decimal": {
+"value": "1.90",
+"open": "1.87"
+},
+"fraction": {
+"value": "100/111",
+"open": "50/57"
+},
+"total": {
+"value": "2.5",
+"open": "2.5"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 2.5,
+"displayValue": "2.5"
+}
+},
+"open": {
+"target": {
+"value": 2.5,
+"displayValue": "2.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "2",
+"name": "Total Assists"
+},
+"odds": {
+"american": {
+"value": "-118",
+"open": "-115"
+},
+"decimal": {
+"value": "1.84",
+"open": "1.86"
+},
+"fraction": {
+"value": "50/59",
+"open": "20/23"
+},
+"total": {
+"value": "2.5",
+"open": "2.5"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 2.5,
+"displayValue": "2.5"
+}
+},
+"open": {
+"target": {
+"value": 2.5,
+"displayValue": "2.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "3",
+"name": "Total Rebounds"
+},
+"odds": {
+"american": {
+"value": "-105",
+"open": "-123"
+},
+"decimal": {
+"value": "1.95",
+"open": "1.81"
+},
+"fraction": {
+"value": "20/21",
+"open": "100/123"
+},
+"total": {
+"value": "2.5",
+"open": "2.5"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 2.5,
+"displayValue": "2.5"
+}
+},
+"open": {
+"target": {
+"value": 2.5,
+"displayValue": "2.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "3",
+"name": "Total Rebounds"
+},
+"odds": {
+"american": {
+"value": "-125",
+"open": "-107"
+},
+"decimal": {
+"value": "1.80",
+"open": "1.93"
+},
+"fraction": {
+"value": "4/5",
+"open": "100/107"
+},
+"total": {
+"value": "2.5",
+"open": "2.5"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 2.5,
+"displayValue": "2.5"
+}
+},
+"open": {
+"target": {
+"value": 2.5,
+"displayValue": "2.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "3",
+"name": "Total Rebounds"
+},
+"odds": {
+"american": {
+"value": "+104",
+"open": "+109"
+},
+"decimal": {
+"value": "2.04",
+"open": "2.09"
+},
+"fraction": {
+"value": "26/25",
+"open": "109/100"
+},
+"total": {
+"value": "4.5",
+"open": "4.5"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 4.5,
+"displayValue": "4.5"
+}
+},
+"open": {
+"target": {
+"value": 4.5,
+"displayValue": "4.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "3",
+"name": "Total Rebounds"
+},
+"odds": {
+"american": {
+"value": "-137",
+"open": "-144"
+},
+"decimal": {
+"value": "1.72",
+"open": "1.69"
+},
+"fraction": {
+"value": "100/137",
+"open": "25/36"
+},
+"total": {
+"value": "4.5",
+"open": "4.5"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 4.5,
+"displayValue": "4.5"
+}
+},
+"open": {
+"target": {
+"value": 4.5,
+"displayValue": "4.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "3",
+"name": "Total Rebounds"
+},
+"odds": {
+"american": {
+"value": "+126",
+"open": "+124"
+},
+"decimal": {
+"value": "2.26",
+"open": "2.24"
+},
+"fraction": {
+"value": "63/50",
+"open": "31/25"
+},
+"total": {
+"value": "2.5",
+"open": "2.5"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 2.5,
+"displayValue": "2.5"
+}
+},
+"open": {
+"target": {
+"value": 2.5,
+"displayValue": "2.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "3",
+"name": "Total Rebounds"
+},
+"odds": {
+"american": {
+"value": "-167",
+"open": "-164"
+},
+"decimal": {
+"value": "1.59",
+"open": "1.60"
+},
+"fraction": {
+"value": "100/167",
+"open": "25/41"
+},
+"total": {
+"value": "2.5",
+"open": "2.5"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 2.5,
+"displayValue": "2.5"
+}
+},
+"open": {
+"target": {
+"value": 2.5,
+"displayValue": "2.5"
 }
 }
 },
@@ -289,7 +689,7 @@
 },
 "odds": {
 "american": {
-"value": "-115",
+"value": "-116",
 "open": "-115"
 },
 "decimal": {
@@ -297,7 +697,7 @@
 "open": "1.86"
 },
 "fraction": {
-"value": "20/23",
+"value": "25/29",
 "open": "20/23"
 },
 "total": {
@@ -409,15 +809,15 @@
 },
 "odds": {
 "american": {
-"value": "+122",
+"value": "+124",
 "open": "+122"
 },
 "decimal": {
-"value": "2.22",
+"value": "2.24",
 "open": "2.22"
 },
 "fraction": {
-"value": "61/50",
+"value": "31/25",
 "open": "61/50"
 },
 "total": {
@@ -449,15 +849,15 @@
 },
 "odds": {
 "american": {
-"value": "-161",
+"value": "-164",
 "open": "-161"
 },
 "decimal": {
-"value": "1.62",
+"value": "1.60",
 "open": "1.62"
 },
 "fraction": {
-"value": "100/161",
+"value": "25/41",
 "open": "100/161"
 },
 "total": {
@@ -481,6 +881,807 @@
 },
 {
 "athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "87",
+"name": "Total Points and Assists"
+},
+"odds": {
+"american": {
+"value": "-106",
+"open": "-116"
+},
+"decimal": {
+"value": "1.94",
+"open": "1.86"
+},
+"fraction": {
+"value": "50/53",
+"open": "25/29"
+},
+"total": {
+"value": "36.5",
+"open": "35.5"
+}
+},
+"lastUpdated": "2026-12-14T11:44Z",
+"current": {
+"target": {
+"value": 36.5,
+"displayValue": "36.5"
+}
+},
+"open": {
+"target": {
+"value": 35.5,
+"displayValue": "35.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "87",
+"name": "Total Points and Assists"
+},
+"odds": {
+"american": {
+"value": "-124",
+"open": "-113"
+},
+"decimal": {
+"value": "1.80",
+"open": "1.88"
+},
+"fraction": {
+"value": "25/31",
+"open": "100/113"
+},
+"total": {
+"value": "36.5",
+"open": "35.5"
+}
+},
+"lastUpdated": "2026-12-14T11:44Z",
+"current": {
+"target": {
+"value": 36.5,
+"displayValue": "36.5"
+}
+},
+"open": {
+"target": {
+"value": 35.5,
+"displayValue": "35.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "87",
+"name": "Total Points and Assists"
+},
+"odds": {
+"american": {
+"value": "-124",
+"open": "-107"
+},
+"decimal": {
+"value": "1.80",
+"open": "1.93"
+},
+"fraction": {
+"value": "25/31",
+"open": "100/107"
+},
+"total": {
+"value": "16.5",
+"open": "17.5"
+}
+},
+"lastUpdated": "2026-12-14T11:44Z",
+"current": {
+"target": {
+"value": 16.5,
+"displayValue": "16.5"
+}
+},
+"open": {
+"target": {
+"value": 17.5,
+"displayValue": "17.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "87",
+"name": "Total Points and Assists"
+},
+"odds": {
+"american": {
+"value": "-106",
+"open": "-123"
+},
+"decimal": {
+"value": "1.94",
+"open": "1.81"
+},
+"fraction": {
+"value": "50/53",
+"open": "100/123"
+},
+"total": {
+"value": "16.5",
+"open": "17.5"
+}
+},
+"lastUpdated": "2026-12-14T11:44Z",
+"current": {
+"target": {
+"value": 16.5,
+"displayValue": "16.5"
+}
+},
+"open": {
+"target": {
+"value": 17.5,
+"displayValue": "17.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "88",
+"name": "Total Points and Rebounds"
+},
+"odds": {
+"american": {
+"value": "-114",
+"open": "-133"
+},
+"decimal": {
+"value": "1.87",
+"open": "1.75"
+},
+"fraction": {
+"value": "50/57",
+"open": "100/133"
+},
+"total": {
+"value": "9.5",
+"open": "9.5"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 9.5,
+"displayValue": "9.5"
+}
+},
+"open": {
+"target": {
+"value": 9.5,
+"displayValue": "9.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "88",
+"name": "Total Points and Rebounds"
+},
+"odds": {
+"american": {
+"value": "-115",
+"open": "+101"
+},
+"decimal": {
+"value": "1.86",
+"open": "2.01"
+},
+"fraction": {
+"value": "20/23",
+"open": "101/100"
+},
+"total": {
+"value": "9.5",
+"open": "9.5"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 9.5,
+"displayValue": "9.5"
+}
+},
+"open": {
+"target": {
+"value": 9.5,
+"displayValue": "9.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "88",
+"name": "Total Points and Rebounds"
+},
+"odds": {
+"american": {
+"value": "-122",
+"open": "-113"
+},
+"decimal": {
+"value": "1.81",
+"open": "1.88"
+},
+"fraction": {
+"value": "50/61",
+"open": "100/113"
+},
+"total": {
+"value": "33.5",
+"open": "33.5"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 33.5,
+"displayValue": "33.5"
+}
+},
+"open": {
+"target": {
+"value": 33.5,
+"displayValue": "33.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "88",
+"name": "Total Points and Rebounds"
+},
+"odds": {
+"american": {
+"value": "-107",
+"open": "-117"
+},
+"decimal": {
+"value": "1.93",
+"open": "1.85"
+},
+"fraction": {
+"value": "100/107",
+"open": "100/117"
+},
+"total": {
+"value": "33.5",
+"open": "33.5"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 33.5,
+"displayValue": "33.5"
+}
+},
+"open": {
+"target": {
+"value": 33.5,
+"displayValue": "33.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "88",
+"name": "Total Points and Rebounds"
+},
+"odds": {
+"american": {
+"value": "-116",
+"open": "-121"
+},
+"decimal": {
+"value": "1.86",
+"open": "1.82"
+},
+"fraction": {
+"value": "25/29",
+"open": "100/121"
+},
+"total": {
+"value": "16.5",
+"open": "16.5"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 16.5,
+"displayValue": "16.5"
+}
+},
+"open": {
+"target": {
+"value": 16.5,
+"displayValue": "16.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "88",
+"name": "Total Points and Rebounds"
+},
+"odds": {
+"american": {
+"value": "-114",
+"open": "-109"
+},
+"decimal": {
+"value": "1.87",
+"open": "1.91"
+},
+"fraction": {
+"value": "50/57",
+"open": "100/109"
+},
+"total": {
+"value": "16.5",
+"open": "16.5"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 16.5,
+"displayValue": "16.5"
+}
+},
+"open": {
+"target": {
+"value": 16.5,
+"displayValue": "16.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "89",
+"name": "Total Assists and Rebounds"
+},
+"odds": {
+"american": {
+"value": "-135",
+"open": "-126"
+},
+"decimal": {
+"value": "1.74",
+"open": "1.79"
+},
+"fraction": {
+"value": "20/27",
+"open": "50/63"
+},
+"total": {
+"value": "10.5",
+"open": "10.5"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 10.5,
+"displayValue": "10.5"
+}
+},
+"open": {
+"target": {
+"value": 10.5,
+"displayValue": "10.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "89",
+"name": "Total Assists and Rebounds"
+},
+"odds": {
+"american": {
+"value": "+103",
+"open": "-104"
+},
+"decimal": {
+"value": "2.03",
+"open": "1.96"
+},
+"fraction": {
+"value": "103/100",
+"open": "25/26"
+},
+"total": {
+"value": "10.5",
+"open": "10.5"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 10.5,
+"displayValue": "10.5"
+}
+},
+"open": {
+"target": {
+"value": 10.5,
+"displayValue": "10.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "89",
+"name": "Total Assists and Rebounds"
+},
+"odds": {
+"american": {
+"value": "-134",
+"open": "-136"
+},
+"decimal": {
+"value": "1.74",
+"open": "1.73"
+},
+"fraction": {
+"value": "50/67",
+"open": "25/34"
+},
+"total": {
+"value": "4.5",
+"open": "4.5"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 4.5,
+"displayValue": "4.5"
+}
+},
+"open": {
+"target": {
+"value": 4.5,
+"displayValue": "4.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "89",
+"name": "Total Assists and Rebounds"
+},
+"odds": {
+"american": {
+"value": "+102",
+"open": "+103"
+},
+"decimal": {
+"value": "2.02",
+"open": "2.03"
+},
+"fraction": {
+"value": "51/50",
+"open": "103/100"
+},
+"total": {
+"value": "4.5",
+"open": "4.5"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 4.5,
+"displayValue": "4.5"
+}
+},
+"open": {
+"target": {
+"value": 4.5,
+"displayValue": "4.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "90",
+"name": "Total Points, Rebounds, and Assists"
+},
+"odds": {
+"american": {
+"value": "-116",
+"open": "-106"
+},
+"decimal": {
+"value": "1.86",
+"open": "1.94"
+},
+"fraction": {
+"value": "25/29",
+"open": "50/53"
+},
+"total": {
+"value": "40.5",
+"open": "40.5"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 40.5,
+"displayValue": "40.5"
+}
+},
+"open": {
+"target": {
+"value": 40.5,
+"displayValue": "40.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "90",
+"name": "Total Points, Rebounds, and Assists"
+},
+"odds": {
+"american": {
+"value": "-113",
+"open": "-124"
+},
+"decimal": {
+"value": "1.88",
+"open": "1.80"
+},
+"fraction": {
+"value": "100/113",
+"open": "25/31"
+},
+"total": {
+"value": "40.5",
+"open": "40.5"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 40.5,
+"displayValue": "40.5"
+}
+},
+"open": {
+"target": {
+"value": 40.5,
+"displayValue": "40.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "90",
+"name": "Total Points, Rebounds, and Assists"
+},
+"odds": {
+"american": {
+"value": "-108",
+"open": "-114"
+},
+"decimal": {
+"value": "1.92",
+"open": "1.87"
+},
+"fraction": {
+"value": "25/27",
+"open": "50/57"
+},
+"total": {
+"value": "19.5",
+"open": "19.5"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 19.5,
+"displayValue": "19.5"
+}
+},
+"open": {
+"target": {
+"value": 19.5,
+"displayValue": "19.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "90",
+"name": "Total Points, Rebounds, and Assists"
+},
+"odds": {
+"american": {
+"value": "-122",
+"open": "-115"
+},
+"decimal": {
+"value": "1.81",
+"open": "1.86"
+},
+"fraction": {
+"value": "50/61",
+"open": "20/23"
+},
+"total": {
+"value": "19.5",
+"open": "19.5"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 19.5,
+"displayValue": "19.5"
+}
+},
+"open": {
+"target": {
+"value": 19.5,
+"displayValue": "19.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "92",
+"name": "To Record a Double Double"
+},
+"odds": {
+"american": {
+"value": "+467",
+"open": "+488"
+},
+"decimal": {
+"value": "5.67",
+"open": "5.88"
+},
+"fraction": {
+"value": "467/100",
+"open": "122/25"
+},
+"total": {}
+},
+"lastUpdated": "2026-12-14T11:31Z",
+"current": {},
+"open": {}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "94",
+"name": "First Basket"
+},
+"odds": {
+"american": {
+"value": "+720",
+"open": "+720"
+},
+"decimal": {
+"value": "8.20",
+"open": "8.20"
+},
+"fraction": {
+"value": "36/5",
+"open": "36/5"
+},
+"total": {}
+},
+"lastUpdated": "2026-12-14T11:01Z",
+"current": {},
+"open": {}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "94",
+"name": "First Basket"
+},
+"odds": {
+"american": {
+"value": "+425",
+"open": "+425"
+},
+"decimal": {
+"value": "5.25",
+"open": "5.25"
+},
+"fraction": {
+"value": "17/4",
+"open": "17/4"
+},
+"total": {}
+},
+"lastUpdated": "2026-12-14T11:01Z",
+"current": {},
+"open": {}
+},
+{
+"athlete": {
 "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
 },
 "type": {
@@ -489,15 +1690,55 @@
 },
 "odds": {
 "american": {
-"value": "-109",
+"value": "-182",
 "open": "-109"
 },
 "decimal": {
-"value": "1.91",
+"value": "1.54",
 "open": "1.91"
 },
 "fraction": {
-"value": "100/109",
+"value": "50/91",
+"open": "100/109"
+},
+"total": {
+"value": "6+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T09:55Z",
+"current": {
+"target": {
+"value": 6.0,
+"displayValue": "6+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "218",
+"name": "Points Milestones"
+},
+"odds": {
+"american": {
+"value": "+106",
+"open": "-109"
+},
+"decimal": {
+"value": "2.06",
+"open": "1.91"
+},
+"fraction": {
+"value": "53/50",
 "open": "100/109"
 },
 "total": {
@@ -529,15 +1770,15 @@
 },
 "odds": {
 "american": {
-"value": "+182",
+"value": "+216",
 "open": "-109"
 },
 "decimal": {
-"value": "2.82",
+"value": "3.16",
 "open": "1.91"
 },
 "fraction": {
-"value": "91/50",
+"value": "54/25",
 "open": "100/109"
 },
 "total": {
@@ -569,15 +1810,95 @@
 },
 "odds": {
 "american": {
-"value": "+1580",
+"value": "+391",
 "open": "-109"
 },
 "decimal": {
-"value": "16.80",
+"value": "4.91",
 "open": "1.91"
 },
 "fraction": {
-"value": "79/5",
+"value": "391/100",
+"open": "100/109"
+},
+"total": {
+"value": "12+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T09:55Z",
+"current": {
+"target": {
+"value": 12.0,
+"displayValue": "12+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "218",
+"name": "Points Milestones"
+},
+"odds": {
+"american": {
+"value": "+900",
+"open": "-109"
+},
+"decimal": {
+"value": "10.00",
+"open": "1.91"
+},
+"fraction": {
+"value": "9/1",
+"open": "100/109"
+},
+"total": {
+"value": "15+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T09:55Z",
+"current": {
+"target": {
+"value": 15.0,
+"displayValue": "15+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "218",
+"name": "Points Milestones"
+},
+"odds": {
+"american": {
+"value": "+1880",
+"open": "-109"
+},
+"decimal": {
+"value": "19.80",
+"open": "1.91"
+},
+"fraction": {
+"value": "94/5",
 "open": "100/109"
 },
 "total": {
@@ -609,15 +1930,15 @@
 },
 "odds": {
 "american": {
-"value": "+2300",
+"value": "+2800",
 "open": "-109"
 },
 "decimal": {
-"value": "24.00",
+"value": "29.00",
 "open": "1.91"
 },
 "fraction": {
-"value": "23/1",
+"value": "28/1",
 "open": "100/109"
 },
 "total": {
@@ -641,6 +1962,366 @@
 },
 {
 "athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "218",
+"name": "Points Milestones"
+},
+"odds": {
+"american": {
+"value": "-118",
+"open": "-109"
+},
+"decimal": {
+"value": "1.84",
+"open": "1.91"
+},
+"fraction": {
+"value": "50/59",
+"open": "100/109"
+},
+"total": {
+"value": "7+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T11:53Z",
+"current": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "218",
+"name": "Points Milestones"
+},
+"odds": {
+"american": {
+"value": "-1840",
+"open": "-113"
+},
+"decimal": {
+"value": "1.05",
+"open": "1.88"
+},
+"fraction": {
+"value": "5/92",
+"open": "100/113"
+},
+"total": {
+"value": "18+",
+"open": "30+"
+}
+},
+"lastUpdated": "2026-12-14T13:35Z",
+"current": {
+"target": {
+"value": 18.0,
+"displayValue": "18+"
+}
+},
+"open": {
+"target": {
+"value": 30.0,
+"displayValue": "30+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "218",
+"name": "Points Milestones"
+},
+"odds": {
+"american": {
+"value": "-1000",
+"open": "-113"
+},
+"decimal": {
+"value": "1.10",
+"open": "1.88"
+},
+"fraction": {
+"value": "1/10",
+"open": "100/113"
+},
+"total": {
+"value": "20+",
+"open": "30+"
+}
+},
+"lastUpdated": "2026-12-14T13:35Z",
+"current": {
+"target": {
+"value": 20.0,
+"displayValue": "20+"
+}
+},
+"open": {
+"target": {
+"value": 30.0,
+"displayValue": "30+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "218",
+"name": "Points Milestones"
+},
+"odds": {
+"american": {
+"value": "-291",
+"open": "-113"
+},
+"decimal": {
+"value": "1.34",
+"open": "1.88"
+},
+"fraction": {
+"value": "100/291",
+"open": "100/113"
+},
+"total": {
+"value": "25+",
+"open": "30+"
+}
+},
+"lastUpdated": "2026-12-14T13:35Z",
+"current": {
+"target": {
+"value": 25.0,
+"displayValue": "25+"
+}
+},
+"open": {
+"target": {
+"value": 30.0,
+"displayValue": "30+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "218",
+"name": "Points Milestones"
+},
+"odds": {
+"american": {
+"value": "-112",
+"open": "-113"
+},
+"decimal": {
+"value": "1.89",
+"open": "1.88"
+},
+"fraction": {
+"value": "25/28",
+"open": "100/113"
+},
+"total": {
+"value": "30+",
+"open": "30+"
+}
+},
+"lastUpdated": "2026-12-14T13:35Z",
+"current": {
+"target": {
+"value": 30.0,
+"displayValue": "30+"
+}
+},
+"open": {
+"target": {
+"value": 30.0,
+"displayValue": "30+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "218",
+"name": "Points Milestones"
+},
+"odds": {
+"american": {
+"value": "+219",
+"open": "-113"
+},
+"decimal": {
+"value": "3.19",
+"open": "1.88"
+},
+"fraction": {
+"value": "219/100",
+"open": "100/113"
+},
+"total": {
+"value": "35+",
+"open": "30+"
+}
+},
+"lastUpdated": "2026-12-14T13:35Z",
+"current": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+},
+"open": {
+"target": {
+"value": 30.0,
+"displayValue": "30+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "218",
+"name": "Points Milestones"
+},
+"odds": {
+"american": {
+"value": "+521",
+"open": "-113"
+},
+"decimal": {
+"value": "6.21",
+"open": "1.88"
+},
+"fraction": {
+"value": "521/100",
+"open": "100/113"
+},
+"total": {
+"value": "40+",
+"open": "30+"
+}
+},
+"lastUpdated": "2026-12-14T13:35Z",
+"current": {
+"target": {
+"value": 40.0,
+"displayValue": "40+"
+}
+},
+"open": {
+"target": {
+"value": 30.0,
+"displayValue": "30+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "218",
+"name": "Points Milestones"
+},
+"odds": {
+"american": {
+"value": "+1220",
+"open": "-113"
+},
+"decimal": {
+"value": "13.20",
+"open": "1.88"
+},
+"fraction": {
+"value": "61/5",
+"open": "100/113"
+},
+"total": {
+"value": "45+",
+"open": "30+"
+}
+},
+"lastUpdated": "2026-12-14T13:35Z",
+"current": {
+"target": {
+"value": 45.0,
+"displayValue": "45+"
+}
+},
+"open": {
+"target": {
+"value": 30.0,
+"displayValue": "30+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "218",
+"name": "Points Milestones"
+},
+"odds": {
+"american": {
+"value": "+2500",
+"open": "-113"
+},
+"decimal": {
+"value": "26.00",
+"open": "1.88"
+},
+"fraction": {
+"value": "25/1",
+"open": "100/113"
+},
+"total": {
+"value": "50+",
+"open": "30+"
+}
+},
+"lastUpdated": "2026-12-14T13:35Z",
+"current": {
+"target": {
+"value": 50.0,
+"displayValue": "50+"
+}
+},
+"open": {
+"target": {
+"value": 30.0,
+"displayValue": "30+"
+}
+}
+},
+{
+"athlete": {
 "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
 },
 "type": {
@@ -649,15 +2330,15 @@
 },
 "odds": {
 "american": {
-"value": "-960",
+"value": "-860",
 "open": "-118"
 },
 "decimal": {
-"value": "1.10",
+"value": "1.11",
 "open": "1.84"
 },
 "fraction": {
-"value": "5/48",
+"value": "5/43",
 "open": "50/59"
 },
 "total": {
@@ -689,15 +2370,15 @@
 },
 "odds": {
 "american": {
-"value": "-462",
+"value": "-410",
 "open": "-118"
 },
 "decimal": {
-"value": "1.21",
+"value": "1.24",
 "open": "1.84"
 },
 "fraction": {
-"value": "50/231",
+"value": "10/41",
 "open": "50/59"
 },
 "total": {
@@ -729,15 +2410,15 @@
 },
 "odds": {
 "american": {
-"value": "-253",
+"value": "-223",
 "open": "-118"
 },
 "decimal": {
-"value": "1.39",
+"value": "1.44",
 "open": "1.84"
 },
 "fraction": {
-"value": "100/253",
+"value": "100/223",
 "open": "50/59"
 },
 "total": {
@@ -769,15 +2450,15 @@
 },
 "odds": {
 "american": {
-"value": "-118",
+"value": "-105",
 "open": "-118"
 },
 "decimal": {
-"value": "1.84",
+"value": "1.95",
 "open": "1.84"
 },
 "fraction": {
-"value": "50/59",
+"value": "20/21",
 "open": "50/59"
 },
 "total": {
@@ -809,15 +2490,15 @@
 },
 "odds": {
 "american": {
-"value": "+171",
+"value": "+192",
 "open": "-118"
 },
 "decimal": {
-"value": "2.71",
+"value": "2.92",
 "open": "1.84"
 },
 "fraction": {
-"value": "171/100",
+"value": "48/25",
 "open": "50/59"
 },
 "total": {
@@ -849,15 +2530,15 @@
 },
 "odds": {
 "american": {
-"value": "+264",
+"value": "+299",
 "open": "-118"
 },
 "decimal": {
-"value": "3.64",
+"value": "3.99",
 "open": "1.84"
 },
 "fraction": {
-"value": "66/25",
+"value": "299/100",
 "open": "50/59"
 },
 "total": {
@@ -889,15 +2570,15 @@
 },
 "odds": {
 "american": {
-"value": "+760",
+"value": "+870",
 "open": "-118"
 },
 "decimal": {
-"value": "8.60",
+"value": "9.70",
 "open": "1.84"
 },
 "fraction": {
-"value": "38/5",
+"value": "87/10",
 "open": "50/59"
 },
 "total": {
@@ -929,15 +2610,15 @@
 },
 "odds": {
 "american": {
-"value": "+1940",
+"value": "+2100",
 "open": "-118"
 },
 "decimal": {
-"value": "20.40",
+"value": "22.00",
 "open": "1.84"
 },
 "fraction": {
-"value": "97/5",
+"value": "21/1",
 "open": "50/59"
 },
 "total": {
@@ -961,6 +2642,1326 @@
 },
 {
 "athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "-1140",
+"open": "-109"
+},
+"decimal": {
+"value": "1.08",
+"open": "1.91"
+},
+"fraction": {
+"value": "5/57",
+"open": "100/109"
+},
+"total": {
+"value": "4+",
+"open": "7+"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 4.0,
+"displayValue": "4+"
+}
+},
+"open": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "-431",
+"open": "-109"
+},
+"decimal": {
+"value": "1.23",
+"open": "1.91"
+},
+"fraction": {
+"value": "100/431",
+"open": "100/109"
+},
+"total": {
+"value": "5+",
+"open": "7+"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+},
+"open": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "-210",
+"open": "-109"
+},
+"decimal": {
+"value": "1.47",
+"open": "1.91"
+},
+"fraction": {
+"value": "10/21",
+"open": "100/109"
+},
+"total": {
+"value": "6+",
+"open": "7+"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 6.0,
+"displayValue": "6+"
+}
+},
+"open": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "-110",
+"open": "-109"
+},
+"decimal": {
+"value": "1.90",
+"open": "1.91"
+},
+"fraction": {
+"value": "10/11",
+"open": "100/109"
+},
+"total": {
+"value": "7+",
+"open": "7+"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+},
+"open": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+167",
+"open": "-109"
+},
+"decimal": {
+"value": "2.67",
+"open": "1.91"
+},
+"fraction": {
+"value": "167/100",
+"open": "100/109"
+},
+"total": {
+"value": "8+",
+"open": "7+"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+},
+"open": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+301",
+"open": "-109"
+},
+"decimal": {
+"value": "4.01",
+"open": "1.91"
+},
+"fraction": {
+"value": "301/100",
+"open": "100/109"
+},
+"total": {
+"value": "9+",
+"open": "7+"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 9.0,
+"displayValue": "9+"
+}
+},
+"open": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+536",
+"open": "-109"
+},
+"decimal": {
+"value": "6.36",
+"open": "1.91"
+},
+"fraction": {
+"value": "134/25",
+"open": "100/109"
+},
+"total": {
+"value": "10+",
+"open": "7+"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 10.0,
+"displayValue": "10+"
+}
+},
+"open": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+930",
+"open": "-109"
+},
+"decimal": {
+"value": "10.30",
+"open": "1.91"
+},
+"fraction": {
+"value": "93/10",
+"open": "100/109"
+},
+"total": {
+"value": "11+",
+"open": "7+"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 11.0,
+"displayValue": "11+"
+}
+},
+"open": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+1540",
+"open": "-109"
+},
+"decimal": {
+"value": "16.40",
+"open": "1.91"
+},
+"fraction": {
+"value": "77/5",
+"open": "100/109"
+},
+"total": {
+"value": "12+",
+"open": "7+"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 12.0,
+"displayValue": "12+"
+}
+},
+"open": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+2400",
+"open": "-109"
+},
+"decimal": {
+"value": "25.00",
+"open": "1.91"
+},
+"fraction": {
+"value": "24/1",
+"open": "100/109"
+},
+"total": {
+"value": "13+",
+"open": "7+"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 13.0,
+"displayValue": "13+"
+}
+},
+"open": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "-111",
+"open": "-114"
+},
+"decimal": {
+"value": "1.90",
+"open": "1.87"
+},
+"fraction": {
+"value": "100/111",
+"open": "50/57"
+},
+"total": {
+"value": "3+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+221",
+"open": "-114"
+},
+"decimal": {
+"value": "3.21",
+"open": "1.87"
+},
+"fraction": {
+"value": "221/100",
+"open": "50/57"
+},
+"total": {
+"value": "4+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 4.0,
+"displayValue": "4+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+498",
+"open": "-114"
+},
+"decimal": {
+"value": "5.98",
+"open": "1.87"
+},
+"fraction": {
+"value": "249/50",
+"open": "50/57"
+},
+"total": {
+"value": "5+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+1020",
+"open": "-114"
+},
+"decimal": {
+"value": "11.20",
+"open": "1.87"
+},
+"fraction": {
+"value": "51/5",
+"open": "50/57"
+},
+"total": {
+"value": "6+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 6.0,
+"displayValue": "6+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+1900",
+"open": "-114"
+},
+"decimal": {
+"value": "20.00",
+"open": "1.87"
+},
+"fraction": {
+"value": "19/1",
+"open": "50/57"
+},
+"total": {
+"value": "7+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:24Z",
+"current": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-106",
+"open": "-124"
+},
+"decimal": {
+"value": "1.94",
+"open": "1.80"
+},
+"fraction": {
+"value": "50/53",
+"open": "25/31"
+},
+"total": {
+"value": "3+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+217",
+"open": "-124"
+},
+"decimal": {
+"value": "3.17",
+"open": "1.80"
+},
+"fraction": {
+"value": "217/100",
+"open": "25/31"
+},
+"total": {
+"value": "4+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 4.0,
+"displayValue": "4+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+470",
+"open": "-124"
+},
+"decimal": {
+"value": "5.70",
+"open": "1.80"
+},
+"fraction": {
+"value": "47/10",
+"open": "25/31"
+},
+"total": {
+"value": "5+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+930",
+"open": "-124"
+},
+"decimal": {
+"value": "10.30",
+"open": "1.80"
+},
+"fraction": {
+"value": "93/10",
+"open": "25/31"
+},
+"total": {
+"value": "6+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 6.0,
+"displayValue": "6+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+1760",
+"open": "-124"
+},
+"decimal": {
+"value": "18.60",
+"open": "1.80"
+},
+"fraction": {
+"value": "88/5",
+"open": "25/31"
+},
+"total": {
+"value": "7+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+2800",
+"open": "-124"
+},
+"decimal": {
+"value": "29.00",
+"open": "1.80"
+},
+"fraction": {
+"value": "28/1",
+"open": "25/31"
+},
+"total": {
+"value": "8+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-519",
+"open": "+104"
+},
+"decimal": {
+"value": "1.19",
+"open": "2.04"
+},
+"fraction": {
+"value": "100/519",
+"open": "26/25"
+},
+"total": {
+"value": "3+",
+"open": "5+"
+}
+},
+"lastUpdated": "2026-12-14T13:35Z",
+"current": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+},
+"open": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-204",
+"open": "+104"
+},
+"decimal": {
+"value": "1.49",
+"open": "2.04"
+},
+"fraction": {
+"value": "25/51",
+"open": "26/25"
+},
+"total": {
+"value": "4+",
+"open": "5+"
+}
+},
+"lastUpdated": "2026-12-14T13:35Z",
+"current": {
+"target": {
+"value": 4.0,
+"displayValue": "4+"
+}
+},
+"open": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+104",
+"open": "+104"
+},
+"decimal": {
+"value": "2.04",
+"open": "2.04"
+},
+"fraction": {
+"value": "26/25",
+"open": "26/25"
+},
+"total": {
+"value": "5+",
+"open": "5+"
+}
+},
+"lastUpdated": "2026-12-14T13:35Z",
+"current": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+},
+"open": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+414",
+"open": "+104"
+},
+"decimal": {
+"value": "5.14",
+"open": "2.04"
+},
+"fraction": {
+"value": "207/50",
+"open": "26/25"
+},
+"total": {
+"value": "7+",
+"open": "5+"
+}
+},
+"lastUpdated": "2026-12-14T13:35Z",
+"current": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+},
+"open": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+780",
+"open": "+104"
+},
+"decimal": {
+"value": "8.80",
+"open": "2.04"
+},
+"fraction": {
+"value": "39/5",
+"open": "26/25"
+},
+"total": {
+"value": "8+",
+"open": "5+"
+}
+},
+"lastUpdated": "2026-12-14T13:35Z",
+"current": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+},
+"open": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+1380",
+"open": "+104"
+},
+"decimal": {
+"value": "14.80",
+"open": "2.04"
+},
+"fraction": {
+"value": "69/5",
+"open": "26/25"
+},
+"total": {
+"value": "9+",
+"open": "5+"
+}
+},
+"lastUpdated": "2026-12-14T13:35Z",
+"current": {
+"target": {
+"value": 9.0,
+"displayValue": "9+"
+}
+},
+"open": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+2300",
+"open": "+104"
+},
+"decimal": {
+"value": "24.00",
+"open": "2.04"
+},
+"fraction": {
+"value": "23/1",
+"open": "26/25"
+},
+"total": {
+"value": "10+",
+"open": "5+"
+}
+},
+"lastUpdated": "2026-12-14T13:35Z",
+"current": {
+"target": {
+"value": 10.0,
+"displayValue": "10+"
+}
+},
+"open": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+126",
+"open": "+124"
+},
+"decimal": {
+"value": "2.26",
+"open": "2.24"
+},
+"fraction": {
+"value": "63/50",
+"open": "31/25"
+},
+"total": {
+"value": "3+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+303",
+"open": "+124"
+},
+"decimal": {
+"value": "4.03",
+"open": "2.24"
+},
+"fraction": {
+"value": "303/100",
+"open": "31/25"
+},
+"total": {
+"value": "4+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 4.0,
+"displayValue": "4+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+670",
+"open": "+124"
+},
+"decimal": {
+"value": "7.70",
+"open": "2.24"
+},
+"fraction": {
+"value": "67/10",
+"open": "31/25"
+},
+"total": {
+"value": "5+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+1420",
+"open": "+124"
+},
+"decimal": {
+"value": "15.20",
+"open": "2.24"
+},
+"fraction": {
+"value": "71/5",
+"open": "31/25"
+},
+"total": {
+"value": "6+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 6.0,
+"displayValue": "6+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "220",
+"name": "Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+2500",
+"open": "+124"
+},
+"decimal": {
+"value": "26.00",
+"open": "2.24"
+},
+"fraction": {
+"value": "25/1",
+"open": "31/25"
+},
+"total": {
+"value": "7+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:23Z",
+"current": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
 "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
 },
 "type": {
@@ -969,15 +3970,15 @@
 },
 "odds": {
 "american": {
-"value": "-500",
+"value": "-511",
 "open": "-115"
 },
 "decimal": {
-"value": "1.20",
+"value": "1.19",
 "open": "1.86"
 },
 "fraction": {
-"value": "1/5",
+"value": "100/511",
 "open": "20/23"
 },
 "total": {
@@ -1009,15 +4010,15 @@
 },
 "odds": {
 "american": {
-"value": "-114",
+"value": "-113",
 "open": "-115"
 },
 "decimal": {
-"value": "1.87",
+"value": "1.88",
 "open": "1.86"
 },
 "fraction": {
-"value": "50/57",
+"value": "100/113",
 "open": "20/23"
 },
 "total": {
@@ -1049,15 +4050,15 @@
 },
 "odds": {
 "american": {
-"value": "+260",
+"value": "+268",
 "open": "-115"
 },
 "decimal": {
-"value": "3.60",
+"value": "3.68",
 "open": "1.86"
 },
 "fraction": {
-"value": "13/5",
+"value": "67/25",
 "open": "20/23"
 },
 "total": {
@@ -1089,15 +4090,15 @@
 },
 "odds": {
 "american": {
-"value": "+680",
+"value": "+700",
 "open": "-115"
 },
 "decimal": {
-"value": "7.80",
+"value": "8.00",
 "open": "1.86"
 },
 "fraction": {
-"value": "34/5",
+"value": "7/1",
 "open": "20/23"
 },
 "total": {
@@ -1129,15 +4130,15 @@
 },
 "odds": {
 "american": {
-"value": "+1580",
+"value": "+1640",
 "open": "-115"
 },
 "decimal": {
-"value": "16.80",
+"value": "17.40",
 "open": "1.86"
 },
 "fraction": {
-"value": "79/5",
+"value": "82/5",
 "open": "20/23"
 },
 "total": {
@@ -1169,7 +4170,7 @@
 },
 "odds": {
 "american": {
-"value": "-2800",
+"value": "-2700",
 "open": "-141"
 },
 "decimal": {
@@ -1177,7 +4178,7 @@
 "open": "1.70"
 },
 "fraction": {
-"value": "1/28",
+"value": "1/27",
 "open": "100/141"
 },
 "total": {
@@ -1209,7 +4210,7 @@
 },
 "odds": {
 "american": {
-"value": "-420",
+"value": "-422",
 "open": "-141"
 },
 "decimal": {
@@ -1217,7 +4218,7 @@
 "open": "1.70"
 },
 "fraction": {
-"value": "5/21",
+"value": "50/211",
 "open": "100/141"
 },
 "total": {
@@ -1249,15 +4250,15 @@
 },
 "odds": {
 "american": {
-"value": "-140",
+"value": "-142",
 "open": "-141"
 },
 "decimal": {
-"value": "1.71",
+"value": "1.70",
 "open": "1.70"
 },
 "fraction": {
-"value": "5/7",
+"value": "50/71",
 "open": "100/141"
 },
 "total": {
@@ -1289,15 +4290,15 @@
 },
 "odds": {
 "american": {
-"value": "+174",
+"value": "+168",
 "open": "-141"
 },
 "decimal": {
-"value": "2.74",
+"value": "2.68",
 "open": "1.70"
 },
 "fraction": {
-"value": "87/50",
+"value": "42/25",
 "open": "100/141"
 },
 "total": {
@@ -1329,15 +4330,15 @@
 },
 "odds": {
 "american": {
-"value": "+390",
+"value": "+382",
 "open": "-141"
 },
 "decimal": {
-"value": "4.90",
+"value": "4.82",
 "open": "1.70"
 },
 "fraction": {
-"value": "39/10",
+"value": "191/50",
 "open": "100/141"
 },
 "total": {
@@ -1369,15 +4370,15 @@
 },
 "odds": {
 "american": {
-"value": "+880",
+"value": "+830",
 "open": "-141"
 },
 "decimal": {
-"value": "9.80",
+"value": "9.30",
 "open": "1.70"
 },
 "fraction": {
-"value": "44/5",
+"value": "83/10",
 "open": "100/141"
 },
 "total": {
@@ -1409,15 +4410,15 @@
 },
 "odds": {
 "american": {
-"value": "+1760",
+"value": "+1640",
 "open": "-141"
 },
 "decimal": {
-"value": "18.60",
+"value": "17.40",
 "open": "1.70"
 },
 "fraction": {
-"value": "88/5",
+"value": "82/5",
 "open": "100/141"
 },
 "total": {
@@ -1449,15 +4450,15 @@
 },
 "odds": {
 "american": {
-"value": "+2900",
+"value": "+2800",
 "open": "-141"
 },
 "decimal": {
-"value": "30.00",
+"value": "29.00",
 "open": "1.70"
 },
 "fraction": {
-"value": "29/1",
+"value": "28/1",
 "open": "100/141"
 },
 "total": {
@@ -1489,7 +4490,7 @@
 },
 "odds": {
 "american": {
-"value": "-351",
+"value": "-349",
 "open": "+122"
 },
 "decimal": {
@@ -1497,7 +4498,7 @@
 "open": "2.22"
 },
 "fraction": {
-"value": "100/351",
+"value": "100/349",
 "open": "61/50"
 },
 "total": {
@@ -1529,15 +4530,15 @@
 },
 "odds": {
 "american": {
-"value": "+122",
+"value": "+121",
 "open": "+122"
 },
 "decimal": {
-"value": "2.22",
+"value": "2.21",
 "open": "2.22"
 },
 "fraction": {
-"value": "61/50",
+"value": "121/100",
 "open": "61/50"
 },
 "total": {
@@ -1569,15 +4570,55 @@
 },
 "odds": {
 "american": {
-"value": "+950",
+"value": "+366",
 "open": "+122"
 },
 "decimal": {
-"value": "10.50",
+"value": "4.66",
 "open": "2.22"
 },
 "fraction": {
-"value": "19/2",
+"value": "183/50",
+"open": "61/50"
+},
+"total": {
+"value": "3+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-14T09:49Z",
+"current": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "221",
+"name": "3-Point Field Goals Milestones"
+},
+"odds": {
+"american": {
+"value": "+970",
+"open": "+122"
+},
+"decimal": {
+"value": "10.70",
+"open": "2.22"
+},
+"fraction": {
+"value": "97/10",
 "open": "61/50"
 },
 "total": {
@@ -1609,15 +4650,15 @@
 },
 "odds": {
 "american": {
-"value": "+2000",
+"value": "+2100",
 "open": "+122"
 },
 "decimal": {
-"value": "21.00",
+"value": "22.00",
 "open": "2.22"
 },
 "fraction": {
-"value": "20/1",
+"value": "21/1",
 "open": "61/50"
 },
 "total": {
@@ -1636,6 +4677,3406 @@
 "target": {
 "value": 2.0,
 "displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "222",
+"name": "Steals Milestones"
+},
+"odds": {
+"american": {
+"value": "-700",
+"open": "-131"
+},
+"decimal": {
+"value": "1.14",
+"open": "1.76"
+},
+"fraction": {
+"value": "1/7",
+"open": "100/131"
+},
+"total": {
+"value": "1+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-14T11:34Z",
+"current": {
+"target": {
+"value": 1.0,
+"displayValue": "1+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "222",
+"name": "Steals Milestones"
+},
+"odds": {
+"american": {
+"value": "-148",
+"open": "-131"
+},
+"decimal": {
+"value": "1.67",
+"open": "1.76"
+},
+"fraction": {
+"value": "25/37",
+"open": "100/131"
+},
+"total": {
+"value": "2+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-14T11:34Z",
+"current": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "222",
+"name": "Steals Milestones"
+},
+"odds": {
+"american": {
+"value": "+193",
+"open": "-131"
+},
+"decimal": {
+"value": "2.93",
+"open": "1.76"
+},
+"fraction": {
+"value": "193/100",
+"open": "100/131"
+},
+"total": {
+"value": "3+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-14T11:34Z",
+"current": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "222",
+"name": "Steals Milestones"
+},
+"odds": {
+"american": {
+"value": "+477",
+"open": "-131"
+},
+"decimal": {
+"value": "5.77",
+"open": "1.76"
+},
+"fraction": {
+"value": "477/100",
+"open": "100/131"
+},
+"total": {
+"value": "4+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-14T11:34Z",
+"current": {
+"target": {
+"value": 4.0,
+"displayValue": "4+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "222",
+"name": "Steals Milestones"
+},
+"odds": {
+"american": {
+"value": "+1060",
+"open": "-131"
+},
+"decimal": {
+"value": "11.60",
+"open": "1.76"
+},
+"fraction": {
+"value": "53/5",
+"open": "100/131"
+},
+"total": {
+"value": "5+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-14T11:34Z",
+"current": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "222",
+"name": "Steals Milestones"
+},
+"odds": {
+"american": {
+"value": "+1960",
+"open": "-131"
+},
+"decimal": {
+"value": "20.60",
+"open": "1.76"
+},
+"fraction": {
+"value": "98/5",
+"open": "100/131"
+},
+"total": {
+"value": "6+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-14T11:34Z",
+"current": {
+"target": {
+"value": 6.0,
+"displayValue": "6+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "222",
+"name": "Steals Milestones"
+},
+"odds": {
+"american": {
+"value": "-201",
+"open": "-180"
+},
+"decimal": {
+"value": "1.49",
+"open": "1.55"
+},
+"fraction": {
+"value": "100/201",
+"open": "5/9"
+},
+"total": {
+"value": "1+",
+"open": "1+"
+}
+},
+"lastUpdated": "2026-12-14T11:34Z",
+"current": {
+"target": {
+"value": 1.0,
+"displayValue": "1+"
+}
+},
+"open": {
+"target": {
+"value": 1.0,
+"displayValue": "1+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "222",
+"name": "Steals Milestones"
+},
+"odds": {
+"american": {
+"value": "+235",
+"open": "-180"
+},
+"decimal": {
+"value": "3.35",
+"open": "1.55"
+},
+"fraction": {
+"value": "47/20",
+"open": "5/9"
+},
+"total": {
+"value": "2+",
+"open": "1+"
+}
+},
+"lastUpdated": "2026-12-14T11:34Z",
+"current": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+},
+"open": {
+"target": {
+"value": 1.0,
+"displayValue": "1+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "222",
+"name": "Steals Milestones"
+},
+"odds": {
+"american": {
+"value": "+800",
+"open": "-180"
+},
+"decimal": {
+"value": "9.00",
+"open": "1.55"
+},
+"fraction": {
+"value": "8/1",
+"open": "5/9"
+},
+"total": {
+"value": "3+",
+"open": "1+"
+}
+},
+"lastUpdated": "2026-12-14T11:34Z",
+"current": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+},
+"open": {
+"target": {
+"value": 1.0,
+"displayValue": "1+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "222",
+"name": "Steals Milestones"
+},
+"odds": {
+"american": {
+"value": "+2000",
+"open": "-180"
+},
+"decimal": {
+"value": "21.00",
+"open": "1.55"
+},
+"fraction": {
+"value": "20/1",
+"open": "5/9"
+},
+"total": {
+"value": "4+",
+"open": "1+"
+}
+},
+"lastUpdated": "2026-12-14T11:34Z",
+"current": {
+"target": {
+"value": 4.0,
+"displayValue": "4+"
+}
+},
+"open": {
+"target": {
+"value": 1.0,
+"displayValue": "1+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "224",
+"name": "Assists Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "+162",
+"open": "+162"
+},
+"decimal": {
+"value": "2.62",
+"open": "2.62"
+},
+"fraction": {
+"value": "81/50",
+"open": "81/50"
+},
+"total": {
+"value": "3+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:47Z",
+"current": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "225",
+"name": "Points + Assists + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-1000",
+"open": "-106"
+},
+"decimal": {
+"value": "1.10",
+"open": "1.94"
+},
+"fraction": {
+"value": "1/10",
+"open": "50/53"
+},
+"total": {
+"value": "30+",
+"open": "41+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 30.0,
+"displayValue": "30+"
+}
+},
+"open": {
+"target": {
+"value": 41.0,
+"displayValue": "41+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "225",
+"name": "Points + Assists + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-337",
+"open": "-106"
+},
+"decimal": {
+"value": "1.29",
+"open": "1.94"
+},
+"fraction": {
+"value": "100/337",
+"open": "50/53"
+},
+"total": {
+"value": "35+",
+"open": "41+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+},
+"open": {
+"target": {
+"value": 41.0,
+"displayValue": "41+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "225",
+"name": "Points + Assists + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-138",
+"open": "-106"
+},
+"decimal": {
+"value": "1.72",
+"open": "1.94"
+},
+"fraction": {
+"value": "50/69",
+"open": "50/53"
+},
+"total": {
+"value": "40+",
+"open": "41+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 40.0,
+"displayValue": "40+"
+}
+},
+"open": {
+"target": {
+"value": 41.0,
+"displayValue": "41+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "225",
+"name": "Points + Assists + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+166",
+"open": "-106"
+},
+"decimal": {
+"value": "2.66",
+"open": "1.94"
+},
+"fraction": {
+"value": "83/50",
+"open": "50/53"
+},
+"total": {
+"value": "45+",
+"open": "41+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 45.0,
+"displayValue": "45+"
+}
+},
+"open": {
+"target": {
+"value": 41.0,
+"displayValue": "41+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "225",
+"name": "Points + Assists + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+367",
+"open": "-106"
+},
+"decimal": {
+"value": "4.67",
+"open": "1.94"
+},
+"fraction": {
+"value": "367/100",
+"open": "50/53"
+},
+"total": {
+"value": "50+",
+"open": "41+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 50.0,
+"displayValue": "50+"
+}
+},
+"open": {
+"target": {
+"value": 41.0,
+"displayValue": "41+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "225",
+"name": "Points + Assists + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+800",
+"open": "-106"
+},
+"decimal": {
+"value": "9.00",
+"open": "1.94"
+},
+"fraction": {
+"value": "8/1",
+"open": "50/53"
+},
+"total": {
+"value": "55+",
+"open": "41+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 55.0,
+"displayValue": "55+"
+}
+},
+"open": {
+"target": {
+"value": 41.0,
+"displayValue": "41+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "225",
+"name": "Points + Assists + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+1600",
+"open": "-106"
+},
+"decimal": {
+"value": "17.00",
+"open": "1.94"
+},
+"fraction": {
+"value": "16/1",
+"open": "50/53"
+},
+"total": {
+"value": "60+",
+"open": "41+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 60.0,
+"displayValue": "60+"
+}
+},
+"open": {
+"target": {
+"value": 41.0,
+"displayValue": "41+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "225",
+"name": "Points + Assists + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-117",
+"open": "-106"
+},
+"decimal": {
+"value": "1.85",
+"open": "1.94"
+},
+"fraction": {
+"value": "100/117",
+"open": "50/53"
+},
+"total": {
+"value": "41+",
+"open": "41+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 41.0,
+"displayValue": "41+"
+}
+},
+"open": {
+"target": {
+"value": 41.0,
+"displayValue": "41+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "225",
+"name": "Points + Assists + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-1960",
+"open": "-114"
+},
+"decimal": {
+"value": "1.05",
+"open": "1.87"
+},
+"fraction": {
+"value": "5/98",
+"open": "50/57"
+},
+"total": {
+"value": "10+",
+"open": "20+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 10.0,
+"displayValue": "10+"
+}
+},
+"open": {
+"target": {
+"value": 20.0,
+"displayValue": "20+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "225",
+"name": "Points + Assists + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-349",
+"open": "-114"
+},
+"decimal": {
+"value": "1.28",
+"open": "1.87"
+},
+"fraction": {
+"value": "100/349",
+"open": "50/57"
+},
+"total": {
+"value": "15+",
+"open": "20+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 15.0,
+"displayValue": "15+"
+}
+},
+"open": {
+"target": {
+"value": 20.0,
+"displayValue": "20+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "225",
+"name": "Points + Assists + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-111",
+"open": "-114"
+},
+"decimal": {
+"value": "1.90",
+"open": "1.87"
+},
+"fraction": {
+"value": "100/111",
+"open": "50/57"
+},
+"total": {
+"value": "20+",
+"open": "20+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 20.0,
+"displayValue": "20+"
+}
+},
+"open": {
+"target": {
+"value": 20.0,
+"displayValue": "20+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "225",
+"name": "Points + Assists + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+250",
+"open": "-114"
+},
+"decimal": {
+"value": "3.50",
+"open": "1.87"
+},
+"fraction": {
+"value": "5/2",
+"open": "50/57"
+},
+"total": {
+"value": "25+",
+"open": "20+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 25.0,
+"displayValue": "25+"
+}
+},
+"open": {
+"target": {
+"value": 20.0,
+"displayValue": "20+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "225",
+"name": "Points + Assists + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+640",
+"open": "-114"
+},
+"decimal": {
+"value": "7.40",
+"open": "1.87"
+},
+"fraction": {
+"value": "32/5",
+"open": "50/57"
+},
+"total": {
+"value": "30+",
+"open": "20+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 30.0,
+"displayValue": "30+"
+}
+},
+"open": {
+"target": {
+"value": 20.0,
+"displayValue": "20+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "225",
+"name": "Points + Assists + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+1520",
+"open": "-114"
+},
+"decimal": {
+"value": "16.20",
+"open": "1.87"
+},
+"fraction": {
+"value": "76/5",
+"open": "50/57"
+},
+"total": {
+"value": "35+",
+"open": "20+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+},
+"open": {
+"target": {
+"value": 20.0,
+"displayValue": "20+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "226",
+"name": "Points + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "-1440",
+"open": "-116"
+},
+"decimal": {
+"value": "1.06",
+"open": "1.86"
+},
+"fraction": {
+"value": "5/72",
+"open": "25/29"
+},
+"total": {
+"value": "25+",
+"open": "36+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 25.0,
+"displayValue": "25+"
+}
+},
+"open": {
+"target": {
+"value": 36.0,
+"displayValue": "36+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "226",
+"name": "Points + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "-413",
+"open": "-116"
+},
+"decimal": {
+"value": "1.24",
+"open": "1.86"
+},
+"fraction": {
+"value": "100/413",
+"open": "25/29"
+},
+"total": {
+"value": "30+",
+"open": "36+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 30.0,
+"displayValue": "30+"
+}
+},
+"open": {
+"target": {
+"value": 36.0,
+"displayValue": "36+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "226",
+"name": "Points + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "-155",
+"open": "-116"
+},
+"decimal": {
+"value": "1.64",
+"open": "1.86"
+},
+"fraction": {
+"value": "20/31",
+"open": "25/29"
+},
+"total": {
+"value": "35+",
+"open": "36+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+},
+"open": {
+"target": {
+"value": 36.0,
+"displayValue": "36+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "226",
+"name": "Points + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+157",
+"open": "-116"
+},
+"decimal": {
+"value": "2.57",
+"open": "1.86"
+},
+"fraction": {
+"value": "157/100",
+"open": "25/29"
+},
+"total": {
+"value": "40+",
+"open": "36+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 40.0,
+"displayValue": "40+"
+}
+},
+"open": {
+"target": {
+"value": 36.0,
+"displayValue": "36+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "226",
+"name": "Points + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+364",
+"open": "-116"
+},
+"decimal": {
+"value": "4.64",
+"open": "1.86"
+},
+"fraction": {
+"value": "91/25",
+"open": "25/29"
+},
+"total": {
+"value": "45+",
+"open": "36+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 45.0,
+"displayValue": "45+"
+}
+},
+"open": {
+"target": {
+"value": 36.0,
+"displayValue": "36+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "226",
+"name": "Points + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+810",
+"open": "-116"
+},
+"decimal": {
+"value": "9.10",
+"open": "1.86"
+},
+"fraction": {
+"value": "81/10",
+"open": "25/29"
+},
+"total": {
+"value": "50+",
+"open": "36+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 50.0,
+"displayValue": "50+"
+}
+},
+"open": {
+"target": {
+"value": 36.0,
+"displayValue": "36+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "226",
+"name": "Points + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+1660",
+"open": "-116"
+},
+"decimal": {
+"value": "17.60",
+"open": "1.86"
+},
+"fraction": {
+"value": "83/5",
+"open": "25/29"
+},
+"total": {
+"value": "55+",
+"open": "36+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 55.0,
+"displayValue": "55+"
+}
+},
+"open": {
+"target": {
+"value": 36.0,
+"displayValue": "36+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "226",
+"name": "Points + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "-106",
+"open": "-116"
+},
+"decimal": {
+"value": "1.94",
+"open": "1.86"
+},
+"fraction": {
+"value": "50/53",
+"open": "25/29"
+},
+"total": {
+"value": "37+",
+"open": "36+"
+}
+},
+"lastUpdated": "2026-12-14T11:44Z",
+"current": {
+"target": {
+"value": 37.0,
+"displayValue": "37+"
+}
+},
+"open": {
+"target": {
+"value": 36.0,
+"displayValue": "36+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "226",
+"name": "Points + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "-950",
+"open": "-107"
+},
+"decimal": {
+"value": "1.10",
+"open": "1.93"
+},
+"fraction": {
+"value": "2/19",
+"open": "100/107"
+},
+"total": {
+"value": "10+",
+"open": "18+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 10.0,
+"displayValue": "10+"
+}
+},
+"open": {
+"target": {
+"value": 18.0,
+"displayValue": "18+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "226",
+"name": "Points + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "-208",
+"open": "-107"
+},
+"decimal": {
+"value": "1.48",
+"open": "1.93"
+},
+"fraction": {
+"value": "25/52",
+"open": "100/107"
+},
+"total": {
+"value": "15+",
+"open": "18+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 15.0,
+"displayValue": "15+"
+}
+},
+"open": {
+"target": {
+"value": 18.0,
+"displayValue": "18+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "226",
+"name": "Points + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+153",
+"open": "-107"
+},
+"decimal": {
+"value": "2.53",
+"open": "1.93"
+},
+"fraction": {
+"value": "153/100",
+"open": "100/107"
+},
+"total": {
+"value": "20+",
+"open": "18+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 20.0,
+"displayValue": "20+"
+}
+},
+"open": {
+"target": {
+"value": 18.0,
+"displayValue": "18+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "226",
+"name": "Points + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+427",
+"open": "-107"
+},
+"decimal": {
+"value": "5.27",
+"open": "1.93"
+},
+"fraction": {
+"value": "427/100",
+"open": "100/107"
+},
+"total": {
+"value": "25+",
+"open": "18+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 25.0,
+"displayValue": "25+"
+}
+},
+"open": {
+"target": {
+"value": 18.0,
+"displayValue": "18+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "226",
+"name": "Points + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+1120",
+"open": "-107"
+},
+"decimal": {
+"value": "12.20",
+"open": "1.93"
+},
+"fraction": {
+"value": "56/5",
+"open": "100/107"
+},
+"total": {
+"value": "30+",
+"open": "18+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 30.0,
+"displayValue": "30+"
+}
+},
+"open": {
+"target": {
+"value": 18.0,
+"displayValue": "18+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "226",
+"name": "Points + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+2400",
+"open": "-107"
+},
+"decimal": {
+"value": "25.00",
+"open": "1.93"
+},
+"fraction": {
+"value": "24/1",
+"open": "100/107"
+},
+"total": {
+"value": "35+",
+"open": "18+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+},
+"open": {
+"target": {
+"value": 18.0,
+"displayValue": "18+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "226",
+"name": "Points + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "-127",
+"open": "-107"
+},
+"decimal": {
+"value": "1.78",
+"open": "1.93"
+},
+"fraction": {
+"value": "100/127",
+"open": "100/107"
+},
+"total": {
+"value": "17+",
+"open": "18+"
+}
+},
+"lastUpdated": "2026-12-14T11:44Z",
+"current": {
+"target": {
+"value": 17.0,
+"displayValue": "17+"
+}
+},
+"open": {
+"target": {
+"value": 18.0,
+"displayValue": "18+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-770",
+"open": "-133"
+},
+"decimal": {
+"value": "1.12",
+"open": "1.75"
+},
+"fraction": {
+"value": "10/77",
+"open": "100/133"
+},
+"total": {
+"value": "5+",
+"open": "10+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+},
+"open": {
+"target": {
+"value": 10.0,
+"displayValue": "10+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-115",
+"open": "-133"
+},
+"decimal": {
+"value": "1.86",
+"open": "1.75"
+},
+"fraction": {
+"value": "20/23",
+"open": "100/133"
+},
+"total": {
+"value": "10+",
+"open": "10+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 10.0,
+"displayValue": "10+"
+}
+},
+"open": {
+"target": {
+"value": 10.0,
+"displayValue": "10+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+361",
+"open": "-133"
+},
+"decimal": {
+"value": "4.61",
+"open": "1.75"
+},
+"fraction": {
+"value": "361/100",
+"open": "100/133"
+},
+"total": {
+"value": "15+",
+"open": "10+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 15.0,
+"displayValue": "15+"
+}
+},
+"open": {
+"target": {
+"value": 10.0,
+"displayValue": "10+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+1220",
+"open": "-133"
+},
+"decimal": {
+"value": "13.20",
+"open": "1.75"
+},
+"fraction": {
+"value": "61/5",
+"open": "100/133"
+},
+"total": {
+"value": "20+",
+"open": "10+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 20.0,
+"displayValue": "20+"
+}
+},
+"open": {
+"target": {
+"value": 10.0,
+"displayValue": "10+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-3800",
+"open": "+105"
+},
+"decimal": {
+"value": "1.02",
+"open": "2.05"
+},
+"fraction": {
+"value": "1/38",
+"open": "21/20"
+},
+"total": {
+"value": "20+",
+"open": "35+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 20.0,
+"displayValue": "20+"
+}
+},
+"open": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-770",
+"open": "+105"
+},
+"decimal": {
+"value": "1.12",
+"open": "2.05"
+},
+"fraction": {
+"value": "10/77",
+"open": "21/20"
+},
+"total": {
+"value": "25+",
+"open": "35+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 25.0,
+"displayValue": "25+"
+}
+},
+"open": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-254",
+"open": "+105"
+},
+"decimal": {
+"value": "1.39",
+"open": "2.05"
+},
+"fraction": {
+"value": "50/127",
+"open": "21/20"
+},
+"total": {
+"value": "30+",
+"open": "35+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 30.0,
+"displayValue": "30+"
+}
+},
+"open": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-103",
+"open": "+105"
+},
+"decimal": {
+"value": "1.97",
+"open": "2.05"
+},
+"fraction": {
+"value": "100/103",
+"open": "21/20"
+},
+"total": {
+"value": "35+",
+"open": "35+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+},
+"open": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+225",
+"open": "+105"
+},
+"decimal": {
+"value": "3.25",
+"open": "2.05"
+},
+"fraction": {
+"value": "9/4",
+"open": "21/20"
+},
+"total": {
+"value": "40+",
+"open": "35+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 40.0,
+"displayValue": "40+"
+}
+},
+"open": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+507",
+"open": "+105"
+},
+"decimal": {
+"value": "6.07",
+"open": "2.05"
+},
+"fraction": {
+"value": "507/100",
+"open": "21/20"
+},
+"total": {
+"value": "45+",
+"open": "35+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 45.0,
+"displayValue": "45+"
+}
+},
+"open": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+1100",
+"open": "+105"
+},
+"decimal": {
+"value": "12.00",
+"open": "2.05"
+},
+"fraction": {
+"value": "11/1",
+"open": "21/20"
+},
+"total": {
+"value": "50+",
+"open": "35+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 50.0,
+"displayValue": "50+"
+}
+},
+"open": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-123",
+"open": "+105"
+},
+"decimal": {
+"value": "1.81",
+"open": "2.05"
+},
+"fraction": {
+"value": "100/123",
+"open": "21/20"
+},
+"total": {
+"value": "34+",
+"open": "35+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 34.0,
+"displayValue": "34+"
+}
+},
+"open": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+2000",
+"open": "+105"
+},
+"decimal": {
+"value": "21.00",
+"open": "2.05"
+},
+"fraction": {
+"value": "20/1",
+"open": "21/20"
+},
+"total": {
+"value": "55+",
+"open": "35+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 55.0,
+"displayValue": "55+"
+}
+},
+"open": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-790",
+"open": "-121"
+},
+"decimal": {
+"value": "1.12",
+"open": "1.82"
+},
+"fraction": {
+"value": "10/79",
+"open": "100/121"
+},
+"total": {
+"value": "10+",
+"open": "17+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 10.0,
+"displayValue": "10+"
+}
+},
+"open": {
+"target": {
+"value": 17.0,
+"displayValue": "17+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-182",
+"open": "-121"
+},
+"decimal": {
+"value": "1.54",
+"open": "1.82"
+},
+"fraction": {
+"value": "50/91",
+"open": "100/121"
+},
+"total": {
+"value": "15+",
+"open": "17+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 15.0,
+"displayValue": "15+"
+}
+},
+"open": {
+"target": {
+"value": 17.0,
+"displayValue": "17+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+167",
+"open": "-121"
+},
+"decimal": {
+"value": "2.67",
+"open": "1.82"
+},
+"fraction": {
+"value": "167/100",
+"open": "100/121"
+},
+"total": {
+"value": "20+",
+"open": "17+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 20.0,
+"displayValue": "20+"
+}
+},
+"open": {
+"target": {
+"value": 17.0,
+"displayValue": "17+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+468",
+"open": "-121"
+},
+"decimal": {
+"value": "5.68",
+"open": "1.82"
+},
+"fraction": {
+"value": "117/25",
+"open": "100/121"
+},
+"total": {
+"value": "25+",
+"open": "17+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 25.0,
+"displayValue": "25+"
+}
+},
+"open": {
+"target": {
+"value": 17.0,
+"displayValue": "17+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+1180",
+"open": "-121"
+},
+"decimal": {
+"value": "12.80",
+"open": "1.82"
+},
+"fraction": {
+"value": "59/5",
+"open": "100/121"
+},
+"total": {
+"value": "30+",
+"open": "17+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 30.0,
+"displayValue": "30+"
+}
+},
+"open": {
+"target": {
+"value": 17.0,
+"displayValue": "17+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "+2400",
+"open": "-121"
+},
+"decimal": {
+"value": "25.00",
+"open": "1.82"
+},
+"fraction": {
+"value": "24/1",
+"open": "100/121"
+},
+"total": {
+"value": "35+",
+"open": "17+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 35.0,
+"displayValue": "35+"
+}
+},
+"open": {
+"target": {
+"value": 17.0,
+"displayValue": "17+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4277811?lang=en&region=us"
+},
+"type": {
+"id": "227",
+"name": "Points + Rebounds Milestones"
+},
+"odds": {
+"american": {
+"value": "-116",
+"open": "-121"
+},
+"decimal": {
+"value": "1.86",
+"open": "1.82"
+},
+"fraction": {
+"value": "25/29",
+"open": "100/121"
+},
+"total": {
+"value": "17+",
+"open": "17+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 17.0,
+"displayValue": "17+"
+}
+},
+"open": {
+"target": {
+"value": 17.0,
+"displayValue": "17+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "-183",
+"open": "-114"
+},
+"decimal": {
+"value": "1.54",
+"open": "1.87"
+},
+"fraction": {
+"value": "100/183",
+"open": "50/57"
+},
+"total": {
+"value": "2+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "-109",
+"open": "-114"
+},
+"decimal": {
+"value": "1.91",
+"open": "1.87"
+},
+"fraction": {
+"value": "100/109",
+"open": "50/57"
+},
+"total": {
+"value": "3+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "+249",
+"open": "-114"
+},
+"decimal": {
+"value": "3.49",
+"open": "1.87"
+},
+"fraction": {
+"value": "249/100",
+"open": "50/57"
+},
+"total": {
+"value": "4+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 4.0,
+"displayValue": "4+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "+290",
+"open": "-114"
+},
+"decimal": {
+"value": "3.90",
+"open": "1.87"
+},
+"fraction": {
+"value": "29/10",
+"open": "50/57"
+},
+"total": {
+"value": "5+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3907498?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "+479",
+"open": "-114"
+},
+"decimal": {
+"value": "5.79",
+"open": "1.87"
+},
+"fraction": {
+"value": "479/100",
+"open": "50/57"
+},
+"total": {
+"value": "6+",
+"open": "3+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 6.0,
+"displayValue": "6+"
+}
+},
+"open": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "-1420",
+"open": "-115"
+},
+"decimal": {
+"value": "1.07",
+"open": "1.86"
+},
+"fraction": {
+"value": "5/71",
+"open": "20/23"
+},
+"total": {
+"value": "3+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "-930",
+"open": "-115"
+},
+"decimal": {
+"value": "1.10",
+"open": "1.86"
+},
+"fraction": {
+"value": "10/93",
+"open": "20/23"
+},
+"total": {
+"value": "4+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 4.0,
+"displayValue": "4+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "-452",
+"open": "-115"
+},
+"decimal": {
+"value": "1.22",
+"open": "1.86"
+},
+"fraction": {
+"value": "25/113",
+"open": "20/23"
+},
+"total": {
+"value": "5+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "-297",
+"open": "-115"
+},
+"decimal": {
+"value": "1.33",
+"open": "1.86"
+},
+"fraction": {
+"value": "100/297",
+"open": "20/23"
+},
+"total": {
+"value": "6+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 6.0,
+"displayValue": "6+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "-186",
+"open": "-115"
+},
+"decimal": {
+"value": "1.53",
+"open": "1.86"
+},
+"fraction": {
+"value": "50/93",
+"open": "20/23"
+},
+"total": {
+"value": "7+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 7.0,
+"displayValue": "7+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "-124",
+"open": "-115"
+},
+"decimal": {
+"value": "1.80",
+"open": "1.86"
+},
+"fraction": {
+"value": "25/31",
+"open": "20/23"
+},
+"total": {
+"value": "8+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "+119",
+"open": "-115"
+},
+"decimal": {
+"value": "2.19",
+"open": "1.86"
+},
+"fraction": {
+"value": "119/100",
+"open": "20/23"
+},
+"total": {
+"value": "9+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 9.0,
+"displayValue": "9+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "+172",
+"open": "-115"
+},
+"decimal": {
+"value": "2.72",
+"open": "1.86"
+},
+"fraction": {
+"value": "43/25",
+"open": "20/23"
+},
+"total": {
+"value": "10+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 10.0,
+"displayValue": "10+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "+246",
+"open": "-115"
+},
+"decimal": {
+"value": "3.46",
+"open": "1.86"
+},
+"fraction": {
+"value": "123/50",
+"open": "20/23"
+},
+"total": {
+"value": "11+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 11.0,
+"displayValue": "11+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "+353",
+"open": "-115"
+},
+"decimal": {
+"value": "4.53",
+"open": "1.86"
+},
+"fraction": {
+"value": "353/100",
+"open": "20/23"
+},
+"total": {
+"value": "12+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 12.0,
+"displayValue": "12+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "+510",
+"open": "-115"
+},
+"decimal": {
+"value": "6.10",
+"open": "1.86"
+},
+"fraction": {
+"value": "51/10",
+"open": "20/23"
+},
+"total": {
+"value": "13+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 13.0,
+"displayValue": "13+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "+740",
+"open": "-115"
+},
+"decimal": {
+"value": "8.40",
+"open": "1.86"
+},
+"fraction": {
+"value": "37/5",
+"open": "20/23"
+},
+"total": {
+"value": "14+",
+"open": "8+"
+}
+},
+"lastUpdated": "2026-12-14T11:43Z",
+"current": {
+"target": {
+"value": 14.0,
+"displayValue": "14+"
+}
+},
+"open": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "229",
+"name": "Rebounds Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "+136",
+"open": "+136"
+},
+"decimal": {
+"value": "2.36",
+"open": "2.36"
+},
+"fraction": {
+"value": "34/25",
+"open": "34/25"
+},
+"total": {
+"value": "2+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-14T11:47Z",
+"current": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "327",
+"name": "Rebounds + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "-650",
+"open": "+120"
+},
+"decimal": {
+"value": "1.15",
+"open": "2.20"
+},
+"fraction": {
+"value": "2/13",
+"open": "6/5"
+},
+"total": {
+"value": "8+",
+"open": "12+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 8.0,
+"displayValue": "8+"
+}
+},
+"open": {
+"target": {
+"value": 12.0,
+"displayValue": "12+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "327",
+"name": "Rebounds + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "-220",
+"open": "+120"
+},
+"decimal": {
+"value": "1.45",
+"open": "2.20"
+},
+"fraction": {
+"value": "5/11",
+"open": "6/5"
+},
+"total": {
+"value": "10+",
+"open": "12+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 10.0,
+"displayValue": "10+"
+}
+},
+"open": {
+"target": {
+"value": 12.0,
+"displayValue": "12+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "327",
+"name": "Rebounds + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "-135",
+"open": "+120"
+},
+"decimal": {
+"value": "1.74",
+"open": "2.20"
+},
+"fraction": {
+"value": "20/27",
+"open": "6/5"
+},
+"total": {
+"value": "11+",
+"open": "12+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 11.0,
+"displayValue": "11+"
+}
+},
+"open": {
+"target": {
+"value": 12.0,
+"displayValue": "12+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "327",
+"name": "Rebounds + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+115",
+"open": "+120"
+},
+"decimal": {
+"value": "2.15",
+"open": "2.20"
+},
+"fraction": {
+"value": "23/20",
+"open": "6/5"
+},
+"total": {
+"value": "12+",
+"open": "12+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 12.0,
+"displayValue": "12+"
+}
+},
+"open": {
+"target": {
+"value": 12.0,
+"displayValue": "12+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "327",
+"name": "Rebounds + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+425",
+"open": "+120"
+},
+"decimal": {
+"value": "5.25",
+"open": "2.20"
+},
+"fraction": {
+"value": "17/4",
+"open": "6/5"
+},
+"total": {
+"value": "15+",
+"open": "12+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 15.0,
+"displayValue": "15+"
+}
+},
+"open": {
+"target": {
+"value": 12.0,
+"displayValue": "12+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "327",
+"name": "Rebounds + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+1400",
+"open": "+120"
+},
+"decimal": {
+"value": "15.00",
+"open": "2.20"
+},
+"fraction": {
+"value": "14/1",
+"open": "6/5"
+},
+"total": {
+"value": "18+",
+"open": "12+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 18.0,
+"displayValue": "18+"
+}
+},
+"open": {
+"target": {
+"value": 12.0,
+"displayValue": "12+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4066457?lang=en&region=us"
+},
+"type": {
+"id": "327",
+"name": "Rebounds + Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+2500",
+"open": "+120"
+},
+"decimal": {
+"value": "26.00",
+"open": "2.20"
+},
+"fraction": {
+"value": "25/1",
+"open": "6/5"
+},
+"total": {
+"value": "20+",
+"open": "12+"
+}
+},
+"lastUpdated": "2026-12-14T11:41Z",
+"current": {
+"target": {
+"value": 20.0,
+"displayValue": "20+"
+}
+},
+"open": {
+"target": {
+"value": 12.0,
+"displayValue": "12+"
 }
 }
 }
