@@ -21195,5 +21195,42 @@
   "published_at": "2026-12-16T08:15:04+00:00",
   "status": "pending",
   "profit": null
+ },
+ {
+  "id": "confidence:2026-12-16:NBA-20261216-NY-NO-20:moneyline:away",
+  "tier": "confidence",
+  "date": "2026-12-16",
+  "league": "NBA",
+  "game_id": "NBA-20261216-NY-NO-20",
+  "start": "2026-12-17T01:00:00",
+  "home": "NO",
+  "away": "NY",
+  "label": "NY ML",
+  "market": "moneyline",
+  "side": "away",
+  "line": null,
+  "price": -254.0,
+  "p": 0.7037,
+  "lower": 0.7037,
+  "p_model": 0.7357,
+  "upper": 0.7038,
+  "fair": 0.6969,
+  "edge": 0.0068,
+  "ev": -0.0192,
+  "value_line": -230,
+  "stake": 0.0,
+  "reasons": [
+   "calibrated P(win)=70.4% \u2265 70%",
+   "80% credible band 70.4%\u201370.4% (lower \u2265 62%)",
+   "price -254 needs 71.8%; EV -1.9% per unit",
+   "no-vig market 69.7% \u2192 edge +0.7%",
+   "home-win components: kalman 27.4%, elo 25.0%, pattern 27.4%",
+   "adjustments: timezones -0.50, travel -0.41, news_margin_mean -0.19, rest -0.02",
+   "news: Karlo Matkovic (NO, out) P(plays)=5% impact\u22480.13\u00b10.30",
+   "market check: model 73.6% vs books 69.7% -> 70.4% (keeps 17% of the model's disagreement, learned from graded games)"
+  ],
+  "published_at": "2026-12-16T23:12:54+00:00",
+  "status": "pending",
+  "profit": null
  }
 ]
