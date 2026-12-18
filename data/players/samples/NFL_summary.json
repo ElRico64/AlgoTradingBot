@@ -1,7 +1,7 @@
 {
 "header": {
-"id": "401873123",
-"uid": "s:20~l:28~e:401873123",
+"id": "401873124",
+"uid": "s:20~l:28~e:401873124",
 "season": {
 "year": 2026,
 "current": true,
@@ -10,16 +10,16 @@
 "timeValid": true,
 "competitions": [
 {
-"id": "401873123",
-"guid": "4612c35c-ca5b-31fc-aeb4-1492b6b4f2b5",
-"uid": "s:20~l:28~e:401873123~c:401873123",
-"date": "2026-12-15T01:15Z",
+"id": "401873124",
+"guid": "a7984ea1-51f7-3ef9-a55e-fb75cf3a9aa3",
+"uid": "s:20~l:28~e:401873124~c:401873124",
+"date": "2026-12-18T01:15Z",
 "neutralSite": false,
 "conferenceCompetition": false,
 "boxscoreAvailable": true,
 "commentaryAvailable": false,
 "liveAvailable": false,
-"onWatchESPN": true,
+"onWatchESPN": false,
 "recent": true,
 "wallclockAvailable": true,
 "marquee": true,
@@ -27,273 +27,25 @@
 "playByPlaySource": "full",
 "competitors": [
 {
-"id": "30",
-"uid": "s:20~l:28~t:30",
+"id": "24",
+"uid": "s:20~l:28~t:24",
 "order": 0,
 "homeAway": "home",
-"winner": true,
-"team": {
-"id": "30",
-"guid": "ca6fb778-cbf6-d9a3-3e93-01230335fcab",
-"uid": "s:20~l:28~t:30",
-"location": "Jacksonville",
-"name": "Jaguars",
-"nickname": "Jaguars",
-"abbreviation": "JAX",
-"displayName": "Jacksonville Jaguars",
-"color": "007487",
-"alternateColor": "d7a22a",
-"logos": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2024-06-25T18:50Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/jax.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2024-06-25T18:50Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"scoreboard"
-],
-"lastUpdated": "2024-06-25T18:50Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/jax.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"scoreboard",
-"dark"
-],
-"lastUpdated": "2024-06-25T18:50Z"
-},
-{
-"href": "https://a.espncdn.com/guid/ca6fb778-cbf6-d9a3-3e93-01230335fcab/logos/grayscale.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"grayscale"
-],
-"lastUpdated": "2026-03-31T12:52Z"
-},
-{
-"href": "https://a.espncdn.com/guid/ca6fb778-cbf6-d9a3-3e93-01230335fcab/logos/primary_logo_on_white_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_on_white_color"
-],
-"lastUpdated": "2026-07-22T20:30Z"
-},
-{
-"href": "https://a.espncdn.com/guid/ca6fb778-cbf6-d9a3-3e93-01230335fcab/logos/primary_logo_on_black_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_on_black_color"
-],
-"lastUpdated": "2026-07-22T20:30Z"
-},
-{
-"href": "https://a.espncdn.com/guid/ca6fb778-cbf6-d9a3-3e93-01230335fcab/logos/primary_logo_on_primary_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_on_primary_color"
-],
-"lastUpdated": "2026-07-22T20:30Z"
-},
-{
-"href": "https://a.espncdn.com/guid/ca6fb778-cbf6-d9a3-3e93-01230335fcab/logos/primary_logo_on_secondary_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_on_secondary_color"
-],
-"lastUpdated": "2026-07-22T20:30Z"
-},
-{
-"href": "https://a.espncdn.com/guid/ca6fb778-cbf6-d9a3-3e93-01230335fcab/logos/primary_logo_black.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_black"
-],
-"lastUpdated": "2026-07-22T20:30Z"
-},
-{
-"href": "https://a.espncdn.com/guid/ca6fb778-cbf6-d9a3-3e93-01230335fcab/logos/primary_logo_white.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_white"
-],
-"lastUpdated": "2026-07-22T20:30Z"
-},
-{
-"href": "https://a.espncdn.com/guid/ca6fb778-cbf6-d9a3-3e93-01230335fcab/logos/secondary_logo_on_white_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_on_white_color"
-],
-"lastUpdated": "2026-07-22T20:30Z"
-},
-{
-"href": "https://a.espncdn.com/guid/ca6fb778-cbf6-d9a3-3e93-01230335fcab/logos/secondary_logo_on_black_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_on_black_color"
-],
-"lastUpdated": "2026-07-22T20:30Z"
-},
-{
-"href": "https://a.espncdn.com/guid/ca6fb778-cbf6-d9a3-3e93-01230335fcab/logos/secondary_logo_on_primary_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_on_primary_color"
-],
-"lastUpdated": "2026-07-22T20:30Z"
-},
-{
-"href": "https://a.espncdn.com/guid/ca6fb778-cbf6-d9a3-3e93-01230335fcab/logos/secondary_logo_on_secondary_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_on_secondary_color"
-],
-"lastUpdated": "2026-07-22T20:30Z"
-},
-{
-"href": "https://a.espncdn.com/guid/ca6fb778-cbf6-d9a3-3e93-01230335fcab/logos/secondary_logo_black.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_black"
-],
-"lastUpdated": "2026-07-22T20:30Z"
-},
-{
-"href": "https://a.espncdn.com/guid/ca6fb778-cbf6-d9a3-3e93-01230335fcab/logos/secondary_logo_white.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_white"
-],
-"lastUpdated": "2026-07-22T20:30Z"
-}
-],
-"links": [
-{
-"rel": [
-"clubhouse",
-"desktop",
-"team"
-],
-"href": "https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars",
-"text": "Clubhouse"
-}
-]
-},
-"score": "27",
-"linescores": [
-{
-"displayValue": "3"
-},
-{
-"displayValue": "14"
-},
-{
-"displayValue": "3"
-},
-{
-"displayValue": "7"
-}
-],
-"record": [
-{
-"type": "total",
-"summary": "9-4",
-"displayValue": "9-4"
-},
-{
-"type": "home",
-"summary": "6-1",
-"displayValue": "6-1"
-}
-],
-"possession": false
-},
-{
-"id": "23",
-"uid": "s:20~l:28~t:23",
-"order": 1,
-"homeAway": "away",
 "winner": false,
 "team": {
-"id": "23",
-"guid": "debcd592-8d53-71f1-fc15-5c8b8ef9df6e",
-"uid": "s:20~l:28~t:23",
-"location": "Pittsburgh",
-"name": "Steelers",
-"nickname": "Steelers",
-"abbreviation": "PIT",
-"displayName": "Pittsburgh Steelers",
-"color": "000000",
-"alternateColor": "ffb612",
+"id": "24",
+"guid": "84caf62b-c753-71ea-a787-44fd224a4294",
+"uid": "s:20~l:28~t:24",
+"location": "Los Angeles",
+"name": "Chargers",
+"nickname": "Chargers",
+"abbreviation": "LAC",
+"displayName": "Los Angeles Chargers",
+"color": "0080c6",
+"alternateColor": "ffc20e",
 "logos": [
 {
-"href": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+"href": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -301,10 +53,10 @@
 "full",
 "default"
 ],
-"lastUpdated": "2024-06-25T18:56Z"
+"lastUpdated": "2024-06-25T18:52Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/pit.png",
+"href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lac.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -312,10 +64,10 @@
 "full",
 "dark"
 ],
-"lastUpdated": "2024-06-25T18:56Z"
+"lastUpdated": "2024-06-25T18:52Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+"href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -323,10 +75,10 @@
 "full",
 "scoreboard"
 ],
-"lastUpdated": "2024-06-25T18:56Z"
+"lastUpdated": "2024-06-25T18:51Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/pit.png",
+"href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lac.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -335,10 +87,10 @@
 "scoreboard",
 "dark"
 ],
-"lastUpdated": "2024-06-25T18:56Z"
+"lastUpdated": "2024-06-25T18:52Z"
 },
 {
-"href": "https://a.espncdn.com/guid/debcd592-8d53-71f1-fc15-5c8b8ef9df6e/logos/grayscale.png",
+"href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/grayscale.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -349,7 +101,7 @@
 "lastUpdated": "2026-03-31T12:53Z"
 },
 {
-"href": "https://a.espncdn.com/guid/debcd592-8d53-71f1-fc15-5c8b8ef9df6e/logos/primary_logo_on_white_color.png",
+"href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_on_white_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -360,7 +112,7 @@
 "lastUpdated": "2026-07-22T20:30Z"
 },
 {
-"href": "https://a.espncdn.com/guid/debcd592-8d53-71f1-fc15-5c8b8ef9df6e/logos/primary_logo_on_black_color.png",
+"href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_on_black_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -371,7 +123,7 @@
 "lastUpdated": "2026-07-22T20:30Z"
 },
 {
-"href": "https://a.espncdn.com/guid/debcd592-8d53-71f1-fc15-5c8b8ef9df6e/logos/primary_logo_on_primary_color.png",
+"href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_on_primary_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -382,7 +134,7 @@
 "lastUpdated": "2026-07-22T20:30Z"
 },
 {
-"href": "https://a.espncdn.com/guid/debcd592-8d53-71f1-fc15-5c8b8ef9df6e/logos/primary_logo_on_secondary_color.png",
+"href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_on_secondary_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -393,7 +145,7 @@
 "lastUpdated": "2026-07-22T20:30Z"
 },
 {
-"href": "https://a.espncdn.com/guid/debcd592-8d53-71f1-fc15-5c8b8ef9df6e/logos/primary_logo_black.png",
+"href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_black.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -404,7 +156,7 @@
 "lastUpdated": "2026-07-22T20:30Z"
 },
 {
-"href": "https://a.espncdn.com/guid/debcd592-8d53-71f1-fc15-5c8b8ef9df6e/logos/primary_logo_white.png",
+"href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_white.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -415,7 +167,7 @@
 "lastUpdated": "2026-07-22T20:30Z"
 },
 {
-"href": "https://a.espncdn.com/guid/debcd592-8d53-71f1-fc15-5c8b8ef9df6e/logos/secondary_logo_on_white_color.png",
+"href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_on_white_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -426,7 +178,7 @@
 "lastUpdated": "2026-07-22T20:30Z"
 },
 {
-"href": "https://a.espncdn.com/guid/debcd592-8d53-71f1-fc15-5c8b8ef9df6e/logos/secondary_logo_on_black_color.png",
+"href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_on_black_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -437,7 +189,7 @@
 "lastUpdated": "2026-07-22T20:30Z"
 },
 {
-"href": "https://a.espncdn.com/guid/debcd592-8d53-71f1-fc15-5c8b8ef9df6e/logos/secondary_logo_on_primary_color.png",
+"href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_on_primary_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -448,7 +200,7 @@
 "lastUpdated": "2026-07-22T20:30Z"
 },
 {
-"href": "https://a.espncdn.com/guid/debcd592-8d53-71f1-fc15-5c8b8ef9df6e/logos/secondary_logo_on_secondary_color.png",
+"href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_on_secondary_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -459,7 +211,7 @@
 "lastUpdated": "2026-07-22T20:30Z"
 },
 {
-"href": "https://a.espncdn.com/guid/debcd592-8d53-71f1-fc15-5c8b8ef9df6e/logos/secondary_logo_black.png",
+"href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_black.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -470,7 +222,7 @@
 "lastUpdated": "2026-07-22T20:30Z"
 },
 {
-"href": "https://a.espncdn.com/guid/debcd592-8d53-71f1-fc15-5c8b8ef9df6e/logos/secondary_logo_white.png",
+"href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_white.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -488,36 +240,284 @@
 "desktop",
 "team"
 ],
-"href": "https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers",
+"href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers",
 "text": "Clubhouse"
 }
 ]
 },
-"score": "9",
+"score": "21",
 "linescores": [
 {
-"displayValue": "3"
-},
-{
-"displayValue": "3"
-},
-{
-"displayValue": "3"
+"displayValue": "7"
 },
 {
 "displayValue": "0"
+},
+{
+"displayValue": "0"
+},
+{
+"displayValue": "14"
 }
 ],
 "record": [
 {
 "type": "total",
-"summary": "8-5",
-"displayValue": "8-5"
+"summary": "2-12",
+"displayValue": "2-12"
+},
+{
+"type": "home",
+"summary": "0-7",
+"displayValue": "0-7"
+}
+],
+"possession": false
+},
+{
+"id": "25",
+"uid": "s:20~l:28~t:25",
+"order": 1,
+"homeAway": "away",
+"winner": true,
+"team": {
+"id": "25",
+"guid": "985a261f-296c-c95c-32a5-addc4df75001",
+"uid": "s:20~l:28~t:25",
+"location": "San Francisco",
+"name": "49ers",
+"nickname": "49ers",
+"abbreviation": "SF",
+"displayName": "San Francisco 49ers",
+"color": "aa0000",
+"alternateColor": "b3995d",
+"logos": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2024-06-25T18:56Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2024-06-25T18:56Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"scoreboard"
+],
+"lastUpdated": "2024-06-25T18:56Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"scoreboard",
+"dark"
+],
+"lastUpdated": "2024-06-25T18:57Z"
+},
+{
+"href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/grayscale.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"grayscale"
+],
+"lastUpdated": "2026-03-31T12:54Z"
+},
+{
+"href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-22T20:30Z"
+},
+{
+"href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-22T20:30Z"
+},
+{
+"href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-22T20:30Z"
+},
+{
+"href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-22T20:30Z"
+},
+{
+"href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_black"
+],
+"lastUpdated": "2026-07-22T20:30Z"
+},
+{
+"href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_white"
+],
+"lastUpdated": "2026-07-22T20:30Z"
+},
+{
+"href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-22T20:30Z"
+},
+{
+"href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-22T20:30Z"
+},
+{
+"href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-22T20:30Z"
+},
+{
+"href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-22T20:30Z"
+},
+{
+"href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_black"
+],
+"lastUpdated": "2026-07-22T20:30Z"
+},
+{
+"href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_white"
+],
+"lastUpdated": "2026-07-22T20:30Z"
+}
+],
+"links": [
+{
+"rel": [
+"clubhouse",
+"desktop",
+"team"
+],
+"href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
+"text": "Clubhouse"
+}
+]
+},
+"score": "31",
+"linescores": [
+{
+"displayValue": "14"
+},
+{
+"displayValue": "7"
+},
+{
+"displayValue": "7"
+},
+{
+"displayValue": "3"
+}
+],
+"record": [
+{
+"type": "total",
+"summary": "13-1",
+"displayValue": "13-1"
 },
 {
 "type": "road",
-"summary": "2-5",
-"displayValue": "2-5"
+"summary": "5-1",
+"displayValue": "5-1"
 }
 ],
 "possession": false
@@ -538,15 +538,15 @@
 "broadcasts": [
 {
 "type": {
-"id": "1",
-"shortName": "TV"
+"id": "4",
+"shortName": "Streaming"
 },
 "market": {
 "id": "1",
 "type": "National"
 },
 "media": {
-"shortName": "ESPN"
+"shortName": "Prime Video"
 },
 "lang": "en",
 "region": "us",
@@ -563,7 +563,7 @@
 "desktop",
 "event"
 ],
-"href": "https://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars",
+"href": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers",
 "text": "Gamecast",
 "shortText": "Summary",
 "isExternal": false,
@@ -575,7 +575,7 @@
 "desktop",
 "event"
 ],
-"href": "https://www.espn.com/nfl/recap?gameId=401873123",
+"href": "https://www.espn.com/nfl/recap?gameId=401873124",
 "text": "Recap",
 "shortText": "Recap",
 "isExternal": false,
@@ -587,7 +587,7 @@
 "desktop",
 "event"
 ],
-"href": "https://www.espn.com/nfl/boxscore/_/gameId/401873123",
+"href": "https://www.espn.com/nfl/boxscore/_/gameId/401873124",
 "text": "Box Score",
 "shortText": "Box Score",
 "isExternal": false,
@@ -599,7 +599,7 @@
 "desktop",
 "event"
 ],
-"href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873123",
+"href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873124",
 "text": "Play-by-Play",
 "shortText": "Play-by-Play",
 "isExternal": false,
@@ -611,7 +611,7 @@
 "desktop",
 "event"
 ],
-"href": "https://www.espn.com/nfl/matchup?gameId=401873123",
+"href": "https://www.espn.com/nfl/matchup?gameId=401873124",
 "text": "Team Stats",
 "shortText": "Team Stats",
 "isExternal": false,
@@ -623,14 +623,14 @@
 "desktop",
 "event"
 ],
-"href": "https://www.espn.com/nfl/video?gameId=401873123",
+"href": "https://www.espn.com/nfl/video?gameId=401873124",
 "text": "Videos",
 "shortText": "Videos",
 "isExternal": false,
 "isPremium": false
 }
 ],
-"week": 14,
+"week": 15,
 "league": {
 "id": "28",
 "uid": "s:20~l:28",
@@ -838,7 +838,7 @@
 },
 "marquee": {
 "title": "Super Bowl LXI Champs",
-"postGameHeadline": "Jaguars Win!",
+"postGameHeadline": "49ers Win!",
 "colors": {
 "primary": "8B9497",
 "secondary": "8B9497",
@@ -909,7 +909,7 @@
 "event",
 "homefeed"
 ],
-"href": "https://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars",
+"href": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers",
 "text": "Gamecast",
 "shortText": "Summary"
 },
@@ -921,7 +921,7 @@
 "event",
 "homefeed"
 ],
-"href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873123",
+"href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873124",
 "text": "Gamecast",
 "shortText": "Gamecast"
 },
@@ -932,7 +932,7 @@
 "event",
 "pivot"
 ],
-"href": "https://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars",
+"href": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers",
 "text": "Gamecast",
 "shortText": "Summary"
 },
@@ -944,7 +944,7 @@
 "event",
 "pivot"
 ],
-"href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873123",
+"href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873124",
 "text": "Gamecast",
 "shortText": "Gamecast"
 },
@@ -955,7 +955,7 @@
 "event",
 "pivot"
 ],
-"href": "https://www.espn.com/nfl/boxscore/_/gameId/401873123",
+"href": "https://www.espn.com/nfl/boxscore/_/gameId/401873124",
 "text": "Box Score",
 "shortText": "Box Score"
 },
@@ -967,7 +967,7 @@
 "event",
 "pivot"
 ],
-"href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873123",
+"href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873124",
 "text": "Box Score",
 "shortText": "Box Score"
 }
@@ -978,17 +978,17 @@
 "players": [
 {
 "team": {
-"id": "23",
-"uid": "s:20~l:28~t:23",
-"slug": "pittsburgh-steelers",
-"location": "Pittsburgh",
-"name": "Steelers",
-"abbreviation": "PIT",
-"displayName": "Pittsburgh Steelers",
-"shortDisplayName": "Steelers",
-"color": "000000",
-"alternateColor": "ffb612",
-"logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png"
+"id": "25",
+"uid": "s:20~l:28~t:25",
+"slug": "san-francisco-49ers",
+"location": "San Francisco",
+"name": "49ers",
+"abbreviation": "SF",
+"displayName": "San Francisco 49ers",
+"shortDisplayName": "49ers",
+"color": "aa0000",
+"alternateColor": "b3995d",
+"logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png"
 },
 "statistics": [
 {
@@ -1003,7 +1003,7 @@
 "adjQBR",
 "QBRating"
 ],
-"text": "Pittsburgh Passing",
+"text": "San Francisco Passing",
 "labels": [
 "C/ATT",
 "YDS",
@@ -1027,12 +1027,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "3116407",
-"uid": "s:20~l:28~a:3116407",
-"guid": "779f3cff-73eb-dcb6-1327-48a95fa9d491",
-"firstName": "Mason",
-"lastName": "Rudolph",
-"displayName": "Mason Rudolph",
+"id": "4361741",
+"uid": "s:20~l:28~a:4361741",
+"guid": "d2e39a38-732d-5a24-f242-a4f9de87dabe",
+"firstName": "Brock",
+"lastName": "Purdy",
+"displayName": "Brock Purdy",
 "links": [
 {
 "rel": [
@@ -1040,37 +1040,37 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/3116407/mason-rudolph",
+"href": "https://www.espn.com/nfl/player/_/id/4361741/brock-purdy",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3116407.png",
-"alt": "Mason Rudolph"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4361741.png",
+"alt": "Brock Purdy"
 },
-"jersey": "2"
+"jersey": "13"
 },
 "stats": [
-"19/30",
-"231",
-"7.7",
-"0",
+"24/33",
+"327",
+"9.9",
+"3",
 "1",
-"3-17",
-"22.8",
-"73.1"
+"2-14",
+"84.7",
+"121.7"
 ]
 }
 ],
 "totals": [
-"19/30",
-"214",
-"7.7",
-"0",
+"24/33",
+"313",
+"9.9",
+"3",
 "1",
-"3-17",
+"2-14",
 "--",
-"73.1"
+"121.7"
 ]
 },
 {
@@ -1082,7 +1082,7 @@
 "rushingTouchdowns",
 "longRushing"
 ],
-"text": "Pittsburgh Rushing",
+"text": "San Francisco Rushing",
 "labels": [
 "CAR",
 "YDS",
@@ -1100,12 +1100,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "4569987",
-"uid": "s:20~l:28~a:4569987",
-"guid": "224e4c1e-625d-b1b2-b8ea-1316942fa7ac",
-"firstName": "Jaylen",
-"lastName": "Warren",
-"displayName": "Jaylen Warren",
+"id": "3117251",
+"uid": "s:20~l:28~a:3117251",
+"guid": "db08ac19-dbd9-a776-5885-de1fe6830bc2",
+"firstName": "Christian",
+"lastName": "McCaffrey",
+"displayName": "Christian McCaffrey",
 "links": [
 {
 "rel": [
@@ -1113,32 +1113,32 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4569987/jaylen-warren",
+"href": "https://www.espn.com/nfl/player/_/id/3117251/christian-mccaffrey",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4569987.png",
-"alt": "Jaylen Warren"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png",
+"alt": "Christian McCaffrey"
 },
-"jersey": "30"
+"jersey": "23"
 },
 "stats": [
-"13",
-"42",
-"3.2",
+"15",
+"39",
+"2.6",
 "0",
-"8"
+"13"
 ]
 },
 {
 "athlete": {
-"id": "4038815",
-"uid": "s:20~l:28~a:4038815",
-"guid": "da1e8487-d66d-6ff0-7438-e9d6e77856e0",
-"firstName": "Rico",
-"lastName": "Dowdle",
-"displayName": "Rico Dowdle",
+"id": "4696044",
+"uid": "s:20~l:28~a:4696044",
+"guid": "18da8955-6970-39eb-bc40-a716f476a1d3",
+"firstName": "Kaelon",
+"lastName": "Black",
+"displayName": "Kaelon Black",
 "links": [
 {
 "rel": [
@@ -1146,32 +1146,98 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4038815/rico-dowdle",
+"href": "https://www.espn.com/nfl/player/_/id/4696044/kaelon-black",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4038815.png",
-"alt": "Rico Dowdle"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4696044.png",
+"alt": "Kaelon Black"
+},
+"jersey": "26"
+},
+"stats": [
+"9",
+"31",
+"3.4",
+"1",
+"13"
+]
+},
+{
+"athlete": {
+"id": "4685397",
+"uid": "s:20~l:28~a:4685397",
+"guid": "137bdd4e-9ddd-38f4-9a0f-d67add6f57f1",
+"firstName": "Jordan",
+"lastName": "James",
+"displayName": "Jordan James",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4685397/jordan-james",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685397.png",
+"alt": "Jordan James"
+},
+"jersey": "29"
+},
+"stats": [
+"5",
+"20",
+"4.0",
+"0",
+"16"
+]
+},
+{
+"athlete": {
+"id": "4361741",
+"uid": "s:20~l:28~a:4361741",
+"guid": "d2e39a38-732d-5a24-f242-a4f9de87dabe",
+"firstName": "Brock",
+"lastName": "Purdy",
+"displayName": "Brock Purdy",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4361741/brock-purdy",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4361741.png",
+"alt": "Brock Purdy"
 },
 "jersey": "13"
 },
 "stats": [
-"6",
-"8",
-"1.3",
+"2",
+"15",
+"7.5",
 "0",
-"7"
+"10"
 ]
 },
 {
 "athlete": {
-"id": "3116407",
-"uid": "s:20~l:28~a:3116407",
-"guid": "779f3cff-73eb-dcb6-1327-48a95fa9d491",
-"firstName": "Mason",
-"lastName": "Rudolph",
-"displayName": "Mason Rudolph",
+"id": "4431466",
+"uid": "s:20~l:28~a:4431466",
+"guid": "280e4563-f82e-37a3-a9ea-fd1a0232346f",
+"firstName": "Jordan",
+"lastName": "Watkins",
+"displayName": "Jordan Watkins",
 "links": [
 {
 "rel": [
@@ -1179,31 +1245,97 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/3116407/mason-rudolph",
+"href": "https://www.espn.com/nfl/player/_/id/4431466/jordan-watkins",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3116407.png",
-"alt": "Mason Rudolph"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4431466.png",
+"alt": "Jordan Watkins"
 },
-"jersey": "2"
+"jersey": "17"
+},
+"stats": [
+"1",
+"14",
+"14.0",
+"0",
+"14"
+]
+},
+{
+"athlete": {
+"id": "3126486",
+"uid": "s:20~l:28~a:3126486",
+"guid": "7f300cb7-f0a1-a43a-d0b0-f8a57bf04eb3",
+"firstName": "Deebo",
+"lastName": "Samuel Sr.",
+"displayName": "Deebo Samuel Sr.",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/3126486/deebo-samuel-sr",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3126486.png",
+"alt": "Deebo Samuel Sr."
+},
+"jersey": "19"
+},
+"stats": [
+"1",
+"4",
+"4.0",
+"0",
+"4"
+]
+},
+{
+"athlete": {
+"id": "4241464",
+"uid": "s:20~l:28~a:4241464",
+"guid": "1b10c3ae-12ed-7035-5b1e-4512832b6efc",
+"firstName": "Mac",
+"lastName": "Jones",
+"displayName": "Mac Jones",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4241464/mac-jones",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4241464.png",
+"alt": "Mac Jones"
+},
+"jersey": "10"
 },
 "stats": [
 "2",
-"6",
-"3.0",
+"-2",
+"-1.0",
 "0",
-"6"
+"-1"
 ]
 }
 ],
 "totals": [
-"21",
-"56",
-"2.7",
-"0",
-"8"
+"35",
+"121",
+"3.5",
+"1",
+"16"
 ]
 },
 {
@@ -1216,7 +1348,7 @@
 "longReception",
 "receivingTargets"
 ],
-"text": "Pittsburgh Receiving",
+"text": "San Francisco Receiving",
 "labels": [
 "REC",
 "YDS",
@@ -1236,12 +1368,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "4047650",
-"uid": "s:20~l:28~a:4047650",
-"guid": "c6727be7-1ac0-315c-437d-e281fe9a2e84",
-"firstName": "DK",
-"lastName": "Metcalf",
-"displayName": "DK Metcalf",
+"id": "3117251",
+"uid": "s:20~l:28~a:3117251",
+"guid": "db08ac19-dbd9-a776-5885-de1fe6830bc2",
+"firstName": "Christian",
+"lastName": "McCaffrey",
+"displayName": "Christian McCaffrey",
 "links": [
 {
 "rel": [
@@ -1249,33 +1381,33 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4047650/dk-metcalf",
+"href": "https://www.espn.com/nfl/player/_/id/3117251/christian-mccaffrey",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4047650.png",
-"alt": "DK Metcalf"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png",
+"alt": "Christian McCaffrey"
 },
-"jersey": "4"
+"jersey": "23"
 },
 "stats": [
-"3",
-"91",
-"30.3",
-"0",
-"54",
-"6"
+"7",
+"113",
+"16.1",
+"1",
+"50",
+"7"
 ]
 },
 {
 "athlete": {
-"id": "4361411",
-"uid": "s:20~l:28~a:4361411",
-"guid": "dd0c7d09-aed2-e7dd-defd-12de97619e6e",
-"firstName": "Pat",
-"lastName": "Freiermuth",
-"displayName": "Pat Freiermuth",
+"id": "16737",
+"uid": "s:20~l:28~a:16737",
+"guid": "5073fc58-91c1-4e3d-826d-af754f9f40c7",
+"firstName": "Mike",
+"lastName": "Evans",
+"displayName": "Mike Evans",
 "links": [
 {
 "rel": [
@@ -1283,101 +1415,67 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4361411/pat-freiermuth",
+"href": "https://www.espn.com/nfl/player/_/id/16737/mike-evans",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4361411.png",
-"alt": "Pat Freiermuth"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/16737.png",
+"alt": "Mike Evans"
 },
-"jersey": "88"
+"jersey": "5"
+},
+"stats": [
+"5",
+"106",
+"21.2",
+"0",
+"42",
+"7"
+]
+},
+{
+"athlete": {
+"id": "3126486",
+"uid": "s:20~l:28~a:3126486",
+"guid": "7f300cb7-f0a1-a43a-d0b0-f8a57bf04eb3",
+"firstName": "Deebo",
+"lastName": "Samuel Sr.",
+"displayName": "Deebo Samuel Sr.",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/3126486/deebo-samuel-sr",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3126486.png",
+"alt": "Deebo Samuel Sr."
+},
+"jersey": "19"
 },
 "stats": [
 "4",
-"52",
-"13.0",
+"51",
+"12.8",
 "0",
-"33",
-"4"
-]
-},
-{
-"athlete": {
-"id": "4685261",
-"uid": "s:20~l:28~a:4685261",
-"guid": "e9fc2458-287b-37fb-a2a2-222f32efdad4",
-"firstName": "Germie",
-"lastName": "Bernard",
-"displayName": "Germie Bernard",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4685261/germie-bernard",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685261.png",
-"alt": "Germie Bernard"
-},
-"jersey": "17"
-},
-"stats": [
-"3",
-"26",
-"8.7",
-"0",
-"20",
-"4"
-]
-},
-{
-"athlete": {
-"id": "4569987",
-"uid": "s:20~l:28~a:4569987",
-"guid": "224e4c1e-625d-b1b2-b8ea-1316942fa7ac",
-"firstName": "Jaylen",
-"lastName": "Warren",
-"displayName": "Jaylen Warren",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4569987/jaylen-warren",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4569987.png",
-"alt": "Jaylen Warren"
-},
-"jersey": "30"
-},
-"stats": [
-"3",
-"22",
-"7.3",
-"0",
-"17",
+"29",
 "5"
 ]
 },
 {
 "athlete": {
-"id": "4431492",
-"uid": "s:20~l:28~a:4431492",
-"guid": "26f43986-7674-3ef9-b523-f3f66dbd16a4",
-"firstName": "Roman",
-"lastName": "Wilson",
-"displayName": "Roman Wilson",
+"id": "3040151",
+"uid": "s:20~l:28~a:3040151",
+"guid": "9c61fb91-fc5a-7cc3-8367-a8dbc589f97a",
+"firstName": "George",
+"lastName": "Kittle",
+"displayName": "George Kittle",
 "links": [
 {
 "rel": [
@@ -1385,33 +1483,33 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4431492/roman-wilson",
+"href": "https://www.espn.com/nfl/player/_/id/3040151/george-kittle",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4431492.png",
-"alt": "Roman Wilson"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3040151.png",
+"alt": "George Kittle"
 },
-"jersey": "14"
+"jersey": "85"
 },
 "stats": [
+"4",
+"38",
+"9.5",
 "1",
-"20",
-"20.0",
-"0",
-"20",
-"1"
+"18",
+"6"
 ]
 },
 {
 "athlete": {
-"id": "4035687",
-"uid": "s:20~l:28~a:4035687",
-"guid": "f9ac7a55-5934-2bf7-e70a-9c1d04cac2eb",
-"firstName": "Michael",
-"lastName": "Pittman Jr.",
-"displayName": "Michael Pittman Jr.",
+"id": "15818",
+"uid": "s:20~l:28~a:15818",
+"guid": "c22ef201-95ad-1740-dd33-3ae06d7e7e68",
+"firstName": "Keenan",
+"lastName": "Allen",
+"displayName": "Keenan Allen",
 "links": [
 {
 "rel": [
@@ -1419,67 +1517,33 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4035687/michael-pittman-jr",
+"href": "https://www.espn.com/nfl/player/_/id/15818/keenan-allen",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4035687.png",
-"alt": "Michael Pittman Jr."
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/15818.png",
+"alt": "Keenan Allen"
 },
-"jersey": "11"
-},
-"stats": [
-"1",
-"7",
-"7.0",
-"0",
-"7",
-"1"
-]
-},
-{
-"athlete": {
-"id": "4038815",
-"uid": "s:20~l:28~a:4038815",
-"guid": "da1e8487-d66d-6ff0-7438-e9d6e77856e0",
-"firstName": "Rico",
-"lastName": "Dowdle",
-"displayName": "Rico Dowdle",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4038815/rico-dowdle",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4038815.png",
-"alt": "Rico Dowdle"
-},
-"jersey": "13"
+"jersey": "3"
 },
 "stats": [
-"3",
-"7",
-"2.3",
+"2",
+"13",
+"6.5",
 "0",
-"6",
+"8",
 "3"
 ]
 },
 {
 "athlete": {
-"id": "4430802",
-"uid": "s:20~l:28~a:4430802",
-"guid": "cc423765-e806-35e3-ae40-863502fa6122",
-"firstName": "Darnell",
-"lastName": "Washington",
-"displayName": "Darnell Washington",
+"id": "16002",
+"uid": "s:20~l:28~a:16002",
+"guid": "b325648c-02db-e176-0357-6afed508ef50",
+"firstName": "Kyle",
+"lastName": "Juszczyk",
+"displayName": "Kyle Juszczyk",
 "links": [
 {
 "rel": [
@@ -1487,33 +1551,135 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4430802/darnell-washington",
+"href": "https://www.espn.com/nfl/player/_/id/16002/kyle-juszczyk",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4430802.png",
-"alt": "Darnell Washington"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/16002.png",
+"alt": "Kyle Juszczyk"
 },
-"jersey": "80"
+"jersey": "44"
 },
 "stats": [
+"2",
+"6",
+"3.0",
 "1",
 "6",
-"6.0",
-"0",
-"6",
 "2"
+]
+},
+{
+"athlete": {
+"id": "3043116",
+"uid": "s:20~l:28~a:3043116",
+"guid": "31f80c0b-02ca-cf2f-2fc3-669604f71430",
+"firstName": "Demarcus",
+"lastName": "Robinson",
+"displayName": "Demarcus Robinson",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/3043116/demarcus-robinson",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3043116.png",
+"alt": "Demarcus Robinson"
+},
+"jersey": "11"
+},
+"stats": [
+"0",
+"0",
+"0.0",
+"0",
+"0",
+"1"
+]
+},
+{
+"athlete": {
+"id": "4431466",
+"uid": "s:20~l:28~a:4431466",
+"guid": "280e4563-f82e-37a3-a9ea-fd1a0232346f",
+"firstName": "Jordan",
+"lastName": "Watkins",
+"displayName": "Jordan Watkins",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4431466/jordan-watkins",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4431466.png",
+"alt": "Jordan Watkins"
+},
+"jersey": "17"
+},
+"stats": [
+"0",
+"0",
+"0.0",
+"0",
+"0",
+"1"
+]
+},
+{
+"athlete": {
+"id": "4696044",
+"uid": "s:20~l:28~a:4696044",
+"guid": "18da8955-6970-39eb-bc40-a716f476a1d3",
+"firstName": "Kaelon",
+"lastName": "Black",
+"displayName": "Kaelon Black",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4696044/kaelon-black",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4696044.png",
+"alt": "Kaelon Black"
+},
+"jersey": "26"
+},
+"stats": [
+"0",
+"0",
+"0.0",
+"0",
+"0",
+"1"
 ]
 }
 ],
 "totals": [
-"19",
-"231",
-"12.2",
-"0",
-"54",
-"26"
+"24",
+"327",
+"13.6",
+"3",
+"50",
+"33"
 ]
 },
 {
@@ -1523,7 +1689,7 @@
 "fumblesLost",
 "fumblesRecovered"
 ],
-"text": "Pittsburgh Fumbles",
+"text": "San Francisco Fumbles",
 "labels": [
 "FUM",
 "LOST",
@@ -1537,12 +1703,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "13977",
-"uid": "s:20~l:28~a:13977",
-"guid": "712b78be-6085-d619-137e-3179c2c4c1f4",
-"firstName": "Cameron",
-"lastName": "Heyward",
-"displayName": "Cameron Heyward",
+"id": "4361741",
+"uid": "s:20~l:28~a:4361741",
+"guid": "d2e39a38-732d-5a24-f242-a4f9de87dabe",
+"firstName": "Brock",
+"lastName": "Purdy",
+"displayName": "Brock Purdy",
 "links": [
 {
 "rel": [
@@ -1550,79 +1716,48 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/13977/cameron-heyward",
+"href": "https://www.espn.com/nfl/player/_/id/4361741/brock-purdy",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/13977.png",
-"alt": "Cameron Heyward"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4361741.png",
+"alt": "Brock Purdy"
+},
+"jersey": "13"
+},
+"stats": [
+"1",
+"1",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4040605",
+"uid": "s:20~l:28~a:4040605",
+"guid": "6a5ec871-ae65-1fde-4664-f513284ad1ba",
+"firstName": "Nick",
+"lastName": "Bosa",
+"displayName": "Nick Bosa",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4040605/nick-bosa",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4040605.png",
+"alt": "Nick Bosa"
 },
 "jersey": "97"
 },
 "stats": [
-"1",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "3116407",
-"uid": "s:20~l:28~a:3116407",
-"guid": "779f3cff-73eb-dcb6-1327-48a95fa9d491",
-"firstName": "Mason",
-"lastName": "Rudolph",
-"displayName": "Mason Rudolph",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/3116407/mason-rudolph",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3116407.png",
-"alt": "Mason Rudolph"
-},
-"jersey": "2"
-},
-"stats": [
-"1",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "4361652",
-"uid": "s:20~l:28~a:4361652",
-"guid": "c1a0c4b5-c6d8-b2e5-4d96-018b0cf333ec",
-"firstName": "Payton",
-"lastName": "Wilson",
-"displayName": "Payton Wilson",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4361652/payton-wilson",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4361652.png",
-"alt": "Payton Wilson"
-},
-"jersey": "41"
-},
-"stats": [
 "0",
 "0",
 "1"
@@ -1630,12 +1765,12 @@
 },
 {
 "athlete": {
-"id": "4037333",
-"uid": "s:20~l:28~a:4037333",
-"guid": "3d63171f-bbec-74eb-1235-7d4fc7745b73",
-"firstName": "Alex",
-"lastName": "Highsmith",
-"displayName": "Alex Highsmith",
+"id": "4693644",
+"uid": "s:20~l:28~a:4693644",
+"guid": "9a3291d4-cb41-3cc8-bdbd-1a3464a9f248",
+"firstName": "Ji'Ayir",
+"lastName": "Brown",
+"displayName": "Ji'Ayir Brown",
 "links": [
 {
 "rel": [
@@ -1643,46 +1778,15 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4037333/alex-highsmith",
+"href": "https://www.espn.com/nfl/player/_/id/4693644/jiayir-brown",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4037333.png",
-"alt": "Alex Highsmith"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4693644.png",
+"alt": "Ji'Ayir Brown"
 },
-"jersey": "56"
-},
-"stats": [
-"0",
-"0",
-"1"
-]
-},
-{
-"athlete": {
-"id": "4429775",
-"uid": "s:20~l:28~a:4429775",
-"guid": "1749c93f-3924-32e6-8ab6-c2cef786e5a2",
-"firstName": "Zach",
-"lastName": "Frazier",
-"displayName": "Zach Frazier",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4429775/zach-frazier",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4429775.png",
-"alt": "Zach Frazier"
-},
-"jersey": "54"
+"jersey": "27"
 },
 "stats": [
 "0",
@@ -1692,9 +1796,9 @@
 }
 ],
 "totals": [
-"2",
-"0",
-"3"
+"1",
+"1",
+"2"
 ]
 },
 {
@@ -1708,7 +1812,7 @@
 "QBHits",
 "defensiveTouchdowns"
 ],
-"text": "Pittsburgh Defense",
+"text": "San Francisco Defense",
 "labels": [
 "TOT",
 "SOLO",
@@ -1730,12 +1834,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "4242207",
-"uid": "s:20~l:28~a:4242207",
-"guid": "8822527a-d2cf-e259-fbf1-8989fdec740c",
-"firstName": "Patrick",
-"lastName": "Queen",
-"displayName": "Patrick Queen",
+"id": "4693337",
+"uid": "s:20~l:28~a:4693337",
+"guid": "033c8b9e-5e44-3748-9bb1-975a273a7622",
+"firstName": "Marques",
+"lastName": "Sigle",
+"displayName": "Marques Sigle",
 "links": [
 {
 "rel": [
@@ -1743,34 +1847,34 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4242207/patrick-queen",
+"href": "https://www.espn.com/nfl/player/_/id/4693337/marques-sigle",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4242207.png",
-"alt": "Patrick Queen"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4693337.png",
+"alt": "Marques Sigle"
 },
-"jersey": "6"
+"jersey": "36"
 },
 "stats": [
-"9",
-"4",
+"8",
+"6",
 "0",
-"2",
 "0",
 "1",
+"0",
 "0"
 ]
 },
 {
 "athlete": {
-"id": "3873935",
-"uid": "s:20~l:28~a:3873935",
-"guid": "537896f1-aa7f-dc2b-5a56-b9bdae0e9c06",
-"firstName": "Jamel",
-"lastName": "Dean",
-"displayName": "Jamel Dean",
+"id": "4427325",
+"uid": "s:20~l:28~a:4427325",
+"guid": "dc0b6161-2d10-4854-751d-518fec9a08f5",
+"firstName": "Renardo",
+"lastName": "Green",
+"displayName": "Renardo Green",
 "links": [
 {
 "rel": [
@@ -1778,158 +1882,123 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/3873935/jamel-dean",
+"href": "https://www.espn.com/nfl/player/_/id/4427325/renardo-green",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3873935.png",
-"alt": "Jamel Dean"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4427325.png",
+"alt": "Renardo Green"
 },
-"jersey": "35"
-},
-"stats": [
-"7",
-"5",
-"0",
-"1",
-"2",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "3045373",
-"uid": "s:20~l:28~a:3045373",
-"guid": "a5623fce-1fb1-d273-2b6e-61ac583303c3",
-"firstName": "Jalen",
-"lastName": "Ramsey",
-"displayName": "Jalen Ramsey",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/3045373/jalen-ramsey",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3045373.png",
-"alt": "Jalen Ramsey"
-},
-"jersey": "5"
-},
-"stats": [
-"7",
-"4",
-"0",
-"0",
-"0",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "4685327",
-"uid": "s:20~l:28~a:4685327",
-"guid": "c4f37108-302c-3730-b2eb-a6926cdb02bc",
-"firstName": "Daylen",
-"lastName": "Everette",
-"displayName": "Daylen Everette",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4685327/daylen-everette",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685327.png",
-"alt": "Daylen Everette"
-},
-"jersey": "23"
-},
-"stats": [
-"7",
-"4",
-"0",
-"0",
-"0",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "4361652",
-"uid": "s:20~l:28~a:4361652",
-"guid": "c1a0c4b5-c6d8-b2e5-4d96-018b0cf333ec",
-"firstName": "Payton",
-"lastName": "Wilson",
-"displayName": "Payton Wilson",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4361652/payton-wilson",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4361652.png",
-"alt": "Payton Wilson"
-},
-"jersey": "41"
-},
-"stats": [
-"7",
-"3",
-"0",
-"0",
-"0",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "4570044",
-"uid": "s:20~l:28~a:4570044",
-"guid": "036fd1d7-80a7-613d-5f86-981407de3d6d",
-"firstName": "Jaquan",
-"lastName": "Brisker",
-"displayName": "Jaquan Brisker",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4570044/jaquan-brisker",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4570044.png",
-"alt": "Jaquan Brisker"
-},
-"jersey": "3"
+"jersey": "0"
 },
 "stats": [
 "6",
+"6",
+"0",
+"0",
+"2",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "3916903",
+"uid": "s:20~l:28~a:3916903",
+"guid": "22bed4b5-a5ad-ccac-e96e-4ba5bd7d1173",
+"firstName": "Dre",
+"lastName": "Greenlaw",
+"displayName": "Dre Greenlaw",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/3916903/dre-greenlaw",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3916903.png",
+"alt": "Dre Greenlaw"
+},
+"jersey": "57"
+},
+"stats": [
+"6",
+"4",
+"0",
+"0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4693644",
+"uid": "s:20~l:28~a:4693644",
+"guid": "9a3291d4-cb41-3cc8-bdbd-1a3464a9f248",
+"firstName": "Ji'Ayir",
+"lastName": "Brown",
+"displayName": "Ji'Ayir Brown",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4693644/jiayir-brown",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4693644.png",
+"alt": "Ji'Ayir Brown"
+},
+"jersey": "27"
+},
+"stats": [
+"5",
+"4",
+"0",
+"0",
+"1",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "5086161",
+"uid": "s:20~l:28~a:5086161",
+"guid": "8b3fad41-b8cf-3320-905b-dc7f1a1dc254",
+"firstName": "Jaden",
+"lastName": "Dugger",
+"displayName": "Jaden Dugger",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/5086161/jaden-dugger",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/5086161.png",
+"alt": "Jaden Dugger"
+},
+"jersey": "53"
+},
+"stats": [
+"5",
 "3",
 "0",
 "0",
@@ -1940,12 +2009,12 @@
 },
 {
 "athlete": {
-"id": "3045282",
-"uid": "s:20~l:28~a:3045282",
-"guid": "fa239d3e-e2c0-2e06-6856-2a52abea3f2c",
-"firstName": "T.J.",
-"lastName": "Watt",
-"displayName": "T.J. Watt",
+"id": "4240542",
+"uid": "s:20~l:28~a:4240542",
+"guid": "1b718dbd-81cd-4fc2-ad85-60091ad65be4",
+"firstName": "Nate",
+"lastName": "Hobbs",
+"displayName": "Nate Hobbs",
 "links": [
 {
 "rel": [
@@ -1953,21 +2022,21 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/3045282/tj-watt",
+"href": "https://www.espn.com/nfl/player/_/id/4240542/nate-hobbs",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3045282.png",
-"alt": "T.J. Watt"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4240542.png",
+"alt": "Nate Hobbs"
 },
-"jersey": "90"
+"jersey": "22"
 },
 "stats": [
-"4",
+"5",
 "2",
 "0",
-"1",
+"0",
 "0",
 "0",
 "0"
@@ -1975,12 +2044,12 @@
 },
 {
 "athlete": {
-"id": "13977",
-"uid": "s:20~l:28~a:13977",
-"guid": "712b78be-6085-d619-137e-3179c2c4c1f4",
-"firstName": "Cameron",
-"lastName": "Heyward",
-"displayName": "Cameron Heyward",
+"id": "4565200",
+"uid": "s:20~l:28~a:4565200",
+"guid": "ae80113a-905c-37f7-9a7d-040f343a68c6",
+"firstName": "Upton",
+"lastName": "Stout",
+"displayName": "Upton Stout",
 "links": [
 {
 "rel": [
@@ -1988,34 +2057,69 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/13977/cameron-heyward",
+"href": "https://www.espn.com/nfl/player/_/id/4565200/upton-stout",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/13977.png",
-"alt": "Cameron Heyward"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4565200.png",
+"alt": "Upton Stout"
+},
+"jersey": "20"
+},
+"stats": [
+"4",
+"3",
+"0",
+"0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4040605",
+"uid": "s:20~l:28~a:4040605",
+"guid": "6a5ec871-ae65-1fde-4664-f513284ad1ba",
+"firstName": "Nick",
+"lastName": "Bosa",
+"displayName": "Nick Bosa",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4040605/nick-bosa",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4040605.png",
+"alt": "Nick Bosa"
 },
 "jersey": "97"
 },
 "stats": [
-"4",
+"3",
+"3",
 "1",
-"0",
+"1",
 "0",
 "2",
-"0",
 "0"
 ]
 },
 {
 "athlete": {
-"id": "4240759",
-"uid": "s:20~l:28~a:4240759",
-"guid": "2a6b3a0f-9c18-32de-fb07-77979243dcde",
-"firstName": "Esezi",
-"lastName": "Otomewo",
-"displayName": "Esezi Otomewo",
+"id": "3138826",
+"uid": "s:20~l:28~a:3138826",
+"guid": "261c95f6-473e-c720-1e6c-a1c7d9b2195d",
+"firstName": "Fred",
+"lastName": "Warner",
+"displayName": "Fred Warner",
 "links": [
 {
 "rel": [
@@ -2023,34 +2127,34 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4240759/esezi-otomewo",
+"href": "https://www.espn.com/nfl/player/_/id/3138826/fred-warner",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4240759.png",
-"alt": "Esezi Otomewo"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3138826.png",
+"alt": "Fred Warner"
 },
-"jersey": "93"
+"jersey": "54"
 },
 "stats": [
 "3",
+"3",
+"0",
+"0",
 "1",
 "0",
-"0",
-"0",
-"0",
 "0"
 ]
 },
 {
 "athlete": {
-"id": "4430947",
-"uid": "s:20~l:28~a:4430947",
-"guid": "719d67dc-96d8-3b44-9a9c-8ac9a3f58075",
-"firstName": "Yahya",
-"lastName": "Black",
-"displayName": "Yahya Black",
+"id": "3858271",
+"uid": "s:20~l:28~a:3858271",
+"guid": "8c13866c-abc2-d109-564c-6418871f5112",
+"firstName": "Ashtyn",
+"lastName": "Davis",
+"displayName": "Ashtyn Davis",
 "links": [
 {
 "rel": [
@@ -2058,91 +2162,21 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4430947/yahya-black",
+"href": "https://www.espn.com/nfl/player/_/id/3858271/ashtyn-davis",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4430947.png",
-"alt": "Yahya Black"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3858271.png",
+"alt": "Ashtyn Davis"
 },
-"jersey": "94"
+"jersey": "24"
 },
 "stats": [
 "3",
-"1",
-"0",
-"0",
-"0",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "4426694",
-"uid": "s:20~l:28~a:4426694",
-"guid": "1b33cedc-29a8-f9f6-53dc-05a3d0ebcc07",
-"firstName": "Keeanu",
-"lastName": "Benton",
-"displayName": "Keeanu Benton",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4426694/keeanu-benton",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4426694.png",
-"alt": "Keeanu Benton"
-},
-"jersey": "95"
-},
-"stats": [
-"3",
-"0",
-"0",
-"0",
-"0",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "4037333",
-"uid": "s:20~l:28~a:4037333",
-"guid": "3d63171f-bbec-74eb-1235-7d4fc7745b73",
-"firstName": "Alex",
-"lastName": "Highsmith",
-"displayName": "Alex Highsmith",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4037333/alex-highsmith",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4037333.png",
-"alt": "Alex Highsmith"
-},
-"jersey": "56"
-},
-"stats": [
 "2",
-"1",
 "0",
-"1",
+"0",
 "1",
 "0",
 "0"
@@ -2150,12 +2184,12 @@
 },
 {
 "athlete": {
-"id": "4820584",
-"uid": "s:20~l:28~a:4820584",
-"guid": "28a6ba42-138c-386b-9c1e-39901938bfbe",
-"firstName": "Robert",
-"lastName": "Spears-Jennings",
-"displayName": "Robert Spears-Jennings",
+"id": "4683155",
+"uid": "s:20~l:28~a:4683155",
+"guid": "c85a534f-4fca-3e19-91c1-09a2f9823c3b",
+"firstName": "Jalen",
+"lastName": "Stroman",
+"displayName": "Jalen Stroman",
 "links": [
 {
 "rel": [
@@ -2163,34 +2197,69 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4820584/robert-spears-jennings",
+"href": "https://www.espn.com/nfl/player/_/id/4683155/jalen-stroman",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4820584.png",
-"alt": "Robert Spears-Jennings"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4683155.png",
+"alt": "Jalen Stroman"
 },
-"jersey": "28"
+"jersey": "38"
+},
+"stats": [
+"3",
+"2",
+"0",
+"0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "2971282",
+"uid": "s:20~l:28~a:2971282",
+"guid": "556d9b53-399e-c09a-bfc2-af1c8279ded9",
+"firstName": "DeForest",
+"lastName": "Buckner",
+"displayName": "DeForest Buckner",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/2971282/deforest-buckner",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/2971282.png",
+"alt": "DeForest Buckner"
+},
+"jersey": "99"
 },
 "stats": [
 "2",
 "1",
+"1.5",
+"1",
 "0",
-"0",
-"0",
-"0",
+"2",
 "0"
 ]
 },
 {
 "athlete": {
-"id": "5084849",
-"uid": "s:20~l:28~a:5084849",
-"guid": "782f92fc-7a54-388a-845f-3c5f51f91f5f",
-"firstName": "Kevin",
-"lastName": "Jobity Jr.",
-"displayName": "Kevin Jobity Jr.",
+"id": "4035840",
+"uid": "s:20~l:28~a:4035840",
+"guid": "14dce701-e0e3-9693-9ff3-8f5e8df6ffc4",
+"firstName": "Osa",
+"lastName": "Odighizuwa",
+"displayName": "Osa Odighizuwa",
 "links": [
 {
 "rel": [
@@ -2198,34 +2267,34 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/5084849/kevin-jobity-jr",
+"href": "https://www.espn.com/nfl/player/_/id/4035840/osa-odighizuwa",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/5084849.png",
-"alt": "Kevin Jobity Jr."
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4035840.png",
+"alt": "Osa Odighizuwa"
 },
 "jersey": "92"
 },
 "stats": [
 "2",
 "1",
+"1.5",
+"1",
 "0",
-"0",
-"0",
-"0",
+"3",
 "0"
 ]
 },
 {
 "athlete": {
-"id": "4429164",
-"uid": "s:20~l:28~a:4429164",
-"guid": "b5a6a0e4-88c9-3a7f-ae1c-8c7ecb944815",
-"firstName": "Nick",
-"lastName": "Herbig",
-"displayName": "Nick Herbig",
+"id": "3057524",
+"uid": "s:20~l:28~a:3057524",
+"guid": "4c4be385-852d-a7b0-5953-9363be58fd36",
+"firstName": "Siran",
+"lastName": "Neal",
+"displayName": "Siran Neal",
 "links": [
 {
 "rel": [
@@ -2233,21 +2302,21 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4429164/nick-herbig",
+"href": "https://www.espn.com/nfl/player/_/id/3057524/siran-neal",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4429164.png",
-"alt": "Nick Herbig"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3057524.png",
+"alt": "Siran Neal"
 },
-"jersey": "51"
+"jersey": "33"
 },
 "stats": [
-"1",
+"2",
 "1",
 "0",
-"1",
+"0",
 "0",
 "0",
 "0"
@@ -2255,12 +2324,12 @@
 },
 {
 "athlete": {
-"id": "4692628",
-"uid": "s:20~l:28~a:4692628",
-"guid": "bb5c76dd-fca7-35dd-a332-4eb392489644",
-"firstName": "Doneiko",
-"lastName": "Slaughter",
-"displayName": "Doneiko Slaughter",
+"id": "4685623",
+"uid": "s:20~l:28~a:4685623",
+"guid": "06d26c6b-3595-3f64-a0c7-4a441249b58e",
+"firstName": "Mykel",
+"lastName": "Williams",
+"displayName": "Mykel Williams",
 "links": [
 {
 "rel": [
@@ -2268,88 +2337,18 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4692628/doneiko-slaughter",
+"href": "https://www.espn.com/nfl/player/_/id/4685623/mykel-williams",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4692628.png",
-"alt": "Doneiko Slaughter"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685623.png",
+"alt": "Mykel Williams"
 },
-"jersey": "40"
+"jersey": "98"
 },
 "stats": [
-"1",
-"1",
-"0",
-"0",
-"0",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "4693370",
-"uid": "s:20~l:28~a:4693370",
-"guid": "0fb33cde-7172-3bd6-b9d1-6ac5e08f21fd",
-"firstName": "Riley",
-"lastName": "Nowakowski",
-"displayName": "Riley Nowakowski",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4693370/riley-nowakowski",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4693370.png",
-"alt": "Riley Nowakowski"
-},
-"jersey": "37"
-},
-"stats": [
-"1",
-"1",
-"0",
-"0",
-"0",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "3116407",
-"uid": "s:20~l:28~a:3116407",
-"guid": "779f3cff-73eb-dcb6-1327-48a95fa9d491",
-"firstName": "Mason",
-"lastName": "Rudolph",
-"displayName": "Mason Rudolph",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/3116407/mason-rudolph",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3116407.png",
-"alt": "Mason Rudolph"
-},
-"jersey": "2"
-},
-"stats": [
-"1",
+"2",
 "0",
 "0",
 "0",
@@ -2360,12 +2359,12 @@
 },
 {
 "athlete": {
-"id": "3116689",
-"uid": "s:20~l:28~a:3116689",
-"guid": "e34a3e1f-6169-a875-d6ae-76d9417b9320",
-"firstName": "Cole",
-"lastName": "Holcomb",
-"displayName": "Cole Holcomb",
+"id": "4775220",
+"uid": "s:20~l:28~a:4775220",
+"guid": "3237c8f3-94dc-30a5-8039-d31470bf5db5",
+"firstName": "Sebastian",
+"lastName": "Valdez",
+"displayName": "Sebastian Valdez",
 "links": [
 {
 "rel": [
@@ -2373,18 +2372,18 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/3116689/cole-holcomb",
+"href": "https://www.espn.com/nfl/player/_/id/4775220/sebastian-valdez",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3116689.png",
-"alt": "Cole Holcomb"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4775220.png",
+"alt": "Sebastian Valdez"
 },
 "jersey": "55"
 },
 "stats": [
-"1",
+"2",
 "0",
 "0",
 "0",
@@ -2395,12 +2394,12 @@
 },
 {
 "athlete": {
-"id": "4038815",
-"uid": "s:20~l:28~a:4038815",
-"guid": "da1e8487-d66d-6ff0-7438-e9d6e77856e0",
-"firstName": "Rico",
-"lastName": "Dowdle",
-"displayName": "Rico Dowdle",
+"id": "2577185",
+"uid": "s:20~l:28~a:2577185",
+"guid": "b241f27d-43ed-6abb-677a-32ffdbf46f2c",
+"firstName": "Jake",
+"lastName": "Brendel",
+"displayName": "Jake Brendel",
 "links": [
 {
 "rel": [
@@ -2408,15 +2407,155 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4038815/rico-dowdle",
+"href": "https://www.espn.com/nfl/player/_/id/2577185/jake-brendel",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4038815.png",
-"alt": "Rico Dowdle"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/2577185.png",
+"alt": "Jake Brendel"
 },
-"jersey": "13"
+"jersey": "64"
+},
+"stats": [
+"1",
+"1",
+"0",
+"0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4241807",
+"uid": "s:20~l:28~a:4241807",
+"guid": "422f52b2-b855-2040-aaae-cc12bc8ebe2a",
+"firstName": "Garret",
+"lastName": "Wallow",
+"displayName": "Garret Wallow",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4241807/garret-wallow",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4241807.png",
+"alt": "Garret Wallow"
+},
+"jersey": "49"
+},
+"stats": [
+"1",
+"1",
+"0",
+"0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4243493",
+"uid": "s:20~l:28~a:4243493",
+"guid": "962c90b2-93d0-5d62-6fae-50044fed0c9e",
+"firstName": "Keion",
+"lastName": "White",
+"displayName": "Keion White",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4243493/keion-white",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4243493.png",
+"alt": "Keion White"
+},
+"jersey": "56"
+},
+"stats": [
+"1",
+"1",
+"0",
+"0",
+"0",
+"1",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4432244",
+"uid": "s:20~l:28~a:4432244",
+"guid": "98b0bcb8-552d-3d5c-b26b-8fc1f4c8b637",
+"firstName": "Romello",
+"lastName": "Height",
+"displayName": "Romello Height",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4432244/romello-height",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4432244.png",
+"alt": "Romello Height"
+},
+"jersey": "94"
+},
+"stats": [
+"1",
+"0",
+"0",
+"0",
+"0",
+"1",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4692680",
+"uid": "s:20~l:28~a:4692680",
+"guid": "d45203c1-9eca-3c2a-b2a7-8cb5020f7ff3",
+"firstName": "McKinnley",
+"lastName": "Jackson",
+"displayName": "McKinnley Jackson",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4692680/mckinnley-jackson",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4692680.png",
+"alt": "McKinnley Jackson"
+},
+"jersey": "65"
 },
 "stats": [
 "1",
@@ -2430,12 +2569,12 @@
 },
 {
 "athlete": {
-"id": "4429490",
-"uid": "s:20~l:28~a:4429490",
-"guid": "b94cea81-bc3a-3c33-bf5a-e87ff1a3de87",
-"firstName": "Carson",
-"lastName": "Bruener",
-"displayName": "Carson Bruener",
+"id": "4693371",
+"uid": "s:20~l:28~a:4693371",
+"guid": "a48b6309-08b8-3436-a564-d65919c4f21c",
+"firstName": "James",
+"lastName": "Thompson Jr.",
+"displayName": "James Thompson Jr.",
 "links": [
 {
 "rel": [
@@ -2443,15 +2582,15 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4429490/carson-bruener",
+"href": "https://www.espn.com/nfl/player/_/id/4693371/james-thompson-jr",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4429490.png",
-"alt": "Carson Bruener"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4693371.png",
+"alt": "James Thompson Jr."
 },
-"jersey": "44"
+"jersey": "96"
 },
 "stats": [
 "1",
@@ -2465,12 +2604,12 @@
 }
 ],
 "totals": [
-"73",
-"34",
-"0",
+"67",
+"44",
+"4",
+"3",
 "6",
-"5",
-"1",
+"9",
 "0"
 ]
 },
@@ -2481,7 +2620,7 @@
 "interceptionYards",
 "interceptionTouchdowns"
 ],
-"text": "Pittsburgh Interceptions",
+"text": "San Francisco Interceptions",
 "labels": [
 "INT",
 "YDS",
@@ -2492,44 +2631,8 @@
 "Yards",
 "Touchdowns"
 ],
-"athletes": [
-{
-"athlete": {
-"id": "13977",
-"uid": "s:20~l:28~a:13977",
-"guid": "712b78be-6085-d619-137e-3179c2c4c1f4",
-"firstName": "Cameron",
-"lastName": "Heyward",
-"displayName": "Cameron Heyward",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/13977/cameron-heyward",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/13977.png",
-"alt": "Cameron Heyward"
-},
-"jersey": "97"
-},
-"stats": [
-"1",
-"7",
-"0"
-]
-}
-],
-"totals": [
-"1",
-"7",
-"0"
-]
+"athletes": [],
+"totals": []
 },
 {
 "name": "kickReturns",
@@ -2540,7 +2643,7 @@
 "longKickReturn",
 "kickReturnTouchdowns"
 ],
-"text": "Pittsburgh Kick Returns",
+"text": "San Francisco Kick Returns",
 "labels": [
 "NO",
 "YDS",
@@ -2558,12 +2661,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "4694237",
-"uid": "s:20~l:28~a:4694237",
-"guid": "c594fa98-bf7e-39ae-a32b-eb664a8e7a36",
-"firstName": "Max",
-"lastName": "Hurleman",
-"displayName": "Max Hurleman",
+"id": "4685397",
+"uid": "s:20~l:28~a:4685397",
+"guid": "137bdd4e-9ddd-38f4-9a0f-d67add6f57f1",
+"firstName": "Jordan",
+"lastName": "James",
+"displayName": "Jordan James",
 "links": [
 {
 "rel": [
@@ -2571,29 +2674,29 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4694237/max-hurleman",
+"href": "https://www.espn.com/nfl/player/_/id/4685397/jordan-james",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4694237.png",
-"alt": "Max Hurleman"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685397.png",
+"alt": "Jordan James"
 },
-"jersey": "84"
+"jersey": "29"
 },
 "stats": [
-"6",
-"145",
-"24.2",
+"2",
+"54",
+"27.0",
 "27",
 "0"
 ]
 }
 ],
 "totals": [
-"6",
-"145",
-"24.2",
+"2",
+"54",
+"27.0",
 "27",
 "0"
 ]
@@ -2607,7 +2710,7 @@
 "longPuntReturn",
 "puntReturnTouchdowns"
 ],
-"text": "Pittsburgh Punt Returns",
+"text": "San Francisco Punt Returns",
 "labels": [
 "NO",
 "YDS",
@@ -2622,8 +2725,48 @@
 "Longest Punt Return",
 "Touchdowns"
 ],
-"athletes": [],
-"totals": []
+"athletes": [
+{
+"athlete": {
+"id": "4431466",
+"uid": "s:20~l:28~a:4431466",
+"guid": "280e4563-f82e-37a3-a9ea-fd1a0232346f",
+"firstName": "Jordan",
+"lastName": "Watkins",
+"displayName": "Jordan Watkins",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4431466/jordan-watkins",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4431466.png",
+"alt": "Jordan Watkins"
+},
+"jersey": "17"
+},
+"stats": [
+"1",
+"-6",
+"-6.0",
+"-6",
+"0"
+]
+}
+],
+"totals": [
+"1",
+"-6",
+"-6.0",
+"-6",
+"0"
+]
 },
 {
 "name": "kicking",
@@ -2634,7 +2777,7 @@
 "extraPointsMade/extraPointAttempts",
 "totalKickingPoints"
 ],
-"text": "Pittsburgh Kicking",
+"text": "San Francisco Kicking",
 "labels": [
 "FG",
 "PCT",
@@ -2652,12 +2795,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "17372",
-"uid": "s:20~l:28~a:17372",
-"guid": "8ad36dbe-d0e6-9493-9684-926df627f249",
-"firstName": "Chris",
-"lastName": "Boswell",
-"displayName": "Chris Boswell",
+"id": "4034949",
+"uid": "s:20~l:28~a:4034949",
+"guid": "4b504ee0-cda2-d632-1bc0-2da4344d7bde",
+"firstName": "Eddy",
+"lastName": "Pineiro",
+"displayName": "Eddy Pineiro",
 "links": [
 {
 "rel": [
@@ -2665,31 +2808,31 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/17372/chris-boswell",
+"href": "https://www.espn.com/nfl/player/_/id/4034949/eddy-pineiro",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/17372.png",
-"alt": "Chris Boswell"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4034949.png",
+"alt": "Eddy Pineiro"
 },
-"jersey": "9"
+"jersey": "18"
 },
 "stats": [
-"3/3",
-"100.0",
-"54",
-"0/0",
-"9"
+"1/3",
+"33.3",
+"25",
+"4/4",
+"7"
 ]
 }
 ],
 "totals": [
-"3/3",
-"100.0",
-"54",
-"0/0",
-"9"
+"1/3",
+"33.3",
+"25",
+"4/4",
+"7"
 ]
 },
 {
@@ -2702,7 +2845,7 @@
 "puntsInside20",
 "longPunt"
 ],
-"text": "Pittsburgh Punting",
+"text": "San Francisco Punting",
 "labels": [
 "NO",
 "YDS",
@@ -2722,12 +2865,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "3051397",
-"uid": "s:20~l:28~a:3051397",
-"guid": "625afb46-2094-7b6a-55ca-a3171dc77a35",
-"firstName": "Cameron",
-"lastName": "Johnston",
-"displayName": "Cameron Johnston",
+"id": "3125280",
+"uid": "s:20~l:28~a:3125280",
+"guid": "9c8628f4-913a-7dc3-4c2f-f1f3fee3463a",
+"firstName": "Corliss",
+"lastName": "Waitman",
+"displayName": "Corliss Waitman",
 "links": [
 {
 "rel": [
@@ -2735,33 +2878,33 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/3051397/cameron-johnston",
+"href": "https://www.espn.com/nfl/player/_/id/3125280/corliss-waitman",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3051397.png",
-"alt": "Cameron Johnston"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3125280.png",
+"alt": "Corliss Waitman"
 },
-"jersey": "19"
+"jersey": "15"
 },
 "stats": [
-"2",
-"88",
-"44.0",
+"3",
+"160",
+"53.3",
 "0",
-"1",
-"44"
+"2",
+"58"
 ]
 }
 ],
 "totals": [
-"2",
-"88",
-"44.0",
+"3",
+"160",
+"53.3",
 "0",
-"1",
-"44"
+"2",
+"58"
 ]
 }
 ],
@@ -2769,17 +2912,17 @@
 },
 {
 "team": {
-"id": "30",
-"uid": "s:20~l:28~t:30",
-"slug": "jacksonville-jaguars",
-"location": "Jacksonville",
-"name": "Jaguars",
-"abbreviation": "JAX",
-"displayName": "Jacksonville Jaguars",
-"shortDisplayName": "Jaguars",
-"color": "007487",
-"alternateColor": "d7a22a",
-"logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png"
+"id": "24",
+"uid": "s:20~l:28~t:24",
+"slug": "los-angeles-chargers",
+"location": "Los Angeles",
+"name": "Chargers",
+"abbreviation": "LAC",
+"displayName": "Los Angeles Chargers",
+"shortDisplayName": "Chargers",
+"color": "0080c6",
+"alternateColor": "ffc20e",
+"logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png"
 },
 "statistics": [
 {
@@ -2794,7 +2937,7 @@
 "adjQBR",
 "QBRating"
 ],
-"text": "Jacksonville Passing",
+"text": "Los Angeles Passing",
 "labels": [
 "C/ATT",
 "YDS",
@@ -2818,12 +2961,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "4360310",
-"uid": "s:20~l:28~a:4360310",
-"guid": "76111495-d1d9-2333-170d-4206eebe673f",
-"firstName": "Trevor",
-"lastName": "Lawrence",
-"displayName": "Trevor Lawrence",
+"id": "4038941",
+"uid": "s:20~l:28~a:4038941",
+"guid": "ec880cbc-1490-cdae-548f-f844104974ae",
+"firstName": "Justin",
+"lastName": "Herbert",
+"displayName": "Justin Herbert",
 "links": [
 {
 "rel": [
@@ -2831,37 +2974,37 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4360310/trevor-lawrence",
+"href": "https://www.espn.com/nfl/player/_/id/4038941/justin-herbert",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
-"alt": "Trevor Lawrence"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4038941.png",
+"alt": "Justin Herbert"
 },
-"jersey": "16"
+"jersey": "10"
 },
 "stats": [
-"17/28",
-"175",
-"6.3",
-"1",
-"1",
-"0-0",
-"59.3",
-"75.7"
+"29/45",
+"291",
+"6.5",
+"2",
+"0",
+"4-30",
+"31.2",
+"97.5"
 ]
 }
 ],
 "totals": [
-"17/28",
-"175",
-"6.3",
-"1",
-"1",
-"0-0",
+"29/45",
+"261",
+"6.5",
+"2",
+"0",
+"4-30",
 "--",
-"75.7"
+"97.5"
 ]
 },
 {
@@ -2873,7 +3016,7 @@
 "rushingTouchdowns",
 "longRushing"
 ],
-"text": "Jacksonville Rushing",
+"text": "Los Angeles Rushing",
 "labels": [
 "CAR",
 "YDS",
@@ -2891,12 +3034,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "4882093",
-"uid": "s:20~l:28~a:4882093",
-"guid": "7c6344a7-ae7c-372e-8337-ed04ccb56cc0",
-"firstName": "Bhayshul",
-"lastName": "Tuten",
-"displayName": "Bhayshul Tuten",
+"id": "4685382",
+"uid": "s:20~l:28~a:4685382",
+"guid": "757d9056-88c7-3df1-b2e3-f6f8f186780b",
+"firstName": "Omarion",
+"lastName": "Hampton",
+"displayName": "Omarion Hampton",
 "links": [
 {
 "rel": [
@@ -2904,97 +3047,97 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4882093/bhayshul-tuten",
+"href": "https://www.espn.com/nfl/player/_/id/4685382/omarion-hampton",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4882093.png",
-"alt": "Bhayshul Tuten"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685382.png",
+"alt": "Omarion Hampton"
 },
-"jersey": "33"
-},
-"stats": [
-"20",
-"79",
-"4.0",
-"1",
-"17"
-]
-},
-{
-"athlete": {
-"id": "4241985",
-"uid": "s:20~l:28~a:4241985",
-"guid": "249571a5-6db7-2705-2aa0-10c3bca5b417",
-"firstName": "J.K.",
-"lastName": "Dobbins",
-"displayName": "J.K. Dobbins",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4241985/jk-dobbins",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4241985.png",
-"alt": "J.K. Dobbins"
-},
-"jersey": "17"
+"jersey": "8"
 },
 "stats": [
-"9",
-"47",
-"5.2",
-"1",
-"17"
-]
-},
-{
-"athlete": {
-"id": "4360310",
-"uid": "s:20~l:28~a:4360310",
-"guid": "76111495-d1d9-2333-170d-4206eebe673f",
-"firstName": "Trevor",
-"lastName": "Lawrence",
-"displayName": "Trevor Lawrence",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4360310/trevor-lawrence",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
-"alt": "Trevor Lawrence"
-},
-"jersey": "16"
-},
-"stats": [
-"7",
-"2",
-"0.3",
+"12",
+"44",
+"3.7",
 "0",
-"12"
+"13"
+]
+},
+{
+"athlete": {
+"id": "4038941",
+"uid": "s:20~l:28~a:4038941",
+"guid": "ec880cbc-1490-cdae-548f-f844104974ae",
+"firstName": "Justin",
+"lastName": "Herbert",
+"displayName": "Justin Herbert",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4038941/justin-herbert",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4038941.png",
+"alt": "Justin Herbert"
+},
+"jersey": "10"
+},
+"stats": [
+"3",
+"8",
+"2.7",
+"0",
+"7"
+]
+},
+{
+"athlete": {
+"id": "4596334",
+"uid": "s:20~l:28~a:4596334",
+"guid": "d1faa993-e3a2-38bb-9c84-8f7e017c155c",
+"firstName": "Keaton",
+"lastName": "Mitchell",
+"displayName": "Keaton Mitchell",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4596334/keaton-mitchell",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4596334.png",
+"alt": "Keaton Mitchell"
+},
+"jersey": "34"
+},
+"stats": [
+"1",
+"6",
+"6.0",
+"0",
+"6"
 ]
 }
 ],
 "totals": [
-"36",
-"128",
+"16",
+"58",
 "3.6",
-"2",
-"17"
+"0",
+"13"
 ]
 },
 {
@@ -3007,7 +3150,7 @@
 "longReception",
 "receivingTargets"
 ],
-"text": "Jacksonville Receiving",
+"text": "Los Angeles Receiving",
 "labels": [
 "REC",
 "YDS",
@@ -3027,12 +3170,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "3916433",
-"uid": "s:20~l:28~a:3916433",
-"guid": "66d091a1-ea80-8b91-007f-89d341dcbd40",
-"firstName": "Jakobi",
-"lastName": "Meyers",
-"displayName": "Jakobi Meyers",
+"id": "4429025",
+"uid": "s:20~l:28~a:4429025",
+"guid": "84bbb266-ee47-3828-9628-a26e48c152c8",
+"firstName": "Quentin",
+"lastName": "Johnston",
+"displayName": "Quentin Johnston",
 "links": [
 {
 "rel": [
@@ -3040,33 +3183,33 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/3916433/jakobi-meyers",
+"href": "https://www.espn.com/nfl/player/_/id/4429025/quentin-johnston",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3916433.png",
-"alt": "Jakobi Meyers"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4429025.png",
+"alt": "Quentin Johnston"
 },
-"jersey": "3"
+"jersey": "1"
 },
 "stats": [
-"9",
-"88",
-"9.8",
-"1",
-"24",
-"12"
+"6",
+"62",
+"10.3",
+"0",
+"20",
+"9"
 ]
 },
 {
 "athlete": {
-"id": "4879194",
-"uid": "s:20~l:28~a:4879194",
-"guid": "a5aacdd7-7efb-3132-8972-3f3677368741",
-"firstName": "Josh",
-"lastName": "Cameron",
-"displayName": "Josh Cameron",
+"id": "4241263",
+"uid": "s:20~l:28~a:4241263",
+"guid": "1aa460fd-689e-4a44-7d48-2a49e7de1c43",
+"firstName": "Charlie",
+"lastName": "Kolar",
+"displayName": "Charlie Kolar",
 "links": [
 {
 "rel": [
@@ -3074,33 +3217,33 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4879194/josh-cameron",
+"href": "https://www.espn.com/nfl/player/_/id/4241263/charlie-kolar",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4879194.png",
-"alt": "Josh Cameron"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4241263.png",
+"alt": "Charlie Kolar"
 },
-"jersey": "19"
+"jersey": "88"
 },
 "stats": [
 "5",
-"49",
-"9.8",
-"0",
-"24",
+"52",
+"10.4",
+"1",
+"17",
 "6"
 ]
 },
 {
 "athlete": {
-"id": "4686248",
-"uid": "s:20~l:28~a:4686248",
-"guid": "c92c8d3d-ae1c-376c-9091-7f8ba41b83ff",
-"firstName": "Nate",
-"lastName": "Boerkircher",
-"displayName": "Nate Boerkircher",
+"id": "3123076",
+"uid": "s:20~l:28~a:3123076",
+"guid": "792d89f8-09a7-3009-63cc-09f2df5f947d",
+"firstName": "David",
+"lastName": "Njoku",
+"displayName": "David Njoku",
 "links": [
 {
 "rel": [
@@ -3108,33 +3251,33 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4686248/nate-boerkircher",
+"href": "https://www.espn.com/nfl/player/_/id/3123076/david-njoku",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4686248.png",
-"alt": "Nate Boerkircher"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3123076.png",
+"alt": "David Njoku"
 },
-"jersey": "87"
+"jersey": "83"
 },
 "stats": [
-"1",
-"17",
-"17.0",
+"4",
+"48",
+"12.0",
 "0",
-"17",
-"1"
+"19",
+"6"
 ]
 },
 {
 "athlete": {
-"id": "4911851",
-"uid": "s:20~l:28~a:4911851",
-"guid": "dfc382ce-4092-3601-acca-f697e9ebabc8",
-"firstName": "LeQuint",
-"lastName": "Allen Jr.",
-"displayName": "LeQuint Allen Jr.",
+"id": "4362477",
+"uid": "s:20~l:28~a:4362477",
+"guid": "618e55df-22ca-7e11-5ecb-3e1ab8e7f06b",
+"firstName": "Derius",
+"lastName": "Davis",
+"displayName": "Derius Davis",
 "links": [
 {
 "rel": [
@@ -3142,67 +3285,67 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4911851/lequint-allen-jr",
+"href": "https://www.espn.com/nfl/player/_/id/4362477/derius-davis",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4911851.png",
-"alt": "LeQuint Allen Jr."
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4362477.png",
+"alt": "Derius Davis"
 },
-"jersey": "5"
+"jersey": "12"
 },
 "stats": [
+"4",
+"44",
+"11.0",
 "1",
-"11",
+"19",
+"5"
+]
+},
+{
+"athlete": {
+"id": "4612826",
+"uid": "s:20~l:28~a:4612826",
+"guid": "ea99dfb4-efbc-32ae-aefe-267c745f722b",
+"firstName": "Ladd",
+"lastName": "McConkey",
+"displayName": "Ladd McConkey",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4612826/ladd-mcconkey",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4612826.png",
+"alt": "Ladd McConkey"
+},
+"jersey": "15"
+},
+"stats": [
+"3",
+"33",
 "11.0",
 "0",
-"11",
-"1"
-]
-},
-{
-"athlete": {
-"id": "4432773",
-"uid": "s:20~l:28~a:4432773",
-"guid": "f7b37472-30a8-395c-8ade-5462fbda15d4",
-"firstName": "Brian",
-"lastName": "Thomas Jr.",
-"displayName": "Brian Thomas Jr.",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4432773/brian-thomas-jr",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4432773.png",
-"alt": "Brian Thomas Jr."
-},
-"jersey": "7"
-},
-"stats": [
-"1",
-"10",
-"10.0",
-"0",
-"10",
+"20",
 "4"
 ]
 },
 {
 "athlete": {
-"id": "4430539",
-"uid": "s:20~l:28~a:4430539",
-"guid": "6fb46cf5-4ad3-ce1a-5625-0891aae50429",
-"firstName": "Brenton",
-"lastName": "Strange",
-"displayName": "Brenton Strange",
+"id": "4685382",
+"uid": "s:20~l:28~a:4685382",
+"guid": "757d9056-88c7-3df1-b2e3-f6f8f186780b",
+"firstName": "Omarion",
+"lastName": "Hampton",
+"displayName": "Omarion Hampton",
 "links": [
 {
 "rel": [
@@ -3210,33 +3353,33 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4430539/brenton-strange",
+"href": "https://www.espn.com/nfl/player/_/id/4685382/omarion-hampton",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4430539.png",
-"alt": "Brenton Strange"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685382.png",
+"alt": "Omarion Hampton"
 },
-"jersey": "85"
+"jersey": "8"
 },
 "stats": [
+"4",
+"22",
+"5.5",
 "0",
-"0",
-"0.0",
-"0",
-"0",
-"1"
+"11",
+"5"
 ]
 },
 {
 "athlete": {
-"id": "4882093",
-"uid": "s:20~l:28~a:4882093",
-"guid": "7c6344a7-ae7c-372e-8337-ed04ccb56cc0",
-"firstName": "Bhayshul",
-"lastName": "Tuten",
-"displayName": "Bhayshul Tuten",
+"id": "4430870",
+"uid": "s:20~l:28~a:4430870",
+"guid": "8230726d-0f30-3675-8476-3d42096d9d43",
+"firstName": "KeAndre",
+"lastName": "Lambert-Smith",
+"displayName": "KeAndre Lambert-Smith",
 "links": [
 {
 "rel": [
@@ -3244,33 +3387,101 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4882093/bhayshul-tuten",
+"href": "https://www.espn.com/nfl/player/_/id/4430870/keandre-lambert-smith",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4882093.png",
-"alt": "Bhayshul Tuten"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4430870.png",
+"alt": "KeAndre Lambert-Smith"
 },
-"jersey": "33"
+"jersey": "84"
 },
 "stats": [
+"1",
+"20",
+"20.0",
 "0",
+"20",
+"2"
+]
+},
+{
+"athlete": {
+"id": "4595342",
+"uid": "s:20~l:28~a:4595342",
+"guid": "55ebcec4-998f-316b-b228-319e079772d4",
+"firstName": "Oronde",
+"lastName": "Gadsden",
+"displayName": "Oronde Gadsden",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4595342/oronde-gadsden",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4595342.png",
+"alt": "Oronde Gadsden"
+},
+"jersey": "86"
+},
+"stats": [
+"1",
+"7",
+"7.0",
 "0",
-"0.0",
+"7",
+"3"
+]
+},
+{
+"athlete": {
+"id": "4596334",
+"uid": "s:20~l:28~a:4596334",
+"guid": "d1faa993-e3a2-38bb-9c84-8f7e017c155c",
+"firstName": "Keaton",
+"lastName": "Mitchell",
+"displayName": "Keaton Mitchell",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4596334/keaton-mitchell",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4596334.png",
+"alt": "Keaton Mitchell"
+},
+"jersey": "34"
+},
+"stats": [
+"1",
+"3",
+"3.0",
 "0",
-"0",
-"1"
+"3",
+"2"
 ]
 }
 ],
 "totals": [
-"17",
-"175",
-"10.3",
-"1",
-"24",
-"26"
+"29",
+"291",
+"10.0",
+"2",
+"20",
+"42"
 ]
 },
 {
@@ -3280,7 +3491,7 @@
 "fumblesLost",
 "fumblesRecovered"
 ],
-"text": "Jacksonville Fumbles",
+"text": "Los Angeles Fumbles",
 "labels": [
 "FUM",
 "LOST",
@@ -3294,12 +3505,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "4360310",
-"uid": "s:20~l:28~a:4360310",
-"guid": "76111495-d1d9-2333-170d-4206eebe673f",
-"firstName": "Trevor",
-"lastName": "Lawrence",
-"displayName": "Trevor Lawrence",
+"id": "4612826",
+"uid": "s:20~l:28~a:4612826",
+"guid": "ea99dfb4-efbc-32ae-aefe-267c745f722b",
+"firstName": "Ladd",
+"lastName": "McConkey",
+"displayName": "Ladd McConkey",
 "links": [
 {
 "rel": [
@@ -3307,27 +3518,89 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4360310/trevor-lawrence",
+"href": "https://www.espn.com/nfl/player/_/id/4612826/ladd-mcconkey",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
-"alt": "Trevor Lawrence"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4612826.png",
+"alt": "Ladd McConkey"
 },
-"jersey": "16"
+"jersey": "15"
 },
 "stats": [
 "1",
 "1",
 "0"
 ]
+},
+{
+"athlete": {
+"id": "4685382",
+"uid": "s:20~l:28~a:4685382",
+"guid": "757d9056-88c7-3df1-b2e3-f6f8f186780b",
+"firstName": "Omarion",
+"lastName": "Hampton",
+"displayName": "Omarion Hampton",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4685382/omarion-hampton",
+"text": "Player Card"
 }
 ],
-"totals": [
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685382.png",
+"alt": "Omarion Hampton"
+},
+"jersey": "8"
+},
+"stats": [
 "1",
 "1",
 "0"
+]
+},
+{
+"athlete": {
+"id": "5089178",
+"uid": "s:20~l:28~a:5089178",
+"guid": "247df926-1f6a-3527-852f-9bdd1b22c178",
+"firstName": "Jamaree",
+"lastName": "Caldwell",
+"displayName": "Jamaree Caldwell",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/5089178/jamaree-caldwell",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/5089178.png",
+"alt": "Jamaree Caldwell"
+},
+"jersey": "99"
+},
+"stats": [
+"0",
+"0",
+"1"
+]
+}
+],
+"totals": [
+"2",
+"2",
+"1"
 ]
 },
 {
@@ -3341,7 +3614,7 @@
 "QBHits",
 "defensiveTouchdowns"
 ],
-"text": "Jacksonville Defense",
+"text": "Los Angeles Defense",
 "labels": [
 "TOT",
 "SOLO",
@@ -3363,12 +3636,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "3050073",
-"uid": "s:20~l:28~a:3050073",
-"guid": "a95ee0df-7287-18ed-a5a2-b1ad7f63f8ea",
-"firstName": "Foyesade",
-"lastName": "Oluokun",
-"displayName": "Foyesade Oluokun",
+"id": "4431467",
+"uid": "s:20~l:28~a:4431467",
+"guid": "462988c3-c0e7-3666-8b7c-f1cf7ebb977c",
+"firstName": "Marlowe",
+"lastName": "Wax",
+"displayName": "Marlowe Wax",
 "links": [
 {
 "rel": [
@@ -3376,15 +3649,85 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/3050073/foyesade-oluokun",
+"href": "https://www.espn.com/nfl/player/_/id/4431467/marlowe-wax",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3050073.png",
-"alt": "Foyesade Oluokun"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4431467.png",
+"alt": "Marlowe Wax"
 },
-"jersey": "23"
+"jersey": "58"
+},
+"stats": [
+"12",
+"7",
+"0",
+"1",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4243328",
+"uid": "s:20~l:28~a:4243328",
+"guid": "2d31dad3-0f8c-928b-3134-12697d762167",
+"firstName": "Elijah",
+"lastName": "Molden",
+"displayName": "Elijah Molden",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4243328/elijah-molden",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4243328.png",
+"alt": "Elijah Molden"
+},
+"jersey": "2"
+},
+"stats": [
+"10",
+"6",
+"0",
+"0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4240528",
+"uid": "s:20~l:28~a:4240528",
+"guid": "8a4b419d-523a-ab3e-2f51-ba0fd1cc3fee",
+"firstName": "Del'Shawn",
+"lastName": "Phillips",
+"displayName": "Del'Shawn Phillips",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4240528/delshawn-phillips",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4240528.png",
+"alt": "Del'Shawn Phillips"
+},
+"jersey": "53"
 },
 "stats": [
 "8",
@@ -3398,12 +3741,12 @@
 },
 {
 "athlete": {
-"id": "4685415",
-"uid": "s:20~l:28~a:4685415",
-"guid": "c39cf8be-f94e-3db4-9c3a-fcc72135a03f",
-"firstName": "Travis",
-"lastName": "Hunter",
-"displayName": "Travis Hunter",
+"id": "16195",
+"uid": "s:20~l:28~a:16195",
+"guid": "f88421f4-df95-9cf2-2e71-28a85077a9c4",
+"firstName": "Tony",
+"lastName": "Jefferson",
+"displayName": "Tony Jefferson",
 "links": [
 {
 "rel": [
@@ -3411,89 +3754,19 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4685415/travis-hunter",
+"href": "https://www.espn.com/nfl/player/_/id/16195/tony-jefferson",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685415.png",
-"alt": "Travis Hunter"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/16195.png",
+"alt": "Tony Jefferson"
 },
-"jersey": "12"
-},
-"stats": [
-"5",
-"5",
-"0",
-"0",
-"2",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "4426349",
-"uid": "s:20~l:28~a:4426349",
-"guid": "5431a37e-7b11-f9fb-a12b-68627e0eb858",
-"firstName": "Travon",
-"lastName": "Walker",
-"displayName": "Travon Walker",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4426349/travon-walker",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4426349.png",
-"alt": "Travon Walker"
-},
-"jersey": "44"
+"jersey": "23"
 },
 "stats": [
-"5",
-"4",
-"2",
-"2",
-"0",
-"2",
-"0"
-]
-},
-{
-"athlete": {
-"id": "3045207",
-"uid": "s:20~l:28~a:3045207",
-"guid": "3b6c4e02-f67e-c84f-d950-46505e92a244",
-"firstName": "Jourdan",
-"lastName": "Lewis",
-"displayName": "Jourdan Lewis",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/3045207/jourdan-lewis",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3045207.png",
-"alt": "Jourdan Lewis"
-},
-"jersey": "2"
-},
-"stats": [
-"4",
-"2",
+"6",
+"3",
 "0",
 "0",
 "0",
@@ -3503,12 +3776,12 @@
 },
 {
 "athlete": {
-"id": "3919512",
-"uid": "s:20~l:28~a:3919512",
-"guid": "dadb4f44-91c3-441e-a543-88e002a9e1c5",
-"firstName": "Jessie",
-"lastName": "Bates III",
-"displayName": "Jessie Bates III",
+"id": "4374269",
+"uid": "s:20~l:28~a:4374269",
+"guid": "3724a40d-0223-4ae1-2c01-a0e470d6a15d",
+"firstName": "Teair",
+"lastName": "Tart",
+"displayName": "Teair Tart",
 "links": [
 {
 "rel": [
@@ -3516,34 +3789,69 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/3919512/jessie-bates-iii",
+"href": "https://www.espn.com/nfl/player/_/id/4374269/teair-tart",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3919512.png",
-"alt": "Jessie Bates III"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4374269.png",
+"alt": "Teair Tart"
 },
-"jersey": "0"
+"jersey": "93"
+},
+"stats": [
+"6",
+"2",
+"0",
+"1",
+"0",
+"2",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4427404",
+"uid": "s:20~l:28~a:4427404",
+"guid": "84ece2c9-8159-38d7-0abc-2fc55299302e",
+"firstName": "Cam",
+"lastName": "Hart",
+"displayName": "Cam Hart",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4427404/cam-hart",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4427404.png",
+"alt": "Cam Hart"
+},
+"jersey": "20"
 },
 "stats": [
 "4",
-"2",
+"3",
+"0",
 "0",
 "1",
-"0",
 "0",
 "0"
 ]
 },
 {
 "athlete": {
-"id": "4429168",
-"uid": "s:20~l:28~a:4429168",
-"guid": "03e6f087-30b5-300d-b5ad-ed399c9729b0",
-"firstName": "Antonio",
-"lastName": "Johnson",
-"displayName": "Antonio Johnson",
+"id": "4431442",
+"uid": "s:20~l:28~a:4431442",
+"guid": "8abb8db8-b779-3912-9bd4-ff68d840421f",
+"firstName": "Tuli",
+"lastName": "Tuipulotu",
+"displayName": "Tuli Tuipulotu",
 "links": [
 {
 "rel": [
@@ -3551,34 +3859,34 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4429168/antonio-johnson",
+"href": "https://www.espn.com/nfl/player/_/id/4431442/tuli-tuipulotu",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4429168.png",
-"alt": "Antonio Johnson"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4431442.png",
+"alt": "Tuli Tuipulotu"
 },
-"jersey": "6"
+"jersey": "45"
 },
 "stats": [
+"4",
 "3",
-"3",
 "0",
 "0",
 "0",
-"0",
+"1",
 "0"
 ]
 },
 {
 "athlete": {
-"id": "3915239",
-"uid": "s:20~l:28~a:3915239",
-"guid": "b4b45558-b798-eb94-942b-9603e34c6b39",
-"firstName": "Josh",
-"lastName": "Hines-Allen",
-"displayName": "Josh Hines-Allen",
+"id": "4432571",
+"uid": "s:20~l:28~a:4432571",
+"guid": "ca5b91b8-8240-30e3-a546-f7379f28bb73",
+"firstName": "Tarheeb",
+"lastName": "Still",
+"displayName": "Tarheeb Still",
 "links": [
 {
 "rel": [
@@ -3586,34 +3894,34 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/3915239/josh-hines-allen",
+"href": "https://www.espn.com/nfl/player/_/id/4432571/tarheeb-still",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3915239.png",
-"alt": "Josh Hines-Allen"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4432571.png",
+"alt": "Tarheeb Still"
 },
-"jersey": "41"
+"jersey": "4"
 },
 "stats": [
+"4",
 "3",
-"2",
+"0",
+"0",
 "1",
-"1",
-"1",
-"2",
+"0",
 "0"
 ]
 },
 {
 "athlete": {
-"id": "4242149",
-"uid": "s:20~l:28~a:4242149",
-"guid": "53801fbc-dcdc-1031-3331-dd72aca53a32",
-"firstName": "Montaric",
-"lastName": "Brown",
-"displayName": "Montaric Brown",
+"id": "3691739",
+"uid": "s:20~l:28~a:3691739",
+"guid": "14969854-347a-8b06-9520-b6b3dd7eea36",
+"firstName": "Derwin",
+"lastName": "James Jr.",
+"displayName": "Derwin James Jr.",
 "links": [
 {
 "rel": [
@@ -3621,53 +3929,18 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4242149/montaric-brown",
+"href": "https://www.espn.com/nfl/player/_/id/3691739/derwin-james-jr",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4242149.png",
-"alt": "Montaric Brown"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3691739.png",
+"alt": "Derwin James Jr."
 },
-"jersey": "1"
+"jersey": "3"
 },
 "stats": [
-"3",
-"2",
-"0",
-"1",
-"2",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "4334300",
-"uid": "s:20~l:28~a:4334300",
-"guid": "fbfc0582-5419-65cb-607f-64f92fd9bf51",
-"firstName": "Dennis",
-"lastName": "Gardeck",
-"displayName": "Dennis Gardeck",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4334300/dennis-gardeck",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4334300.png",
-"alt": "Dennis Gardeck"
-},
-"jersey": "47"
-},
-"stats": [
-"3",
+"4",
 "2",
 "0",
 "1",
@@ -3678,12 +3951,12 @@
 },
 {
 "athlete": {
-"id": "4572704",
-"uid": "s:20~l:28~a:4572704",
-"guid": "0980c4a8-e610-8804-c0d9-485dfa9273db",
-"firstName": "Branson",
-"lastName": "Combs",
-"displayName": "Branson Combs",
+"id": "16710",
+"uid": "s:20~l:28~a:16710",
+"guid": "ff7e62d0-e888-72c8-ffe6-2d189c5ecdd2",
+"firstName": "Khalil",
+"lastName": "Mack",
+"displayName": "Khalil Mack",
 "links": [
 {
 "rel": [
@@ -3691,34 +3964,34 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4572704/branson-combs",
+"href": "https://www.espn.com/nfl/player/_/id/16710/khalil-mack",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4572704.png",
-"alt": "Branson Combs"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/16710.png",
+"alt": "Khalil Mack"
 },
-"jersey": "50"
+"jersey": "52"
 },
 "stats": [
 "3",
 "2",
-"0",
-"0",
-"0",
-"0",
+"1",
+"1",
+"1",
+"2",
 "0"
 ]
 },
 {
 "athlete": {
-"id": "3115383",
-"uid": "s:20~l:28~a:3115383",
-"guid": "41305469-4dcc-fb7e-ba39-03f0dac9b971",
-"firstName": "Davon",
-"lastName": "Godchaux",
-"displayName": "Davon Godchaux",
+"id": "3843769",
+"uid": "s:20~l:28~a:3843769",
+"guid": "c2572811-6652-e8bd-d5f7-1794289bc026",
+"firstName": "Donte",
+"lastName": "Jackson",
+"displayName": "Donte Jackson",
 "links": [
 {
 "rel": [
@@ -3726,34 +3999,69 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/3115383/davon-godchaux",
+"href": "https://www.espn.com/nfl/player/_/id/3843769/donte-jackson",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3115383.png",
-"alt": "Davon Godchaux"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3843769.png",
+"alt": "Donte Jackson"
+},
+"jersey": "26"
+},
+"stats": [
+"3",
+"2",
+"0",
+"0",
+"0",
+"0",
+"1"
+]
+},
+{
+"athlete": {
+"id": "2979860",
+"uid": "s:20~l:28~a:2979860",
+"guid": "554e0b9e-fc77-cd9c-d9d8-e29ff23919b0",
+"firstName": "Dalvin",
+"lastName": "Tomlinson",
+"displayName": "Dalvin Tomlinson",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/2979860/dalvin-tomlinson",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/2979860.png",
+"alt": "Dalvin Tomlinson"
 },
 "jersey": "94"
 },
 "stats": [
-"3",
+"2",
+"1",
+"1",
 "1",
 "0",
 "1",
-"0",
-"0",
 "0"
 ]
 },
 {
 "athlete": {
-"id": "4832922",
-"uid": "s:20~l:28~a:4832922",
-"guid": "6834c916-4205-3e48-bc07-5d89630518cb",
-"firstName": "Wesley",
-"lastName": "Williams",
-"displayName": "Wesley Williams",
+"id": "4685272",
+"uid": "s:20~l:28~a:4685272",
+"guid": "3608af96-2a3b-371b-bd54-6dd23e40be2a",
+"firstName": "Lander",
+"lastName": "Barton",
+"displayName": "Lander Barton",
 "links": [
 {
 "rel": [
@@ -3761,54 +4069,19 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4832922/wesley-williams",
+"href": "https://www.espn.com/nfl/player/_/id/4685272/lander-barton",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4832922.png",
-"alt": "Wesley Williams"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685272.png",
+"alt": "Lander Barton"
 },
-"jersey": "97"
-},
-"stats": [
-"3",
-"1",
-"0",
-"0",
-"0",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "2971275",
-"uid": "s:20~l:28~a:2971275",
-"guid": "5a1a8f38-1683-80d6-32a0-ee8637300618",
-"firstName": "Arik",
-"lastName": "Armstead",
-"displayName": "Arik Armstead",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/2971275/arik-armstead",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/2971275.png",
-"alt": "Arik Armstead"
-},
-"jersey": "91"
+"jersey": "57"
 },
 "stats": [
 "2",
-"2",
+"1",
 "0",
 "0",
 "0",
@@ -3818,12 +4091,12 @@
 },
 {
 "athlete": {
-"id": "4381558",
-"uid": "s:20~l:28~a:4381558",
-"guid": "9e57196e-5f3c-3d8d-8b96-172b63a716f6",
-"firstName": "Jordan",
-"lastName": "Davis",
-"displayName": "Jordan Davis",
+"id": "4429190",
+"uid": "s:20~l:28~a:4429190",
+"guid": "808e47ea-1c12-39a5-8f02-446ceb7bff78",
+"firstName": "Akheem",
+"lastName": "Mesidor",
+"displayName": "Akheem Mesidor",
 "links": [
 {
 "rel": [
@@ -3831,19 +4104,19 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4381558/jordan-davis",
+"href": "https://www.espn.com/nfl/player/_/id/4429190/akheem-mesidor",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4381558.png",
-"alt": "Jordan Davis"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4429190.png",
+"alt": "Akheem Mesidor"
 },
 "jersey": "90"
 },
 "stats": [
 "2",
-"2",
+"0",
 "0",
 "0",
 "0",
@@ -3853,12 +4126,12 @@
 },
 {
 "athlete": {
-"id": "3124587",
-"uid": "s:20~l:28~a:3124587",
-"guid": "43e86bef-6fab-9b02-b894-64a3e36cd4de",
-"firstName": "Jahlani",
-"lastName": "Tavai",
-"displayName": "Jahlani Tavai",
+"id": "4038941",
+"uid": "s:20~l:28~a:4038941",
+"guid": "ec880cbc-1490-cdae-548f-f844104974ae",
+"firstName": "Justin",
+"lastName": "Herbert",
+"displayName": "Justin Herbert",
 "links": [
 {
 "rel": [
@@ -3866,18 +4139,18 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/3124587/jahlani-tavai",
+"href": "https://www.espn.com/nfl/player/_/id/4038941/justin-herbert",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3124587.png",
-"alt": "Jahlani Tavai"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4038941.png",
+"alt": "Justin Herbert"
 },
-"jersey": "31"
+"jersey": "10"
 },
 "stats": [
-"2",
+"1",
 "1",
 "0",
 "0",
@@ -3888,12 +4161,12 @@
 },
 {
 "athlete": {
-"id": "4240610",
-"uid": "s:20~l:28~a:4240610",
-"guid": "18b3a150-aaa8-f2c4-695a-81be6fdbd238",
-"firstName": "Ventrell",
-"lastName": "Miller",
-"displayName": "Ventrell Miller",
+"id": "4430870",
+"uid": "s:20~l:28~a:4430870",
+"guid": "8230726d-0f30-3675-8476-3d42096d9d43",
+"firstName": "KeAndre",
+"lastName": "Lambert-Smith",
+"displayName": "KeAndre Lambert-Smith",
 "links": [
 {
 "rel": [
@@ -3901,18 +4174,18 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4240610/ventrell-miller",
+"href": "https://www.espn.com/nfl/player/_/id/4430870/keandre-lambert-smith",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4240610.png",
-"alt": "Ventrell Miller"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4430870.png",
+"alt": "KeAndre Lambert-Smith"
 },
-"jersey": "51"
+"jersey": "84"
 },
 "stats": [
-"2",
+"1",
 "1",
 "0",
 "0",
@@ -3923,12 +4196,12 @@
 },
 {
 "athlete": {
-"id": "4573319",
-"uid": "s:20~l:28~a:4573319",
-"guid": "5cff8cc9-8c52-30ce-ac46-1cf729add0ad",
-"firstName": "Danny",
-"lastName": "Striggow",
-"displayName": "Danny Striggow",
+"id": "4682789",
+"uid": "s:20~l:28~a:4682789",
+"guid": "ef1c9ba2-da79-370b-b7b2-f2fdd3a1ddd5",
+"firstName": "Logan",
+"lastName": "Taylor",
+"displayName": "Logan Taylor",
 "links": [
 {
 "rel": [
@@ -3936,19 +4209,54 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4573319/danny-striggow",
+"href": "https://www.espn.com/nfl/player/_/id/4682789/logan-taylor",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4573319.png",
-"alt": "Danny Striggow"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4682789.png",
+"alt": "Logan Taylor"
 },
-"jersey": "92"
+"jersey": "65"
 },
 "stats": [
-"2",
+"1",
+"1",
 "0",
+"0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "5082331",
+"uid": "s:20~l:28~a:5082331",
+"guid": "bf194ec0-7ce6-321b-9864-7c96555fdf6b",
+"firstName": "Avery",
+"lastName": "Smith",
+"displayName": "Avery Smith",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/5082331/avery-smith",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/5082331.png",
+"alt": "Avery Smith"
+},
+"jersey": "46"
+},
+"stats": [
+"1",
+"1",
 "0",
 "0",
 "0",
@@ -3958,12 +4266,12 @@
 },
 {
 "athlete": {
-"id": "4683347",
-"uid": "s:20~l:28~a:4683347",
-"guid": "174ab282-6d1c-3a01-8241-16e8299943a7",
+"id": "4911489",
+"uid": "s:20~l:28~a:4911489",
+"guid": "aa771675-70fb-3d08-9628-3515b5faf104",
 "firstName": "Caleb",
-"lastName": "Ransaw",
-"displayName": "Caleb Ransaw",
+"lastName": "Murphy",
+"displayName": "Caleb Murphy",
 "links": [
 {
 "rel": [
@@ -3971,104 +4279,69 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4683347/caleb-ransaw",
+"href": "https://www.espn.com/nfl/player/_/id/4911489/caleb-murphy",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4683347.png",
-"alt": "Caleb Ransaw"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4911489.png",
+"alt": "Caleb Murphy"
 },
-"jersey": "27"
-},
-"stats": [
-"2",
-"0",
-"0",
-"0",
-"0",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "4880675",
-"uid": "s:20~l:28~a:4880675",
-"guid": "418f0f1b-60e1-38f6-960c-405dd732ba4c",
-"firstName": "Rayuan",
-"lastName": "Lane III",
-"displayName": "Rayuan Lane III",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4880675/rayuan-lane-iii",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4880675.png",
-"alt": "Rayuan Lane III"
-},
-"jersey": "25"
-},
-"stats": [
-"2",
-"0",
-"0",
-"0",
-"0",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "4360310",
-"uid": "s:20~l:28~a:4360310",
-"guid": "76111495-d1d9-2333-170d-4206eebe673f",
-"firstName": "Trevor",
-"lastName": "Lawrence",
-"displayName": "Trevor Lawrence",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4360310/trevor-lawrence",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
-"alt": "Trevor Lawrence"
-},
-"jersey": "16"
+"jersey": "50"
 },
 "stats": [
 "1",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4950551",
+"uid": "s:20~l:28~a:4950551",
+"guid": "9ca63f11-bdce-3a4d-8e30-975419f12cb3",
+"firstName": "Genesis",
+"lastName": "Smith",
+"displayName": "Genesis Smith",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nfl/player/_/id/4950551/genesis-smith",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4950551.png",
+"alt": "Genesis Smith"
+},
+"jersey": "22"
+},
+"stats": [
 "1",
 "0",
 "0",
 "0",
 "0",
+"0",
 "0"
 ]
 },
 {
 "athlete": {
-"id": "4430271",
-"uid": "s:20~l:28~a:4430271",
-"guid": "9735539d-0cc0-1a94-8169-d2122e675007",
-"firstName": "Ruke",
-"lastName": "Orhorhoro",
-"displayName": "Ruke Orhorhoro",
+"id": "5089178",
+"uid": "s:20~l:28~a:5089178",
+"guid": "247df926-1f6a-3527-852f-9bdd1b22c178",
+"firstName": "Jamaree",
+"lastName": "Caldwell",
+"displayName": "Jamaree Caldwell",
 "links": [
 {
 "rel": [
@@ -4076,120 +4349,15 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4430271/ruke-orhorhoro",
+"href": "https://www.espn.com/nfl/player/_/id/5089178/jamaree-caldwell",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4430271.png",
-"alt": "Ruke Orhorhoro"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/5089178.png",
+"alt": "Jamaree Caldwell"
 },
 "jersey": "99"
-},
-"stats": [
-"1",
-"1",
-"0",
-"0",
-"0",
-"1",
-"0"
-]
-},
-{
-"athlete": {
-"id": "4047655",
-"uid": "s:20~l:28~a:4047655",
-"guid": "7f867150-4956-7edc-c415-f6164536e17e",
-"firstName": "Jaylon",
-"lastName": "Jones",
-"displayName": "Jaylon Jones",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4047655/jaylon-jones",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4047655.png",
-"alt": "Jaylon Jones"
-},
-"jersey": "36"
-},
-"stats": [
-"1",
-"0",
-"0",
-"0",
-"0",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "4430539",
-"uid": "s:20~l:28~a:4430539",
-"guid": "6fb46cf5-4ad3-ce1a-5625-0891aae50429",
-"firstName": "Brenton",
-"lastName": "Strange",
-"displayName": "Brenton Strange",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4430539/brenton-strange",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4430539.png",
-"alt": "Brenton Strange"
-},
-"jersey": "85"
-},
-"stats": [
-"1",
-"0",
-"0",
-"0",
-"0",
-"0",
-"0"
-]
-},
-{
-"athlete": {
-"id": "4608929",
-"uid": "s:20~l:28~a:4608929",
-"guid": "eff7bf27-c2af-30f8-b68e-efa2c95e9d75",
-"firstName": "Emmanuel",
-"lastName": "Pregnon",
-"displayName": "Emmanuel Pregnon",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/nfl/player/_/id/4608929/emmanuel-pregnon",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4608929.png",
-"alt": "Emmanuel Pregnon"
-},
-"jersey": "75"
 },
 "stats": [
 "1",
@@ -4203,13 +4371,13 @@
 }
 ],
 "totals": [
-"66",
-"37",
+"77",
+"42",
+"2",
+"5",
 "3",
 "7",
-"5",
-"6",
-"0"
+"1"
 ]
 },
 {
@@ -4219,7 +4387,7 @@
 "interceptionYards",
 "interceptionTouchdowns"
 ],
-"text": "Jacksonville Interceptions",
+"text": "Los Angeles Interceptions",
 "labels": [
 "INT",
 "YDS",
@@ -4233,12 +4401,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "4685415",
-"uid": "s:20~l:28~a:4685415",
-"guid": "c39cf8be-f94e-3db4-9c3a-fcc72135a03f",
-"firstName": "Travis",
-"lastName": "Hunter",
-"displayName": "Travis Hunter",
+"id": "4427404",
+"uid": "s:20~l:28~a:4427404",
+"guid": "84ece2c9-8159-38d7-0abc-2fc55299302e",
+"firstName": "Cam",
+"lastName": "Hart",
+"displayName": "Cam Hart",
 "links": [
 {
 "rel": [
@@ -4246,26 +4414,26 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4685415/travis-hunter",
+"href": "https://www.espn.com/nfl/player/_/id/4427404/cam-hart",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685415.png",
-"alt": "Travis Hunter"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4427404.png",
+"alt": "Cam Hart"
 },
-"jersey": "12"
+"jersey": "20"
 },
 "stats": [
 "1",
-"28",
+"7",
 "0"
 ]
 }
 ],
 "totals": [
 "1",
-"28",
+"7",
 "0"
 ]
 },
@@ -4278,7 +4446,7 @@
 "longKickReturn",
 "kickReturnTouchdowns"
 ],
-"text": "Jacksonville Kick Returns",
+"text": "Los Angeles Kick Returns",
 "labels": [
 "NO",
 "YDS",
@@ -4296,12 +4464,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "2576336",
-"uid": "s:20~l:28~a:2576336",
-"guid": "8993c23a-a998-ad6b-19aa-0b50bcaadc73",
-"firstName": "Ameer",
-"lastName": "Abdullah",
-"displayName": "Ameer Abdullah",
+"id": "4362477",
+"uid": "s:20~l:28~a:4362477",
+"guid": "618e55df-22ca-7e11-5ecb-3e1ab8e7f06b",
+"firstName": "Derius",
+"lastName": "Davis",
+"displayName": "Derius Davis",
 "links": [
 {
 "rel": [
@@ -4309,32 +4477,32 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/2576336/ameer-abdullah",
+"href": "https://www.espn.com/nfl/player/_/id/4362477/derius-davis",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/2576336.png",
-"alt": "Ameer Abdullah"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4362477.png",
+"alt": "Derius Davis"
 },
-"jersey": "20"
+"jersey": "12"
 },
 "stats": [
-"2",
-"65",
-"32.5",
-"38",
+"4",
+"91",
+"22.8",
+"27",
 "0"
 ]
 },
 {
 "athlete": {
-"id": "4244856",
-"uid": "s:20~l:28~a:4244856",
-"guid": "2586e394-4216-d46f-9fb7-ea9e15ed6c1f",
-"firstName": "Austin",
-"lastName": "Trammell",
-"displayName": "Austin Trammell",
+"id": "4596334",
+"uid": "s:20~l:28~a:4596334",
+"guid": "d1faa993-e3a2-38bb-9c84-8f7e017c155c",
+"firstName": "Keaton",
+"lastName": "Mitchell",
+"displayName": "Keaton Mitchell",
 "links": [
 {
 "rel": [
@@ -4342,30 +4510,30 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4244856/austin-trammell",
+"href": "https://www.espn.com/nfl/player/_/id/4596334/keaton-mitchell",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4244856.png",
-"alt": "Austin Trammell"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4596334.png",
+"alt": "Keaton Mitchell"
 },
-"jersey": "81"
+"jersey": "34"
 },
 "stats": [
 "2",
-"50",
-"25.0",
-"27",
+"54",
+"27.0",
+"30",
 "0"
 ]
 }
 ],
 "totals": [
-"4",
-"115",
-"28.8",
-"38",
+"6",
+"145",
+"24.2",
+"30",
 "0"
 ]
 },
@@ -4378,7 +4546,7 @@
 "longPuntReturn",
 "puntReturnTouchdowns"
 ],
-"text": "Jacksonville Punt Returns",
+"text": "Los Angeles Punt Returns",
 "labels": [
 "NO",
 "YDS",
@@ -4396,12 +4564,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "4244856",
-"uid": "s:20~l:28~a:4244856",
-"guid": "2586e394-4216-d46f-9fb7-ea9e15ed6c1f",
-"firstName": "Austin",
-"lastName": "Trammell",
-"displayName": "Austin Trammell",
+"id": "4362477",
+"uid": "s:20~l:28~a:4362477",
+"guid": "618e55df-22ca-7e11-5ecb-3e1ab8e7f06b",
+"firstName": "Derius",
+"lastName": "Davis",
+"displayName": "Derius Davis",
 "links": [
 {
 "rel": [
@@ -4409,30 +4577,30 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4244856/austin-trammell",
+"href": "https://www.espn.com/nfl/player/_/id/4362477/derius-davis",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4244856.png",
-"alt": "Austin Trammell"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4362477.png",
+"alt": "Derius Davis"
 },
-"jersey": "81"
+"jersey": "12"
 },
 "stats": [
 "1",
-"-2",
-"-2.0",
-"-2",
+"3",
+"3.0",
+"3",
 "0"
 ]
 }
 ],
 "totals": [
 "1",
-"-2",
-"-2.0",
-"0",
+"3",
+"3.0",
+"3",
 "0"
 ]
 },
@@ -4445,7 +4613,7 @@
 "extraPointsMade/extraPointAttempts",
 "totalKickingPoints"
 ],
-"text": "Jacksonville Kicking",
+"text": "Los Angeles Kicking",
 "labels": [
 "FG",
 "PCT",
@@ -4463,12 +4631,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "4686361",
-"uid": "s:20~l:28~a:4686361",
-"guid": "efbdc2a2-1da5-3875-b760-1af707e8910c",
-"firstName": "Cam",
-"lastName": "Little",
-"displayName": "Cam Little",
+"id": "4362081",
+"uid": "s:20~l:28~a:4362081",
+"guid": "95bcfbce-0656-189a-21e9-5550b3d70ce6",
+"firstName": "Cameron",
+"lastName": "Dicker",
+"displayName": "Cameron Dicker",
 "links": [
 {
 "rel": [
@@ -4476,31 +4644,31 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/4686361/cam-little",
+"href": "https://www.espn.com/nfl/player/_/id/4362081/cameron-dicker",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4686361.png",
-"alt": "Cam Little"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4362081.png",
+"alt": "Cameron Dicker"
 },
-"jersey": "39"
+"jersey": "11"
 },
 "stats": [
-"2/2",
-"100.0",
-"28",
-"3/3",
-"9"
+"0/1",
+"0.0",
+"0",
+"1/1",
+"1"
 ]
 }
 ],
 "totals": [
-"2/2",
-"100.0",
-"28",
-"3/3",
-"9"
+"0/1",
+"0.0",
+"0",
+"1/1",
+"1"
 ]
 },
 {
@@ -4513,7 +4681,7 @@
 "puntsInside20",
 "longPunt"
 ],
-"text": "Jacksonville Punting",
+"text": "Los Angeles Punting",
 "labels": [
 "NO",
 "YDS",
@@ -4533,12 +4701,12 @@
 "athletes": [
 {
 "athlete": {
-"id": "3115480",
-"uid": "s:20~l:28~a:3115480",
-"guid": "0b789c14-3fb3-4430-5c2d-4108725cdccd",
-"firstName": "Logan",
-"lastName": "Cooke",
-"displayName": "Logan Cooke",
+"id": "3126368",
+"uid": "s:20~l:28~a:3126368",
+"guid": "54106839-70c2-e47b-65b5-9755b795f9ba",
+"firstName": "JK",
+"lastName": "Scott",
+"displayName": "JK Scott",
 "links": [
 {
 "rel": [
@@ -4546,33 +4714,33 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/nfl/player/_/id/3115480/logan-cooke",
+"href": "https://www.espn.com/nfl/player/_/id/3126368/jk-scott",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3115480.png",
-"alt": "Logan Cooke"
+"href": "https://a.espncdn.com/i/headshots/nfl/players/full/3126368.png",
+"alt": "JK Scott"
 },
-"jersey": "9"
+"jersey": "16"
 },
 "stats": [
-"2",
-"80",
-"40.0",
+"5",
+"252",
+"50.4",
 "0",
-"2",
-"42"
+"4",
+"54"
 ]
 }
 ],
 "totals": [
-"2",
-"80",
-"40.0",
+"5",
+"252",
+"50.4",
 "0",
-"2",
-"42"
+"4",
+"54"
 ]
 }
 ],
