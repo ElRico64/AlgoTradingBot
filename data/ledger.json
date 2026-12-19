@@ -21615,8 +21615,12 @@
    "market check: model 82.9% vs books 83.7% -> 83.5% (keeps 17% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-18T08:10:35+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "lost",
+  "profit": -1.0,
+  "graded_at": "2026-12-19T03:37:11+00:00",
+  "final": "CHI 111 \u2013 SA 107",
+  "close_price": -598.0,
+  "clv": -0.0002
  },
  {
   "id": "confidence:2026-12-18:NBA-20261218-LAC-MIA-20:moneyline:home",
@@ -21651,8 +21655,12 @@
    "market check: model 78.2% vs books 79.3% -> 79.1% (keeps 17% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-18T08:10:35+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.2299,
+  "graded_at": "2026-12-19T03:37:11+00:00",
+  "final": "LAC 106 \u2013 MIA 117",
+  "close_price": -382.0,
+  "clv": -0.0206
  },
  {
   "id": "confidence:2026-12-18:NBA-20261218-SAC-NO-20:moneyline:home",
@@ -21689,8 +21697,12 @@
    "market check: model 73.1% vs books 74.9% -> 74.6% (keeps 17% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-18T08:10:35+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "lost",
+  "profit": -1.0,
+  "graded_at": "2026-12-19T03:37:11+00:00",
+  "final": "SAC 123 \u2013 NO 112",
+  "close_price": -308.0,
+  "clv": -0.0142
  },
  {
   "id": "confidence:2026-12-18:NBA-20261218-NY-WSH-19:moneyline:away",
@@ -21768,7 +21780,11 @@
    "market check: model 76.1% vs books 72.0% -> 72.8% (keeps 18% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-19T00:04:12+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.3497,
+  "graded_at": "2026-12-19T03:37:11+00:00",
+  "final": "PHX 119 \u2013 MIL 113",
+  "close_price": -270.0,
+  "clv": -0.0112
  }
 ]
