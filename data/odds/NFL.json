@@ -9024,52 +9024,140 @@ null,
 "away_spread_price": -104.0,
 "home_ml": -172.0,
 "home_spread_price": -115.0,
+"model": [
+[
+"moneyline",
+"home",
+null,
+0.6288,
+0.6121
+],
+[
+"moneyline",
+"away",
+null,
+0.3712,
+0.3879
+],
+[
+"spread",
+"home",
+-3.0,
+0.5457,
+0.5125
+],
+[
+"spread",
+"away",
+-3.0,
+0.4543,
+0.4875
+],
+[
+"total",
+"over",
+56.5,
+0.3593,
+0.508
+],
+[
+"total",
+"under",
+56.5,
+0.6407,
+0.492
+]
+],
 "over_price": -113.0,
-"source": "DraftKings",
+"source": "Draft Kings",
 "spread": -3.0,
 "total": 56.5,
 "under_price": -106.0
 },
 "NFL-20261219-SEA-PHI-17": {
-"away_ml": -710.0,
+"away_ml": -720.0,
 "away_spread_price": -108.0,
-"home_ml": 512.0,
+"home_ml": 515.0,
 "home_spread_price": -111.0,
-"over_price": -116.0,
-"source": "DraftKings",
+"model": [
+[
+"moneyline",
+"home",
+null,
+0.1172,
+0.1423
+],
+[
+"moneyline",
+"away",
+null,
+0.8828,
+0.8577
+],
+[
+"spread",
+"home",
+11.5,
+0.5981,
+0.5034
+],
+[
+"spread",
+"away",
+11.5,
+0.4019,
+0.4966
+],
+[
+"total",
+"over",
+38.5,
+0.5553,
+0.5182
+],
+[
+"total",
+"under",
+38.5,
+0.4447,
+0.4818
+]
+],
+"over_price": -118.0,
+"source": "Draft Kings",
 "spread": 11.5,
 "total": 38.5,
-"under_price": -103.0
+"under_price": -102.0
 },
 "NFL-20261220-ATL-WSH-13": {
-"away_ml": 205.0,
+"away_ml": 210.0,
 "away_spread_price": -111.0,
-"home_ml": -249.0,
+"home_ml": -254.0,
 "home_spread_price": -108.0,
 "over_price": -107.0,
-"source": "DraftKings",
+"source": "Draft Kings",
 "spread": -5.5,
 "total": 41.5,
 "under_price": -112.0
 },
 "NFL-20261220-BAL-PIT-13": {
-"away_ml": 117.0,
+"away_ml": 118.0,
 "away_spread_price": -102.0,
-"home_ml": -138.0,
+"home_ml": -140.0,
 "home_spread_price": -118.0,
 "over_price": -114.0,
-"source": "DraftKings",
+"source": "Draft Kings",
 "spread": -2.5,
 "total": 39.5,
 "under_price": -105.0
 },
 "NFL-20261220-CIN-CAR-13": {
-"away_ml": -190.0,
+"away_ml": -189.0,
 "away_spread_price": -103.0,
-"home_ml": 159.0,
+"home_ml": 158.0,
 "home_spread_price": -117.0,
 "over_price": -117.0,
-"source": "DraftKings",
+"source": "Draft Kings",
 "spread": 3.5,
 "total": 55.5,
 "under_price": -103.0
@@ -9077,32 +9165,32 @@ null,
 "NFL-20261220-CLE-NYG-13": {
 "away_ml": 127.0,
 "away_spread_price": -115.0,
-"home_ml": -151.0,
+"home_ml": -150.0,
 "home_spread_price": -104.0,
 "over_price": -106.0,
-"source": "DraftKings",
+"source": "Draft Kings",
 "spread": -3.0,
 "total": 41.5,
 "under_price": -113.0
 },
 "NFL-20261220-DAL-LAR-16": {
-"away_ml": 176.0,
+"away_ml": 172.0,
 "away_spread_price": -106.0,
-"home_ml": -211.0,
+"home_ml": -206.0,
 "home_spread_price": -113.0,
 "over_price": -110.0,
-"source": "DraftKings",
+"source": "Draft Kings",
 "spread": -3.5,
 "total": 51.5,
 "under_price": -109.0
 },
 "NFL-20261220-DEN-LV-16": {
-"away_ml": -306.0,
+"away_ml": -305.0,
 "away_spread_price": 100.0,
-"home_ml": 249.0,
+"home_ml": 248.0,
 "home_spread_price": -120.0,
 "over_price": -106.0,
-"source": "DraftKings",
+"source": "Draft Kings",
 "spread": 7.0,
 "total": 45.5,
 "under_price": -113.0
@@ -9113,18 +9201,18 @@ null,
 "home_ml": -206.0,
 "home_spread_price": 100.0,
 "over_price": -114.0,
-"source": "DraftKings",
+"source": "Draft Kings",
 "spread": -4.5,
 "total": 44.5,
 "under_price": -105.0
 },
 "NFL-20261220-IND-TEN-13": {
-"away_ml": -117.0,
+"away_ml": -119.0,
 "away_spread_price": -106.0,
-"home_ml": -101.0,
+"home_ml": 101.0,
 "home_spread_price": -113.0,
 "over_price": -105.0,
-"source": "DraftKings",
+"source": "Draft Kings",
 "spread": 1.5,
 "total": 48.5,
 "under_price": -115.0
@@ -9132,32 +9220,32 @@ null,
 "NFL-20261220-JAX-HOU-13": {
 "away_ml": 172.0,
 "away_spread_price": -101.0,
-"home_ml": -205.0,
+"home_ml": -206.0,
 "home_spread_price": -119.0,
 "over_price": -104.0,
-"source": "DraftKings",
+"source": "Draft Kings",
 "spread": -3.5,
 "total": 40.5,
 "under_price": -115.0
 },
 "NFL-20261220-MIA-GB-13": {
-"away_ml": 600.0,
-"away_spread_price": -114.0,
-"home_ml": -890.0,
-"home_spread_price": -106.0,
+"away_ml": 650.0,
+"away_spread_price": -111.0,
+"home_ml": -990.0,
+"home_spread_price": -108.0,
 "over_price": -112.0,
-"source": "DraftKings",
+"source": "Draft Kings",
 "spread": -14.0,
 "total": 42.5,
 "under_price": -107.0
 },
 "NFL-20261220-NO-TB-13": {
-"away_ml": 245.0,
+"away_ml": 246.0,
 "away_spread_price": -109.0,
-"home_ml": -301.0,
+"home_ml": -302.0,
 "home_spread_price": -110.0,
 "over_price": -114.0,
-"source": "DraftKings",
+"source": "Draft Kings",
 "spread": -6.5,
 "total": 42.5,
 "under_price": -105.0
@@ -9165,24 +9253,24 @@ null,
 "NFL-20261220-NYJ-ARI-16": {
 "away_ml": -246.0,
 "away_spread_price": -109.0,
-"home_ml": 204.0,
+"home_ml": 203.0,
 "home_spread_price": -110.0,
 "over_price": -102.0,
-"source": "DraftKings",
+"source": "Draft Kings",
 "spread": 5.5,
 "total": 43.5,
 "under_price": -117.0
 },
 "NFL-20261221-NE-KC-20": {
-"away_ml": 446.0,
+"away_ml": 439.0,
 "away_spread_price": -109.0,
-"home_ml": -600.0,
+"home_ml": -587.0,
 "home_spread_price": -110.0,
-"over_price": -110.0,
-"source": "DraftKings",
+"over_price": -105.0,
+"source": "Draft Kings",
 "spread": -10.5,
 "total": 37.5,
-"under_price": -110.0
+"under_price": -114.0
 },
 "NFL-20261224-HOU-PHI-20": {
 "away_ml": -310.0,
@@ -9190,9 +9278,42 @@ null,
 "home_ml": 252.0,
 "home_spread_price": -104.0,
 "over_price": -106.0,
-"source": "DraftKings",
+"source": "Draft Kings",
 "spread": 6.5,
 "total": 41.5,
 "under_price": -113.0
+},
+"NFL-20261225-BUF-DEN-16": {
+"away_ml": -155.0,
+"away_spread_price": -118.0,
+"home_ml": 131.0,
+"home_spread_price": -101.0,
+"over_price": -104.0,
+"source": "Draft Kings",
+"spread": 2.5,
+"total": 48.5,
+"under_price": -116.0
+},
+"NFL-20261225-GB-CHI-13": {
+"away_ml": 191.0,
+"away_spread_price": -110.0,
+"home_ml": -230.0,
+"home_spread_price": -110.0,
+"over_price": -109.0,
+"source": "Draft Kings",
+"spread": -4.5,
+"total": 49.5,
+"under_price": -110.0
+},
+"NFL-20261225-LAR-SEA-20": {
+"away_ml": 192.0,
+"away_spread_price": -111.0,
+"home_ml": -231.0,
+"home_spread_price": -108.0,
+"over_price": -117.0,
+"source": "Draft Kings",
+"spread": -4.5,
+"total": 40.5,
+"under_price": -102.0
 }
 }
