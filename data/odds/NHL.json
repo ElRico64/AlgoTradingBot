@@ -31469,14 +31469,14 @@ null,
 "moneyline",
 "home",
 null,
-0.5617,
+0.5618,
 0.5661
 ],
 [
 "moneyline",
 "away",
 null,
-0.4383,
+0.4382,
 0.4339
 ],
 [
@@ -31571,9 +31571,9 @@ null,
 },
 "NHL-20261220-DAL-WPG-17": {
 "away_ml": -125.0,
-"away_spread_price": 200.0,
+"away_spread_price": 210.0,
 "home_ml": 105.0,
-"home_spread_price": -245.0,
+"home_spread_price": -258.0,
 "model": [
 [
 "moneyline",
@@ -31593,15 +31593,15 @@ null,
 "spread",
 "home",
 1.5,
-0.6289,
-0.6884
+0.6392,
+0.699
 ],
 [
 "spread",
 "away",
 1.5,
-0.3711,
-0.3116
+0.3608,
+0.301
 ],
 [
 "total",
@@ -31634,14 +31634,69 @@ null,
 "moneyline",
 "home",
 null,
-0.6053,
+0.605,
 0.5973
 ],
 [
 "moneyline",
 "away",
 null,
-0.3947,
+0.395,
+0.4027
+],
+[
+"spread",
+"home",
+-1.5,
+0.3457,
+0.3723
+],
+[
+"spread",
+"away",
+-1.5,
+0.6543,
+0.6277
+],
+[
+"total",
+"over",
+6.5,
+0.5069,
+0.4773
+],
+[
+"total",
+"under",
+6.5,
+0.4931,
+0.5227
+]
+],
+"over_price": 100.0,
+"source": "DraftKings",
+"spread": -1.5,
+"total": 6.5,
+"under_price": -120.0
+},
+"NHL-20261220-NSH-NJ-19": {
+"away_ml": 136.0,
+"away_spread_price": -185.0,
+"home_ml": -162.0,
+"home_spread_price": 154.0,
+"model": [
+[
+"moneyline",
+"home",
+null,
+0.6025,
+0.5973
+],
+[
+"moneyline",
+"away",
+null,
+0.3975,
 0.4027
 ],
 [
@@ -31679,61 +31734,6 @@ null,
 "total": 6.5,
 "under_price": -125.0
 },
-"NHL-20261220-NSH-NJ-19": {
-"away_ml": 136.0,
-"away_spread_price": -192.0,
-"home_ml": -162.0,
-"home_spread_price": 160.0,
-"model": [
-[
-"moneyline",
-"home",
-null,
-0.6025,
-0.5973
-],
-[
-"moneyline",
-"away",
-null,
-0.3975,
-0.4027
-],
-[
-"spread",
-"home",
--1.5,
-0.3382,
-0.3635
-],
-[
-"spread",
-"away",
--1.5,
-0.6618,
-0.6365
-],
-[
-"total",
-"over",
-6.5,
-0.5069,
-0.4773
-],
-[
-"total",
-"under",
-6.5,
-0.4931,
-0.5227
-]
-],
-"over_price": 100.0,
-"source": "DraftKings",
-"spread": -1.5,
-"total": 6.5,
-"under_price": -120.0
-},
 "NHL-20261220-NYR-NYI-19": {
 "away_ml": 105.0,
 "away_spread_price": -238.0,
@@ -31744,14 +31744,14 @@ null,
 "moneyline",
 "home",
 null,
-0.5174,
+0.5175,
 0.5339
 ],
 [
 "moneyline",
 "away",
 null,
-0.4826,
+0.4825,
 0.4661
 ],
 [
@@ -31791,37 +31791,37 @@ null,
 },
 "NHL-20261220-PHI-BOS-13": {
 "away_ml": -110.0,
-"away_spread_price": -285.0,
+"away_spread_price": -278.0,
 "home_ml": -110.0,
-"home_spread_price": 230.0,
+"home_spread_price": 225.0,
 "model": [
 [
 "moneyline",
 "home",
 null,
-0.4722,
+0.4723,
 0.5
 ],
 [
 "moneyline",
 "away",
 null,
-0.5278,
+0.5277,
 0.5
 ],
 [
 "spread",
 "home",
 -1.5,
-0.2677,
-0.2814
+0.2718,
+0.2861
 ],
 [
 "spread",
 "away",
 -1.5,
-0.7323,
-0.7186
+0.7282,
+0.7139
 ],
 [
 "total",
@@ -31882,56 +31882,56 @@ null,
 "total",
 "over",
 6.5,
-0.5362,
-0.5339
+0.5465,
+0.5536
 ],
 [
 "total",
 "under",
 6.5,
-0.4638,
-0.4661
+0.4535,
+0.4464
 ]
 ],
-"over_price": -125.0,
+"over_price": -135.0,
 "source": "DraftKings",
 "spread": -1.5,
 "total": 6.5,
-"under_price": 105.0
+"under_price": 114.0
 },
 "NHL-20261220-TB-DET-17": {
-"away_ml": -122.0,
-"away_spread_price": 195.0,
-"home_ml": 102.0,
-"home_spread_price": -238.0,
+"away_ml": -115.0,
+"away_spread_price": 205.0,
+"home_ml": -105.0,
+"home_spread_price": -250.0,
 "model": [
 [
 "moneyline",
 "home",
 null,
-0.4387,
-0.4727
+0.4595,
+0.4887
 ],
 [
 "moneyline",
 "away",
 null,
-0.5613,
-0.5273
+0.5405,
+0.5113
 ],
 [
 "spread",
 "home",
 1.5,
-0.6233,
-0.6826
+0.6335,
+0.6932
 ],
 [
 "spread",
 "away",
 1.5,
-0.3767,
-0.3174
+0.3665,
+0.3068
 ],
 [
 "total",
