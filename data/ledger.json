@@ -22254,8 +22254,12 @@
    "market check: model 88.7% vs books 88.3% -> 88.4% (keeps 32% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-20T08:10:42+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.1075,
+  "graded_at": "2026-12-20T21:44:33+00:00",
+  "final": "MIA 7 \u2013 GB 28",
+  "close_price": -1080.0,
+  "clv": 0.0123
  },
  {
   "id": "confidence:2026-12-20:NFL-20261220-DEN-LV-16:moneyline:away",
@@ -22343,8 +22347,12 @@
    "market check: model 75.9% vs books 74.3% -> 74.8% (keeps 32% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-20T08:10:42+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "lost",
+  "profit": -1.0,
+  "graded_at": "2026-12-20T21:44:33+00:00",
+  "final": "NO 32 \u2013 TB 20",
+  "close_price": -302.0,
+  "clv": -0.0118
  },
  {
   "id": "parlay:2026-12-20:7e2dae7fa4ab",
@@ -22375,7 +22383,10 @@
     "lo": 0.6184,
     "hi": 0.6586,
     "fair": 0.6106,
-    "status": "pending"
+    "status": "lost",
+    "profit": -1.0,
+    "graded_at": "2026-12-20T21:44:34+00:00",
+    "final": "CIN 20 \u2013 CAR 45"
    },
    {
     "league": "NFL",
@@ -22414,11 +22425,12 @@
    "the sportsbooks' prices make it 44% likely; the model says 48%"
   ],
   "published_at": "2026-12-20T08:11:44+00:00",
-  "status": "pending",
-  "profit": null,
+  "status": "lost",
+  "profit": -1.0,
   "p_now": 0.5041,
   "withdrawn_at": "2026-12-20T15:46:53+00:00",
-  "note": "Reinstated after new information"
+  "note": "Reinstated after new information",
+  "final": "CIN ML lost \u00b7 DEN ML pending"
  },
  {
   "id": "confidence:2026-12-20:NFL-20261220-ATL-WSH-13:moneyline:home",
@@ -22461,7 +22473,11 @@
    "market check: model 70.4% vs books 72.3% -> 71.7% (keeps 32% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-20T15:46:28+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "lost",
+  "profit": -1.0,
+  "graded_at": "2026-12-20T21:44:33+00:00",
+  "final": "ATL 22 \u2013 WSH 21",
+  "close_price": -290.0,
+  "clv": 0.0
  }
 ]
