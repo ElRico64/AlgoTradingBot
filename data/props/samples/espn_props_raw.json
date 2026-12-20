@@ -9,27 +9,27 @@
 },
 "odds": {
 "american": {
-"value": "-127",
+"value": "-102",
 "open": "-102"
 },
 "decimal": {
-"value": "1.78",
+"value": "1.98",
 "open": "1.98"
 },
 "fraction": {
-"value": "100/127",
+"value": "50/51",
 "open": "50/51"
 },
 "total": {
-"value": "10.5",
+"value": "11.5",
 "open": "11.5"
 }
 },
-"lastUpdated": "2026-12-20T18:09Z",
+"lastUpdated": "2026-12-20T18:18Z",
 "current": {
 "target": {
-"value": 10.5,
-"displayValue": "10.5"
+"value": 11.5,
+"displayValue": "11.5"
 }
 },
 "open": {
@@ -49,27 +49,27 @@
 },
 "odds": {
 "american": {
-"value": "+100",
+"value": "-126",
 "open": "-125"
 },
 "decimal": {
-"value": "2.00",
+"value": "1.79",
 "open": "1.80"
 },
 "fraction": {
-"value": "1/1",
+"value": "50/63",
 "open": "4/5"
 },
 "total": {
-"value": "10.5",
+"value": "11.5",
 "open": "11.5"
 }
 },
-"lastUpdated": "2026-12-20T18:09Z",
+"lastUpdated": "2026-12-20T18:18Z",
 "current": {
 "target": {
-"value": 10.5,
-"displayValue": "10.5"
+"value": 11.5,
+"displayValue": "11.5"
 }
 },
 "open": {
@@ -89,15 +89,15 @@
 },
 "odds": {
 "american": {
-"value": "-128",
+"value": "-132",
 "open": "-131"
 },
 "decimal": {
-"value": "1.78",
+"value": "1.75",
 "open": "1.76"
 },
 "fraction": {
-"value": "25/32",
+"value": "25/33",
 "open": "100/131"
 },
 "total": {
@@ -129,15 +129,15 @@
 },
 "odds": {
 "american": {
-"value": "+101",
+"value": "+104",
 "open": "+103"
 },
 "decimal": {
-"value": "2.01",
+"value": "2.04",
 "open": "2.03"
 },
 "fraction": {
-"value": "101/100",
+"value": "26/25",
 "open": "103/100"
 },
 "total": {
@@ -249,7 +249,7 @@
 },
 "odds": {
 "american": {
-"value": "-139",
+"value": "-140",
 "open": "-134"
 },
 "decimal": {
@@ -257,7 +257,7 @@
 "open": "1.74"
 },
 "fraction": {
-"value": "100/139",
+"value": "5/7",
 "open": "50/67"
 },
 "total": {
@@ -289,15 +289,15 @@
 },
 "odds": {
 "american": {
-"value": "+105",
+"value": "+107",
 "open": "+102"
 },
 "decimal": {
-"value": "2.05",
+"value": "2.07",
 "open": "2.02"
 },
 "fraction": {
-"value": "21/20",
+"value": "107/100",
 "open": "51/50"
 },
 "total": {
@@ -321,6 +321,86 @@
 },
 {
 "athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3133603?lang=en&region=us"
+},
+"type": {
+"id": "2",
+"name": "Total Assists"
+},
+"odds": {
+"american": {
+"value": "+164",
+"open": "+164"
+},
+"decimal": {
+"value": "2.64",
+"open": "2.64"
+},
+"fraction": {
+"value": "41/25",
+"open": "41/25"
+},
+"total": {
+"value": "1.5",
+"open": "1.5"
+}
+},
+"lastUpdated": "2026-12-20T20:25Z",
+"current": {
+"target": {
+"value": 1.5,
+"displayValue": "1.5"
+}
+},
+"open": {
+"target": {
+"value": 1.5,
+"displayValue": "1.5"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3133603?lang=en&region=us"
+},
+"type": {
+"id": "2",
+"name": "Total Assists"
+},
+"odds": {
+"american": {
+"value": "-219",
+"open": "-219"
+},
+"decimal": {
+"value": "1.45",
+"open": "1.45"
+},
+"fraction": {
+"value": "100/219",
+"open": "100/219"
+},
+"total": {
+"value": "1.5",
+"open": "1.5"
+}
+},
+"lastUpdated": "2026-12-20T20:25Z",
+"current": {
+"target": {
+"value": 1.5,
+"displayValue": "1.5"
+}
+},
+"open": {
+"target": {
+"value": 1.5,
+"displayValue": "1.5"
+}
+}
+},
+{
+"athlete": {
 "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3448?lang=en&region=us"
 },
 "type": {
@@ -329,15 +409,15 @@
 },
 "odds": {
 "american": {
-"value": "-116",
+"value": "-120",
 "open": "-145"
 },
 "decimal": {
-"value": "1.86",
+"value": "1.83",
 "open": "1.68"
 },
 "fraction": {
-"value": "25/29",
+"value": "5/6",
 "open": "20/29"
 },
 "total": {
@@ -369,15 +449,15 @@
 },
 "odds": {
 "american": {
-"value": "-114",
+"value": "-109",
 "open": "+110"
 },
 "decimal": {
-"value": "1.87",
+"value": "1.91",
 "open": "2.10"
 },
 "fraction": {
-"value": "50/57",
+"value": "100/109",
 "open": "11/10"
 },
 "total": {
@@ -409,15 +489,15 @@
 },
 "odds": {
 "american": {
-"value": "+109",
+"value": "+105",
 "open": "-117"
 },
 "decimal": {
-"value": "2.09",
+"value": "2.05",
 "open": "1.85"
 },
 "fraction": {
-"value": "109/100",
+"value": "21/20",
 "open": "100/117"
 },
 "total": {
@@ -449,15 +529,15 @@
 },
 "odds": {
 "american": {
-"value": "-143",
+"value": "-139",
 "open": "-112"
 },
 "decimal": {
-"value": "1.69",
+"value": "1.71",
 "open": "1.89"
 },
 "fraction": {
-"value": "100/143",
+"value": "100/139",
 "open": "25/28"
 },
 "total": {
@@ -489,15 +569,15 @@
 },
 "odds": {
 "american": {
-"value": "+118",
+"value": "+109",
 "open": "+129"
 },
 "decimal": {
-"value": "2.18",
+"value": "2.09",
 "open": "2.29"
 },
 "fraction": {
-"value": "59/50",
+"value": "109/100",
 "open": "129/100"
 },
 "total": {
@@ -529,15 +609,15 @@
 },
 "odds": {
 "american": {
-"value": "-156",
+"value": "-144",
 "open": "-171"
 },
 "decimal": {
-"value": "1.64",
+"value": "1.69",
 "open": "1.58"
 },
 "fraction": {
-"value": "25/39",
+"value": "25/36",
 "open": "100/171"
 },
 "total": {
@@ -649,15 +729,15 @@
 },
 "odds": {
 "american": {
-"value": "-213",
+"value": "-218",
 "open": "-208"
 },
 "decimal": {
-"value": "1.46",
+"value": "1.45",
 "open": "1.48"
 },
 "fraction": {
-"value": "100/213",
+"value": "50/109",
 "open": "25/52"
 },
 "total": {
@@ -689,15 +769,15 @@
 },
 "odds": {
 "american": {
-"value": "+158",
+"value": "+162",
 "open": "+155"
 },
 "decimal": {
-"value": "2.58",
+"value": "2.62",
 "open": "2.55"
 },
 "fraction": {
-"value": "79/50",
+"value": "81/50",
 "open": "31/20"
 },
 "total": {
@@ -809,15 +889,15 @@
 },
 "odds": {
 "american": {
-"value": "-126",
+"value": "-127",
 "open": "-102"
 },
 "decimal": {
-"value": "1.79",
+"value": "1.78",
 "open": "1.98"
 },
 "fraction": {
-"value": "50/63",
+"value": "100/127",
 "open": "50/51"
 },
 "total": {
@@ -849,15 +929,15 @@
 },
 "odds": {
 "american": {
-"value": "-104",
+"value": "-103",
 "open": "-129"
 },
 "decimal": {
-"value": "1.96",
+"value": "1.97",
 "open": "1.77"
 },
 "fraction": {
-"value": "25/26",
+"value": "100/103",
 "open": "100/129"
 },
 "total": {
@@ -889,15 +969,15 @@
 },
 "odds": {
 "american": {
-"value": "-121",
+"value": "-125",
 "open": "-108"
 },
 "decimal": {
-"value": "1.82",
+"value": "1.80",
 "open": "1.92"
 },
 "fraction": {
-"value": "100/121",
+"value": "4/5",
 "open": "25/27"
 },
 "total": {
@@ -929,15 +1009,15 @@
 },
 "odds": {
 "american": {
-"value": "-109",
+"value": "-105",
 "open": "-122"
 },
 "decimal": {
-"value": "1.91",
+"value": "1.95",
 "open": "1.81"
 },
 "fraction": {
-"value": "100/109",
+"value": "20/21",
 "open": "50/61"
 },
 "total": {
@@ -969,7 +1049,7 @@
 },
 "odds": {
 "american": {
-"value": "-130",
+"value": "-131",
 "open": "-130"
 },
 "decimal": {
@@ -977,7 +1057,7 @@
 "open": "1.76"
 },
 "fraction": {
-"value": "10/13",
+"value": "100/131",
 "open": "10/13"
 },
 "total": {
@@ -985,7 +1065,7 @@
 "open": "9.5"
 }
 },
-"lastUpdated": "2026-12-20T17:32Z",
+"lastUpdated": "2026-12-20T20:34Z",
 "current": {
 "target": {
 "value": 9.5,
@@ -1025,7 +1105,7 @@
 "open": "9.5"
 }
 },
-"lastUpdated": "2026-12-20T17:32Z",
+"lastUpdated": "2026-12-20T20:34Z",
 "current": {
 "target": {
 "value": 9.5,
@@ -1049,15 +1129,15 @@
 },
 "odds": {
 "american": {
-"value": "-115",
+"value": "-119",
 "open": "-106"
 },
 "decimal": {
-"value": "1.86",
+"value": "1.84",
 "open": "1.94"
 },
 "fraction": {
-"value": "20/23",
+"value": "100/119",
 "open": "50/53"
 },
 "total": {
@@ -1089,15 +1169,15 @@
 },
 "odds": {
 "american": {
-"value": "-114",
+"value": "-110",
 "open": "-124"
 },
 "decimal": {
-"value": "1.87",
+"value": "1.90",
 "open": "1.80"
 },
 "fraction": {
-"value": "50/57",
+"value": "10/11",
 "open": "25/31"
 },
 "total": {
@@ -1129,15 +1209,15 @@
 },
 "odds": {
 "american": {
-"value": "-144",
+"value": "-140",
 "open": "+108"
 },
 "decimal": {
-"value": "1.69",
+"value": "1.71",
 "open": "2.08"
 },
 "fraction": {
-"value": "25/36",
+"value": "5/7",
 "open": "27/25"
 },
 "total": {
@@ -1169,15 +1249,15 @@
 },
 "odds": {
 "american": {
-"value": "+109",
+"value": "+106",
 "open": "-143"
 },
 "decimal": {
-"value": "2.09",
+"value": "2.06",
 "open": "1.69"
 },
 "fraction": {
-"value": "109/100",
+"value": "53/50",
 "open": "100/143"
 },
 "total": {
@@ -1209,15 +1289,15 @@
 },
 "odds": {
 "american": {
-"value": "-103",
+"value": "-104",
 "open": "-106"
 },
 "decimal": {
-"value": "1.97",
+"value": "1.96",
 "open": "1.94"
 },
 "fraction": {
-"value": "100/103",
+"value": "25/26",
 "open": "50/53"
 },
 "total": {
@@ -1249,15 +1329,15 @@
 },
 "odds": {
 "american": {
-"value": "-128",
+"value": "-126",
 "open": "-124"
 },
 "decimal": {
-"value": "1.78",
+"value": "1.79",
 "open": "1.80"
 },
 "fraction": {
-"value": "25/32",
+"value": "50/63",
 "open": "25/31"
 },
 "total": {
@@ -1316,15 +1396,15 @@
 },
 "odds": {
 "american": {
-"value": "+1700",
+"value": "+1740",
 "open": "+1800"
 },
 "decimal": {
-"value": "18.00",
+"value": "18.40",
 "open": "19.00"
 },
 "fraction": {
-"value": "17/1",
+"value": "87/5",
 "open": "18/1"
 },
 "total": {}
@@ -1586,15 +1666,15 @@
 },
 "odds": {
 "american": {
-"value": "-620",
+"value": "-670",
 "open": "-102"
 },
 "decimal": {
-"value": "1.16",
+"value": "1.14",
 "open": "1.98"
 },
 "fraction": {
-"value": "5/31",
+"value": "10/67",
 "open": "50/51"
 },
 "total": {
@@ -1626,15 +1706,15 @@
 },
 "odds": {
 "american": {
-"value": "-299",
+"value": "-310",
 "open": "-102"
 },
 "decimal": {
-"value": "1.33",
+"value": "1.32",
 "open": "1.98"
 },
 "fraction": {
-"value": "100/299",
+"value": "10/31",
 "open": "50/51"
 },
 "total": {
@@ -1666,15 +1746,15 @@
 },
 "odds": {
 "american": {
-"value": "-166",
+"value": "-171",
 "open": "-102"
 },
 "decimal": {
-"value": "1.60",
+"value": "1.58",
 "open": "1.98"
 },
 "fraction": {
-"value": "50/83",
+"value": "100/171",
 "open": "50/51"
 },
 "total": {
@@ -1706,15 +1786,15 @@
 },
 "odds": {
 "american": {
-"value": "+101",
+"value": "-101",
 "open": "-102"
 },
 "decimal": {
-"value": "2.01",
+"value": "1.99",
 "open": "1.98"
 },
 "fraction": {
-"value": "101/100",
+"value": "100/101",
 "open": "50/51"
 },
 "total": {
@@ -1746,15 +1826,15 @@
 },
 "odds": {
 "american": {
-"value": "+206",
+"value": "+202",
 "open": "-102"
 },
 "decimal": {
-"value": "3.06",
+"value": "3.02",
 "open": "1.98"
 },
 "fraction": {
-"value": "103/50",
+"value": "101/50",
 "open": "50/51"
 },
 "total": {
@@ -1786,15 +1866,15 @@
 },
 "odds": {
 "american": {
-"value": "+390",
+"value": "+387",
 "open": "-102"
 },
 "decimal": {
-"value": "4.90",
+"value": "4.87",
 "open": "1.98"
 },
 "fraction": {
-"value": "39/10",
+"value": "387/100",
 "open": "50/51"
 },
 "total": {
@@ -1826,15 +1906,15 @@
 },
 "odds": {
 "american": {
-"value": "+600",
+"value": "+583",
 "open": "-102"
 },
 "decimal": {
-"value": "7.00",
+"value": "6.83",
 "open": "1.98"
 },
 "fraction": {
-"value": "6/1",
+"value": "583/100",
 "open": "50/51"
 },
 "total": {
@@ -1866,15 +1946,15 @@
 },
 "odds": {
 "american": {
-"value": "+1540",
+"value": "+1500",
 "open": "-102"
 },
 "decimal": {
-"value": "16.40",
+"value": "16.00",
 "open": "1.98"
 },
 "fraction": {
-"value": "77/5",
+"value": "15/1",
 "open": "50/51"
 },
 "total": {
@@ -1906,27 +1986,27 @@
 },
 "odds": {
 "american": {
-"value": "-128",
+"value": "+2900",
 "open": "-102"
 },
 "decimal": {
-"value": "1.78",
+"value": "30.00",
 "open": "1.98"
 },
 "fraction": {
-"value": "25/32",
+"value": "29/1",
 "open": "50/51"
 },
 "total": {
-"value": "11+",
+"value": "30+",
 "open": "12+"
 }
 },
-"lastUpdated": "2026-12-20T18:09Z",
+"lastUpdated": "2026-12-20T20:20Z",
 "current": {
 "target": {
-"value": 11.0,
-"displayValue": "11+"
+"value": 30.0,
+"displayValue": "30+"
 }
 },
 "open": {
@@ -1986,15 +2066,15 @@
 },
 "odds": {
 "american": {
-"value": "-129",
+"value": "-133",
 "open": "+107"
 },
 "decimal": {
-"value": "1.77",
+"value": "1.75",
 "open": "2.07"
 },
 "fraction": {
-"value": "100/129",
+"value": "100/133",
 "open": "107/100"
 },
 "total": {
@@ -2026,15 +2106,15 @@
 },
 "odds": {
 "american": {
-"value": "+148",
+"value": "+144",
 "open": "+107"
 },
 "decimal": {
-"value": "2.48",
+"value": "2.44",
 "open": "2.07"
 },
 "fraction": {
-"value": "37/25",
+"value": "36/25",
 "open": "107/100"
 },
 "total": {
@@ -2066,15 +2146,15 @@
 },
 "odds": {
 "american": {
-"value": "+266",
+"value": "+263",
 "open": "+107"
 },
 "decimal": {
-"value": "3.66",
+"value": "3.63",
 "open": "2.07"
 },
 "fraction": {
-"value": "133/50",
+"value": "263/100",
 "open": "107/100"
 },
 "total": {
@@ -2106,15 +2186,15 @@
 },
 "odds": {
 "american": {
-"value": "+610",
+"value": "+620",
 "open": "+107"
 },
 "decimal": {
-"value": "7.10",
+"value": "7.20",
 "open": "2.07"
 },
 "fraction": {
-"value": "61/10",
+"value": "31/5",
 "open": "107/100"
 },
 "total": {
@@ -2186,15 +2266,15 @@
 },
 "odds": {
 "american": {
-"value": "+1980",
+"value": "+1940",
 "open": "+107"
 },
 "decimal": {
-"value": "20.80",
+"value": "20.40",
 "open": "2.07"
 },
 "fraction": {
-"value": "99/5",
+"value": "97/5",
 "open": "107/100"
 },
 "total": {
@@ -2266,7 +2346,7 @@
 },
 "odds": {
 "american": {
-"value": "-630",
+"value": "-660",
 "open": "-110"
 },
 "decimal": {
@@ -2274,7 +2354,7 @@
 "open": "1.90"
 },
 "fraction": {
-"value": "10/63",
+"value": "5/33",
 "open": "10/11"
 },
 "total": {
@@ -2306,15 +2386,15 @@
 },
 "odds": {
 "american": {
-"value": "-311",
+"value": "-323",
 "open": "-110"
 },
 "decimal": {
-"value": "1.32",
+"value": "1.30",
 "open": "1.90"
 },
 "fraction": {
-"value": "100/311",
+"value": "100/323",
 "open": "10/11"
 },
 "total": {
@@ -2346,15 +2426,15 @@
 },
 "odds": {
 "american": {
-"value": "-170",
+"value": "-176",
 "open": "-110"
 },
 "decimal": {
-"value": "1.58",
+"value": "1.56",
 "open": "1.90"
 },
 "fraction": {
-"value": "10/17",
+"value": "25/44",
 "open": "10/11"
 },
 "total": {
@@ -2386,15 +2466,15 @@
 },
 "odds": {
 "american": {
-"value": "+101",
+"value": "-103",
 "open": "-110"
 },
 "decimal": {
-"value": "2.01",
+"value": "1.97",
 "open": "1.90"
 },
 "fraction": {
-"value": "101/100",
+"value": "100/103",
 "open": "10/11"
 },
 "total": {
@@ -2426,15 +2506,15 @@
 },
 "odds": {
 "american": {
-"value": "+129",
+"value": "+124",
 "open": "-110"
 },
 "decimal": {
-"value": "2.29",
+"value": "2.24",
 "open": "1.90"
 },
 "fraction": {
-"value": "129/100",
+"value": "31/25",
 "open": "10/11"
 },
 "total": {
@@ -2466,15 +2546,15 @@
 },
 "odds": {
 "american": {
-"value": "+269",
+"value": "+258",
 "open": "-110"
 },
 "decimal": {
-"value": "3.69",
+"value": "3.58",
 "open": "1.90"
 },
 "fraction": {
-"value": "269/100",
+"value": "129/50",
 "open": "10/11"
 },
 "total": {
@@ -2506,15 +2586,15 @@
 },
 "odds": {
 "american": {
-"value": "+432",
+"value": "+411",
 "open": "-110"
 },
 "decimal": {
-"value": "5.32",
+"value": "5.11",
 "open": "1.90"
 },
 "fraction": {
-"value": "108/25",
+"value": "411/100",
 "open": "10/11"
 },
 "total": {
@@ -2546,15 +2626,15 @@
 },
 "odds": {
 "american": {
-"value": "+1300",
+"value": "+1260",
 "open": "-110"
 },
 "decimal": {
-"value": "14.00",
+"value": "13.60",
 "open": "1.90"
 },
 "fraction": {
-"value": "13/1",
+"value": "63/5",
 "open": "10/11"
 },
 "total": {
@@ -2602,7 +2682,7 @@
 "open": "14+"
 }
 },
-"lastUpdated": "2026-12-20T09:00Z",
+"lastUpdated": "2026-12-20T20:20Z",
 "current": {
 "target": {
 "value": 30.0,
@@ -2626,15 +2706,15 @@
 },
 "odds": {
 "american": {
-"value": "-650",
+"value": "-620",
 "open": "-134"
 },
 "decimal": {
-"value": "1.15",
+"value": "1.16",
 "open": "1.74"
 },
 "fraction": {
-"value": "2/13",
+"value": "5/31",
 "open": "50/67"
 },
 "total": {
@@ -2666,7 +2746,7 @@
 },
 "odds": {
 "american": {
-"value": "-274",
+"value": "-272",
 "open": "-134"
 },
 "decimal": {
@@ -2674,7 +2754,7 @@
 "open": "1.74"
 },
 "fraction": {
-"value": "50/137",
+"value": "25/68",
 "open": "50/67"
 },
 "total": {
@@ -2706,15 +2786,15 @@
 },
 "odds": {
 "american": {
-"value": "-139",
+"value": "-141",
 "open": "-134"
 },
 "decimal": {
-"value": "1.71",
+"value": "1.70",
 "open": "1.74"
 },
 "fraction": {
-"value": "100/139",
+"value": "100/141",
 "open": "50/67"
 },
 "total": {
@@ -2746,15 +2826,15 @@
 },
 "odds": {
 "american": {
-"value": "+132",
+"value": "+130",
 "open": "-134"
 },
 "decimal": {
-"value": "2.32",
+"value": "2.30",
 "open": "1.74"
 },
 "fraction": {
-"value": "33/25",
+"value": "13/10",
 "open": "50/67"
 },
 "total": {
@@ -2786,15 +2866,15 @@
 },
 "odds": {
 "american": {
-"value": "+228",
+"value": "+229",
 "open": "-134"
 },
 "decimal": {
-"value": "3.28",
+"value": "3.29",
 "open": "1.74"
 },
 "fraction": {
-"value": "57/25",
+"value": "229/100",
 "open": "50/67"
 },
 "total": {
@@ -2826,15 +2906,15 @@
 },
 "odds": {
 "american": {
-"value": "+394",
+"value": "+392",
 "open": "-134"
 },
 "decimal": {
-"value": "4.94",
+"value": "4.92",
 "open": "1.74"
 },
 "fraction": {
-"value": "197/50",
+"value": "98/25",
 "open": "50/67"
 },
 "total": {
@@ -2946,15 +3026,15 @@
 },
 "odds": {
 "american": {
-"value": "+1660",
+"value": "+1720",
 "open": "-134"
 },
 "decimal": {
-"value": "17.60",
+"value": "18.20",
 "open": "1.74"
 },
 "fraction": {
-"value": "83/5",
+"value": "86/5",
 "open": "50/67"
 },
 "total": {
@@ -3018,6 +3098,126 @@
 },
 {
 "athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3133603?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+168",
+"open": "+164"
+},
+"decimal": {
+"value": "2.68",
+"open": "2.64"
+},
+"fraction": {
+"value": "42/25",
+"open": "41/25"
+},
+"total": {
+"value": "2+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-20T20:25Z",
+"current": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3133603?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+555",
+"open": "+164"
+},
+"decimal": {
+"value": "6.55",
+"open": "2.64"
+},
+"fraction": {
+"value": "111/20",
+"open": "41/25"
+},
+"total": {
+"value": "3+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-20T20:25Z",
+"current": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3133603?lang=en&region=us"
+},
+"type": {
+"id": "219",
+"name": "Assists Milestones"
+},
+"odds": {
+"american": {
+"value": "+1600",
+"open": "+164"
+},
+"decimal": {
+"value": "17.00",
+"open": "2.64"
+},
+"fraction": {
+"value": "16/1",
+"open": "41/25"
+},
+"total": {
+"value": "4+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-20T20:25Z",
+"current": {
+"target": {
+"value": 4.0,
+"displayValue": "4+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
 "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3448?lang=en&region=us"
 },
 "type": {
@@ -3026,15 +3226,15 @@
 },
 "odds": {
 "american": {
-"value": "-546",
+"value": "-564",
 "open": "+127"
 },
 "decimal": {
-"value": "1.18",
+"value": "1.17",
 "open": "2.27"
 },
 "fraction": {
-"value": "50/273",
+"value": "25/141",
 "open": "127/100"
 },
 "total": {
@@ -3066,15 +3266,15 @@
 },
 "odds": {
 "american": {
-"value": "-230",
+"value": "-240",
 "open": "+127"
 },
 "decimal": {
-"value": "1.43",
+"value": "1.41",
 "open": "2.27"
 },
 "fraction": {
-"value": "10/23",
+"value": "5/12",
 "open": "127/100"
 },
 "total": {
@@ -3106,15 +3306,15 @@
 },
 "odds": {
 "american": {
-"value": "-114",
+"value": "-119",
 "open": "+127"
 },
 "decimal": {
-"value": "1.87",
+"value": "1.84",
 "open": "2.27"
 },
 "fraction": {
-"value": "50/57",
+"value": "100/119",
 "open": "127/100"
 },
 "total": {
@@ -3146,15 +3346,15 @@
 },
 "odds": {
 "american": {
-"value": "+161",
+"value": "+156",
 "open": "+127"
 },
 "decimal": {
-"value": "2.61",
+"value": "2.56",
 "open": "2.27"
 },
 "fraction": {
-"value": "161/100",
+"value": "39/25",
 "open": "127/100"
 },
 "total": {
@@ -3186,15 +3386,15 @@
 },
 "odds": {
 "american": {
-"value": "+291",
+"value": "+276",
 "open": "+127"
 },
 "decimal": {
-"value": "3.91",
+"value": "3.76",
 "open": "2.27"
 },
 "fraction": {
-"value": "291/100",
+"value": "69/25",
 "open": "127/100"
 },
 "total": {
@@ -3226,15 +3426,15 @@
 },
 "odds": {
 "american": {
-"value": "+505",
+"value": "+487",
 "open": "+127"
 },
 "decimal": {
-"value": "6.05",
+"value": "5.87",
 "open": "2.27"
 },
 "fraction": {
-"value": "101/20",
+"value": "487/100",
 "open": "127/100"
 },
 "total": {
@@ -3266,15 +3466,15 @@
 },
 "odds": {
 "american": {
-"value": "+860",
+"value": "+830",
 "open": "+127"
 },
 "decimal": {
-"value": "9.60",
+"value": "9.30",
 "open": "2.27"
 },
 "fraction": {
-"value": "43/5",
+"value": "83/10",
 "open": "127/100"
 },
 "total": {
@@ -3306,15 +3506,15 @@
 },
 "odds": {
 "american": {
-"value": "+1380",
+"value": "+1360",
 "open": "+127"
 },
 "decimal": {
-"value": "14.80",
+"value": "14.60",
 "open": "2.27"
 },
 "fraction": {
-"value": "69/5",
+"value": "68/5",
 "open": "127/100"
 },
 "total": {
@@ -3346,15 +3546,15 @@
 },
 "odds": {
 "american": {
-"value": "+2200",
+"value": "+2000",
 "open": "+127"
 },
 "decimal": {
-"value": "23.00",
+"value": "21.00",
 "open": "2.27"
 },
 "fraction": {
-"value": "22/1",
+"value": "20/1",
 "open": "127/100"
 },
 "total": {
@@ -3402,7 +3602,7 @@
 "open": "6+"
 }
 },
-"lastUpdated": "2026-12-20T17:32Z",
+"lastUpdated": "2026-12-20T19:18Z",
 "current": {
 "target": {
 "value": 12.0,
@@ -3466,15 +3666,15 @@
 },
 "odds": {
 "american": {
-"value": "+354",
+"value": "+346",
 "open": "+149"
 },
 "decimal": {
-"value": "4.54",
+"value": "4.46",
 "open": "2.49"
 },
 "fraction": {
-"value": "177/50",
+"value": "173/50",
 "open": "149/100"
 },
 "total": {
@@ -3506,15 +3706,15 @@
 },
 "odds": {
 "american": {
-"value": "+790",
+"value": "+760",
 "open": "+149"
 },
 "decimal": {
-"value": "8.90",
+"value": "8.60",
 "open": "2.49"
 },
 "fraction": {
-"value": "79/10",
+"value": "38/5",
 "open": "149/100"
 },
 "total": {
@@ -3546,15 +3746,15 @@
 },
 "odds": {
 "american": {
-"value": "+1580",
+"value": "+1480",
 "open": "+149"
 },
 "decimal": {
-"value": "16.80",
+"value": "15.80",
 "open": "2.49"
 },
 "fraction": {
-"value": "79/5",
+"value": "74/5",
 "open": "149/100"
 },
 "total": {
@@ -3626,7 +3826,7 @@
 },
 "odds": {
 "american": {
-"value": "-185",
+"value": "-183",
 "open": "+149"
 },
 "decimal": {
@@ -3634,7 +3834,7 @@
 "open": "2.49"
 },
 "fraction": {
-"value": "20/37",
+"value": "100/183",
 "open": "149/100"
 },
 "total": {
@@ -3666,15 +3866,15 @@
 },
 "odds": {
 "american": {
-"value": "-468",
+"value": "-477",
 "open": "-115"
 },
 "decimal": {
-"value": "1.21",
+"value": "1.20",
 "open": "1.86"
 },
 "fraction": {
-"value": "25/117",
+"value": "100/477",
 "open": "20/23"
 },
 "total": {
@@ -3706,7 +3906,7 @@
 },
 "odds": {
 "american": {
-"value": "-195",
+"value": "-196",
 "open": "-115"
 },
 "decimal": {
@@ -3714,7 +3914,7 @@
 "open": "1.86"
 },
 "fraction": {
-"value": "20/39",
+"value": "25/49",
 "open": "20/23"
 },
 "total": {
@@ -3746,15 +3946,15 @@
 },
 "odds": {
 "american": {
-"value": "+106",
+"value": "+107",
 "open": "-115"
 },
 "decimal": {
-"value": "2.06",
+"value": "2.07",
 "open": "1.86"
 },
 "fraction": {
-"value": "53/50",
+"value": "107/100",
 "open": "20/23"
 },
 "total": {
@@ -3826,15 +4026,15 @@
 },
 "odds": {
 "american": {
-"value": "+384",
+"value": "+375",
 "open": "-115"
 },
 "decimal": {
-"value": "4.84",
+"value": "4.75",
 "open": "1.86"
 },
 "fraction": {
-"value": "96/25",
+"value": "15/4",
 "open": "20/23"
 },
 "total": {
@@ -3866,15 +4066,15 @@
 },
 "odds": {
 "american": {
-"value": "+690",
+"value": "+680",
 "open": "-115"
 },
 "decimal": {
-"value": "7.90",
+"value": "7.80",
 "open": "1.86"
 },
 "fraction": {
-"value": "69/10",
+"value": "34/5",
 "open": "20/23"
 },
 "total": {
@@ -3946,15 +4146,15 @@
 },
 "odds": {
 "american": {
-"value": "+1960",
+"value": "+1880",
 "open": "-115"
 },
 "decimal": {
-"value": "20.60",
+"value": "19.80",
 "open": "1.86"
 },
 "fraction": {
-"value": "98/5",
+"value": "94/5",
 "open": "20/23"
 },
 "total": {
@@ -3978,196 +4178,76 @@
 },
 {
 "athlete": {
-"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3448?lang=en&region=us"
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3133603?lang=en&region=us"
 },
 "type": {
-"id": "221",
-"name": "3-Point Field Goals Milestones"
+"id": "220",
+"name": "Rebounds Milestones"
 },
 "odds": {
 "american": {
-"value": "-322",
-"open": "+130"
+"value": "+2700",
+"open": "-115"
 },
 "decimal": {
-"value": "1.31",
-"open": "2.30"
+"value": "28.00",
+"open": "1.86"
 },
 "fraction": {
-"value": "50/161",
-"open": "13/10"
+"value": "27/1",
+"open": "20/23"
 },
 "total": {
-"value": "1+",
-"open": "2+"
+"value": "11+",
+"open": "5+"
 }
 },
-"lastUpdated": "2026-12-20T08:52Z",
+"lastUpdated": "2026-12-20T18:18Z",
 "current": {
 "target": {
-"value": 1.0,
-"displayValue": "1+"
+"value": 11.0,
+"displayValue": "11+"
 }
 },
 "open": {
-"target": {
-"value": 2.0,
-"displayValue": "2+"
-}
-}
-},
-{
-"athlete": {
-"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3448?lang=en&region=us"
-},
-"type": {
-"id": "221",
-"name": "3-Point Field Goals Milestones"
-},
-"odds": {
-"american": {
-"value": "+115",
-"open": "+130"
-},
-"decimal": {
-"value": "2.15",
-"open": "2.30"
-},
-"fraction": {
-"value": "23/20",
-"open": "13/10"
-},
-"total": {
-"value": "2+",
-"open": "2+"
-}
-},
-"lastUpdated": "2026-12-20T08:52Z",
-"current": {
-"target": {
-"value": 2.0,
-"displayValue": "2+"
-}
-},
-"open": {
-"target": {
-"value": 2.0,
-"displayValue": "2+"
-}
-}
-},
-{
-"athlete": {
-"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3448?lang=en&region=us"
-},
-"type": {
-"id": "221",
-"name": "3-Point Field Goals Milestones"
-},
-"odds": {
-"american": {
-"value": "+314",
-"open": "+130"
-},
-"decimal": {
-"value": "4.14",
-"open": "2.30"
-},
-"fraction": {
-"value": "157/50",
-"open": "13/10"
-},
-"total": {
-"value": "3+",
-"open": "2+"
-}
-},
-"lastUpdated": "2026-12-20T08:52Z",
-"current": {
-"target": {
-"value": 3.0,
-"displayValue": "3+"
-}
-},
-"open": {
-"target": {
-"value": 2.0,
-"displayValue": "2+"
-}
-}
-},
-{
-"athlete": {
-"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3448?lang=en&region=us"
-},
-"type": {
-"id": "221",
-"name": "3-Point Field Goals Milestones"
-},
-"odds": {
-"american": {
-"value": "+740",
-"open": "+130"
-},
-"decimal": {
-"value": "8.40",
-"open": "2.30"
-},
-"fraction": {
-"value": "37/5",
-"open": "13/10"
-},
-"total": {
-"value": "4+",
-"open": "2+"
-}
-},
-"lastUpdated": "2026-12-20T08:52Z",
-"current": {
-"target": {
-"value": 4.0,
-"displayValue": "4+"
-}
-},
-"open": {
-"target": {
-"value": 2.0,
-"displayValue": "2+"
-}
-}
-},
-{
-"athlete": {
-"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3448?lang=en&region=us"
-},
-"type": {
-"id": "221",
-"name": "3-Point Field Goals Milestones"
-},
-"odds": {
-"american": {
-"value": "+1600",
-"open": "+130"
-},
-"decimal": {
-"value": "17.00",
-"open": "2.30"
-},
-"fraction": {
-"value": "16/1",
-"open": "13/10"
-},
-"total": {
-"value": "5+",
-"open": "2+"
-}
-},
-"lastUpdated": "2026-12-20T08:52Z",
-"current": {
 "target": {
 "value": 5.0,
 "displayValue": "5+"
 }
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3448?lang=en&region=us"
+},
+"type": {
+"id": "221",
+"name": "3-Point Field Goals Milestones"
+},
+"odds": {
+"american": {
+"value": "-343",
+"open": "+130"
+},
+"decimal": {
+"value": "1.29",
+"open": "2.30"
+},
+"fraction": {
+"value": "100/343",
+"open": "13/10"
+},
+"total": {
+"value": "1+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-20T08:52Z",
+"current": {
+"target": {
+"value": 1.0,
+"displayValue": "1+"
+}
 },
 "open": {
 "target": {
@@ -4186,103 +4266,23 @@
 },
 "odds": {
 "american": {
-"value": "+2900",
+"value": "+109",
 "open": "+130"
 },
 "decimal": {
-"value": "30.00",
+"value": "2.09",
 "open": "2.30"
 },
 "fraction": {
-"value": "29/1",
+"value": "109/100",
 "open": "13/10"
-},
-"total": {
-"value": "6+",
-"open": "2+"
-}
-},
-"lastUpdated": "2026-12-20T17:35Z",
-"current": {
-"target": {
-"value": 6.0,
-"displayValue": "6+"
-}
-},
-"open": {
-"target": {
-"value": 2.0,
-"displayValue": "2+"
-}
-}
-},
-{
-"athlete": {
-"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3133603?lang=en&region=us"
-},
-"type": {
-"id": "221",
-"name": "3-Point Field Goals Milestones"
-},
-"odds": {
-"american": {
-"value": "-509",
-"open": "-125"
-},
-"decimal": {
-"value": "1.19",
-"open": "1.80"
-},
-"fraction": {
-"value": "100/509",
-"open": "4/5"
-},
-"total": {
-"value": "1+",
-"open": "2+"
-}
-},
-"lastUpdated": "2026-12-20T09:00Z",
-"current": {
-"target": {
-"value": 1.0,
-"displayValue": "1+"
-}
-},
-"open": {
-"target": {
-"value": 2.0,
-"displayValue": "2+"
-}
-}
-},
-{
-"athlete": {
-"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3133603?lang=en&region=us"
-},
-"type": {
-"id": "221",
-"name": "3-Point Field Goals Milestones"
-},
-"odds": {
-"american": {
-"value": "-115",
-"open": "-125"
-},
-"decimal": {
-"value": "1.86",
-"open": "1.80"
-},
-"fraction": {
-"value": "20/23",
-"open": "4/5"
 },
 "total": {
 "value": "2+",
 "open": "2+"
 }
 },
-"lastUpdated": "2026-12-20T09:00Z",
+"lastUpdated": "2026-12-20T08:52Z",
 "current": {
 "target": {
 "value": 2.0,
@@ -4298,7 +4298,7 @@
 },
 {
 "athlete": {
-"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3133603?lang=en&region=us"
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3448?lang=en&region=us"
 },
 "type": {
 "id": "221",
@@ -4306,23 +4306,23 @@
 },
 "odds": {
 "american": {
-"value": "+265",
-"open": "-125"
+"value": "+298",
+"open": "+130"
 },
 "decimal": {
-"value": "3.65",
-"open": "1.80"
+"value": "3.98",
+"open": "2.30"
 },
 "fraction": {
-"value": "53/20",
-"open": "4/5"
+"value": "149/50",
+"open": "13/10"
 },
 "total": {
 "value": "3+",
 "open": "2+"
 }
 },
-"lastUpdated": "2026-12-20T09:00Z",
+"lastUpdated": "2026-12-20T08:52Z",
 "current": {
 "target": {
 "value": 3.0,
@@ -4338,7 +4338,7 @@
 },
 {
 "athlete": {
-"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3133603?lang=en&region=us"
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3448?lang=en&region=us"
 },
 "type": {
 "id": "221",
@@ -4347,14 +4347,254 @@
 "odds": {
 "american": {
 "value": "+690",
-"open": "-125"
+"open": "+130"
 },
 "decimal": {
 "value": "7.90",
-"open": "1.80"
+"open": "2.30"
 },
 "fraction": {
 "value": "69/10",
+"open": "13/10"
+},
+"total": {
+"value": "4+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-20T08:52Z",
+"current": {
+"target": {
+"value": 4.0,
+"displayValue": "4+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3448?lang=en&region=us"
+},
+"type": {
+"id": "221",
+"name": "3-Point Field Goals Milestones"
+},
+"odds": {
+"american": {
+"value": "+1460",
+"open": "+130"
+},
+"decimal": {
+"value": "15.60",
+"open": "2.30"
+},
+"fraction": {
+"value": "73/5",
+"open": "13/10"
+},
+"total": {
+"value": "5+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-20T08:52Z",
+"current": {
+"target": {
+"value": 5.0,
+"displayValue": "5+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3448?lang=en&region=us"
+},
+"type": {
+"id": "221",
+"name": "3-Point Field Goals Milestones"
+},
+"odds": {
+"american": {
+"value": "+2600",
+"open": "+130"
+},
+"decimal": {
+"value": "27.00",
+"open": "2.30"
+},
+"fraction": {
+"value": "26/1",
+"open": "13/10"
+},
+"total": {
+"value": "6+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-20T17:35Z",
+"current": {
+"target": {
+"value": 6.0,
+"displayValue": "6+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3133603?lang=en&region=us"
+},
+"type": {
+"id": "221",
+"name": "3-Point Field Goals Milestones"
+},
+"odds": {
+"american": {
+"value": "-520",
+"open": "-125"
+},
+"decimal": {
+"value": "1.19",
+"open": "1.80"
+},
+"fraction": {
+"value": "5/26",
+"open": "4/5"
+},
+"total": {
+"value": "1+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-20T09:00Z",
+"current": {
+"target": {
+"value": 1.0,
+"displayValue": "1+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3133603?lang=en&region=us"
+},
+"type": {
+"id": "221",
+"name": "3-Point Field Goals Milestones"
+},
+"odds": {
+"american": {
+"value": "-116",
+"open": "-125"
+},
+"decimal": {
+"value": "1.86",
+"open": "1.80"
+},
+"fraction": {
+"value": "25/29",
+"open": "4/5"
+},
+"total": {
+"value": "2+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-20T09:00Z",
+"current": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3133603?lang=en&region=us"
+},
+"type": {
+"id": "221",
+"name": "3-Point Field Goals Milestones"
+},
+"odds": {
+"american": {
+"value": "+253",
+"open": "-125"
+},
+"decimal": {
+"value": "3.53",
+"open": "1.80"
+},
+"fraction": {
+"value": "253/100",
+"open": "4/5"
+},
+"total": {
+"value": "3+",
+"open": "2+"
+}
+},
+"lastUpdated": "2026-12-20T09:00Z",
+"current": {
+"target": {
+"value": 3.0,
+"displayValue": "3+"
+}
+},
+"open": {
+"target": {
+"value": 2.0,
+"displayValue": "2+"
+}
+}
+},
+{
+"athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3133603?lang=en&region=us"
+},
+"type": {
+"id": "221",
+"name": "3-Point Field Goals Milestones"
+},
+"odds": {
+"american": {
+"value": "+660",
+"open": "-125"
+},
+"decimal": {
+"value": "7.60",
+"open": "1.80"
+},
+"fraction": {
+"value": "33/5",
 "open": "4/5"
 },
 "total": {
@@ -4386,15 +4626,15 @@
 },
 "odds": {
 "american": {
-"value": "+1560",
+"value": "+1500",
 "open": "-125"
 },
 "decimal": {
-"value": "16.60",
+"value": "16.00",
 "open": "1.80"
 },
 "fraction": {
-"value": "78/5",
+"value": "15/1",
 "open": "4/5"
 },
 "total": {
@@ -4466,15 +4706,15 @@
 },
 "odds": {
 "american": {
-"value": "-216",
+"value": "-221",
 "open": "+208"
 },
 "decimal": {
-"value": "1.46",
+"value": "1.45",
 "open": "3.08"
 },
 "fraction": {
-"value": "25/54",
+"value": "100/221",
 "open": "52/25"
 },
 "total": {
@@ -4506,15 +4746,15 @@
 },
 "odds": {
 "american": {
-"value": "+200",
+"value": "+191",
 "open": "+208"
 },
 "decimal": {
-"value": "3.00",
+"value": "2.91",
 "open": "3.08"
 },
 "fraction": {
-"value": "2/1",
+"value": "191/100",
 "open": "52/25"
 },
 "total": {
@@ -4546,15 +4786,15 @@
 },
 "odds": {
 "american": {
-"value": "+610",
+"value": "+583",
 "open": "+208"
 },
 "decimal": {
-"value": "7.10",
+"value": "6.83",
 "open": "3.08"
 },
 "fraction": {
-"value": "61/10",
+"value": "583/100",
 "open": "52/25"
 },
 "total": {
@@ -4586,15 +4826,15 @@
 },
 "odds": {
 "american": {
-"value": "+1560",
+"value": "+1460",
 "open": "+208"
 },
 "decimal": {
-"value": "16.60",
+"value": "15.60",
 "open": "3.08"
 },
 "fraction": {
-"value": "78/5",
+"value": "73/5",
 "open": "52/25"
 },
 "total": {
@@ -4626,15 +4866,15 @@
 },
 "odds": {
 "american": {
-"value": "-250",
+"value": "-256",
 "open": "+191"
 },
 "decimal": {
-"value": "1.40",
+"value": "1.39",
 "open": "2.91"
 },
 "fraction": {
-"value": "2/5",
+"value": "25/64",
 "open": "191/100"
 },
 "total": {
@@ -4666,15 +4906,15 @@
 },
 "odds": {
 "american": {
-"value": "+180",
+"value": "+175",
 "open": "+191"
 },
 "decimal": {
-"value": "2.80",
+"value": "2.75",
 "open": "2.91"
 },
 "fraction": {
-"value": "9/5",
+"value": "7/4",
 "open": "191/100"
 },
 "total": {
@@ -4706,15 +4946,15 @@
 },
 "odds": {
 "american": {
-"value": "+579",
+"value": "+575",
 "open": "+191"
 },
 "decimal": {
-"value": "6.79",
+"value": "6.75",
 "open": "2.91"
 },
 "fraction": {
-"value": "579/100",
+"value": "23/4",
 "open": "191/100"
 },
 "total": {
@@ -4746,15 +4986,15 @@
 },
 "odds": {
 "american": {
-"value": "+1500",
+"value": "+1460",
 "open": "+191"
 },
 "decimal": {
-"value": "16.00",
+"value": "15.60",
 "open": "2.91"
 },
 "fraction": {
-"value": "15/1",
+"value": "73/5",
 "open": "191/100"
 },
 "total": {
@@ -4786,7 +5026,7 @@
 },
 "odds": {
 "american": {
-"value": "-196",
+"value": "-195",
 "open": "-202"
 },
 "decimal": {
@@ -4794,7 +5034,7 @@
 "open": "1.49"
 },
 "fraction": {
-"value": "25/49",
+"value": "20/39",
 "open": "50/101"
 },
 "total": {
@@ -4826,15 +5066,15 @@
 },
 "odds": {
 "american": {
-"value": "+227",
+"value": "+222",
 "open": "-202"
 },
 "decimal": {
-"value": "3.27",
+"value": "3.22",
 "open": "1.49"
 },
 "fraction": {
-"value": "227/100",
+"value": "111/50",
 "open": "50/101"
 },
 "total": {
@@ -4866,15 +5106,15 @@
 },
 "odds": {
 "american": {
-"value": "+720",
+"value": "+690",
 "open": "-202"
 },
 "decimal": {
-"value": "8.20",
+"value": "7.90",
 "open": "1.49"
 },
 "fraction": {
-"value": "36/5",
+"value": "69/10",
 "open": "50/101"
 },
 "total": {
@@ -4906,15 +5146,15 @@
 },
 "odds": {
 "american": {
-"value": "+1700",
+"value": "+1740",
 "open": "-202"
 },
 "decimal": {
-"value": "18.00",
+"value": "18.40",
 "open": "1.49"
 },
 "fraction": {
-"value": "17/1",
+"value": "87/5",
 "open": "50/101"
 },
 "total": {
@@ -4946,15 +5186,15 @@
 },
 "odds": {
 "american": {
-"value": "-158",
+"value": "-167",
 "open": "-180"
 },
 "decimal": {
-"value": "1.63",
+"value": "1.59",
 "open": "1.55"
 },
 "fraction": {
-"value": "50/79",
+"value": "100/167",
 "open": "5/9"
 },
 "total": {
@@ -4986,15 +5226,15 @@
 },
 "odds": {
 "american": {
-"value": "+289",
+"value": "+277",
 "open": "-180"
 },
 "decimal": {
-"value": "3.89",
+"value": "3.77",
 "open": "1.55"
 },
 "fraction": {
-"value": "289/100",
+"value": "277/100",
 "open": "5/9"
 },
 "total": {
@@ -5026,15 +5266,15 @@
 },
 "odds": {
 "american": {
-"value": "+950",
+"value": "+920",
 "open": "-180"
 },
 "decimal": {
-"value": "10.50",
+"value": "10.20",
 "open": "1.55"
 },
 "fraction": {
-"value": "19/2",
+"value": "46/5",
 "open": "5/9"
 },
 "total": {
@@ -5106,7 +5346,7 @@
 },
 "odds": {
 "american": {
-"value": "-544",
+"value": "-542",
 "open": "-106"
 },
 "decimal": {
@@ -5114,7 +5354,7 @@
 "open": "1.94"
 },
 "fraction": {
-"value": "25/136",
+"value": "50/271",
 "open": "50/53"
 },
 "total": {
@@ -5146,15 +5386,15 @@
 },
 "odds": {
 "american": {
-"value": "-130",
+"value": "-133",
 "open": "-106"
 },
 "decimal": {
-"value": "1.76",
+"value": "1.75",
 "open": "1.94"
 },
 "fraction": {
-"value": "10/13",
+"value": "100/133",
 "open": "50/53"
 },
 "total": {
@@ -5186,15 +5426,15 @@
 },
 "odds": {
 "american": {
-"value": "+233",
+"value": "+232",
 "open": "-106"
 },
 "decimal": {
-"value": "3.33",
+"value": "3.32",
 "open": "1.94"
 },
 "fraction": {
-"value": "233/100",
+"value": "58/25",
 "open": "50/53"
 },
 "total": {
@@ -5226,15 +5466,15 @@
 },
 "odds": {
 "american": {
-"value": "+660",
+"value": "+650",
 "open": "-106"
 },
 "decimal": {
-"value": "7.60",
+"value": "7.50",
 "open": "1.94"
 },
 "fraction": {
-"value": "33/5",
+"value": "13/2",
 "open": "50/53"
 },
 "total": {
@@ -5266,15 +5506,15 @@
 },
 "odds": {
 "american": {
-"value": "+1620",
+"value": "+1560",
 "open": "-106"
 },
 "decimal": {
-"value": "17.20",
+"value": "16.60",
 "open": "1.94"
 },
 "fraction": {
-"value": "81/5",
+"value": "78/5",
 "open": "50/53"
 },
 "total": {
@@ -5306,15 +5546,15 @@
 },
 "odds": {
 "american": {
-"value": "-103",
+"value": "-104",
 "open": "-106"
 },
 "decimal": {
-"value": "1.97",
+"value": "1.96",
 "open": "1.94"
 },
 "fraction": {
-"value": "100/103",
+"value": "25/26",
 "open": "50/53"
 },
 "total": {
@@ -5346,7 +5586,7 @@
 },
 "odds": {
 "american": {
-"value": "-3800",
+"value": "-3600",
 "open": "-102"
 },
 "decimal": {
@@ -5354,7 +5594,7 @@
 "open": "1.98"
 },
 "fraction": {
-"value": "1/38",
+"value": "1/36",
 "open": "50/51"
 },
 "total": {
@@ -5386,15 +5626,15 @@
 },
 "odds": {
 "american": {
-"value": "-304",
+"value": "-318",
 "open": "-102"
 },
 "decimal": {
-"value": "1.32",
+"value": "1.31",
 "open": "1.98"
 },
 "fraction": {
-"value": "25/76",
+"value": "50/159",
 "open": "50/51"
 },
 "total": {
@@ -5426,15 +5666,15 @@
 },
 "odds": {
 "american": {
-"value": "+132",
+"value": "+131",
 "open": "-102"
 },
 "decimal": {
-"value": "2.32",
+"value": "2.31",
 "open": "1.98"
 },
 "fraction": {
-"value": "33/25",
+"value": "131/100",
 "open": "50/51"
 },
 "total": {
@@ -5466,15 +5706,15 @@
 },
 "odds": {
 "american": {
-"value": "+419",
+"value": "+421",
 "open": "-102"
 },
 "decimal": {
-"value": "5.19",
+"value": "5.21",
 "open": "1.98"
 },
 "fraction": {
-"value": "419/100",
+"value": "421/100",
 "open": "50/51"
 },
 "total": {
@@ -5562,7 +5802,7 @@
 "open": "14+"
 }
 },
-"lastUpdated": "2026-12-20T17:35Z",
+"lastUpdated": "2026-12-20T20:20Z",
 "current": {
 "target": {
 "value": 30.0,
@@ -5586,7 +5826,7 @@
 },
 "odds": {
 "american": {
-"value": "-127",
+"value": "-128",
 "open": "-102"
 },
 "decimal": {
@@ -5594,7 +5834,7 @@
 "open": "1.98"
 },
 "fraction": {
-"value": "100/127",
+"value": "25/32",
 "open": "50/51"
 },
 "total": {
@@ -5626,15 +5866,15 @@
 },
 "odds": {
 "american": {
-"value": "-583",
+"value": "-630",
 "open": "-108"
 },
 "decimal": {
-"value": "1.17",
+"value": "1.15",
 "open": "1.92"
 },
 "fraction": {
-"value": "100/583",
+"value": "10/63",
 "open": "25/27"
 },
 "total": {
@@ -5666,15 +5906,15 @@
 },
 "odds": {
 "american": {
-"value": "-152",
+"value": "-156",
 "open": "-108"
 },
 "decimal": {
-"value": "1.65",
+"value": "1.64",
 "open": "1.92"
 },
 "fraction": {
-"value": "25/38",
+"value": "25/39",
 "open": "25/27"
 },
 "total": {
@@ -5706,15 +5946,15 @@
 },
 "odds": {
 "american": {
-"value": "+186",
+"value": "+180",
 "open": "-108"
 },
 "decimal": {
-"value": "2.86",
+"value": "2.80",
 "open": "1.92"
 },
 "fraction": {
-"value": "93/50",
+"value": "9/5",
 "open": "25/27"
 },
 "total": {
@@ -5746,15 +5986,15 @@
 },
 "odds": {
 "american": {
-"value": "+475",
+"value": "+468",
 "open": "-108"
 },
 "decimal": {
-"value": "5.75",
+"value": "5.68",
 "open": "1.92"
 },
 "fraction": {
-"value": "19/4",
+"value": "117/25",
 "open": "25/27"
 },
 "total": {
@@ -5786,15 +6026,15 @@
 },
 "odds": {
 "american": {
-"value": "+1120",
+"value": "+1100",
 "open": "-108"
 },
 "decimal": {
-"value": "12.20",
+"value": "12.00",
 "open": "1.92"
 },
 "fraction": {
-"value": "56/5",
+"value": "11/1",
 "open": "25/27"
 },
 "total": {
@@ -5826,15 +6066,15 @@
 },
 "odds": {
 "american": {
-"value": "+2100",
+"value": "+2000",
 "open": "-108"
 },
 "decimal": {
-"value": "22.00",
+"value": "21.00",
 "open": "1.92"
 },
 "fraction": {
-"value": "21/1",
+"value": "20/1",
 "open": "25/27"
 },
 "total": {
@@ -5866,7 +6106,7 @@
 },
 "odds": {
 "american": {
-"value": "-122",
+"value": "-123",
 "open": "-108"
 },
 "decimal": {
@@ -5874,7 +6114,7 @@
 "open": "1.92"
 },
 "fraction": {
-"value": "50/61",
+"value": "100/123",
 "open": "25/27"
 },
 "total": {
@@ -5906,7 +6146,7 @@
 },
 "odds": {
 "american": {
-"value": "-900",
+"value": "-890",
 "open": "-131"
 },
 "decimal": {
@@ -5914,7 +6154,7 @@
 "open": "1.76"
 },
 "fraction": {
-"value": "1/9",
+"value": "10/89",
 "open": "100/131"
 },
 "total": {
@@ -5986,15 +6226,15 @@
 },
 "odds": {
 "american": {
-"value": "+290",
+"value": "+296",
 "open": "-131"
 },
 "decimal": {
-"value": "3.90",
+"value": "3.96",
 "open": "1.76"
 },
 "fraction": {
-"value": "29/10",
+"value": "74/25",
 "open": "100/131"
 },
 "total": {
@@ -6026,15 +6266,15 @@
 },
 "odds": {
 "american": {
-"value": "+950",
+"value": "+940",
 "open": "-131"
 },
 "decimal": {
-"value": "10.50",
+"value": "10.40",
 "open": "1.76"
 },
 "fraction": {
-"value": "19/2",
+"value": "47/5",
 "open": "100/131"
 },
 "total": {
@@ -6106,7 +6346,7 @@
 },
 "odds": {
 "american": {
-"value": "-1260",
+"value": "-1340",
 "open": "-107"
 },
 "decimal": {
@@ -6114,7 +6354,7 @@
 "open": "1.93"
 },
 "fraction": {
-"value": "5/63",
+"value": "5/67",
 "open": "100/107"
 },
 "total": {
@@ -6146,15 +6386,15 @@
 },
 "odds": {
 "american": {
-"value": "-239",
+"value": "-249",
 "open": "-107"
 },
 "decimal": {
-"value": "1.41",
+"value": "1.40",
 "open": "1.93"
 },
 "fraction": {
-"value": "100/239",
+"value": "100/249",
 "open": "100/107"
 },
 "total": {
@@ -6186,15 +6426,15 @@
 },
 "odds": {
 "american": {
-"value": "+137",
+"value": "+134",
 "open": "-107"
 },
 "decimal": {
-"value": "2.37",
+"value": "2.34",
 "open": "1.93"
 },
 "fraction": {
-"value": "137/100",
+"value": "67/50",
 "open": "100/107"
 },
 "total": {
@@ -6226,15 +6466,15 @@
 },
 "odds": {
 "american": {
-"value": "+399",
+"value": "+379",
 "open": "-107"
 },
 "decimal": {
-"value": "4.99",
+"value": "4.79",
 "open": "1.93"
 },
 "fraction": {
-"value": "399/100",
+"value": "379/100",
 "open": "100/107"
 },
 "total": {
@@ -6266,15 +6506,15 @@
 },
 "odds": {
 "american": {
-"value": "+1060",
+"value": "+1020",
 "open": "-107"
 },
 "decimal": {
-"value": "11.60",
+"value": "11.20",
 "open": "1.93"
 },
 "fraction": {
-"value": "53/5",
+"value": "51/5",
 "open": "100/107"
 },
 "total": {
@@ -6346,15 +6586,15 @@
 },
 "odds": {
 "american": {
-"value": "-115",
+"value": "-117",
 "open": "-107"
 },
 "decimal": {
-"value": "1.86",
+"value": "1.85",
 "open": "1.93"
 },
 "fraction": {
-"value": "20/23",
+"value": "100/117",
 "open": "100/107"
 },
 "total": {
@@ -6386,7 +6626,7 @@
 },
 "odds": {
 "american": {
-"value": "-387",
+"value": "-392",
 "open": "-103"
 },
 "decimal": {
@@ -6394,7 +6634,7 @@
 "open": "1.97"
 },
 "fraction": {
-"value": "100/387",
+"value": "25/98",
 "open": "100/103"
 },
 "total": {
@@ -6466,15 +6706,15 @@
 },
 "odds": {
 "american": {
-"value": "+107",
+"value": "+109",
 "open": "-103"
 },
 "decimal": {
-"value": "2.07",
+"value": "2.09",
 "open": "1.97"
 },
 "fraction": {
-"value": "107/100",
+"value": "109/100",
 "open": "100/103"
 },
 "total": {
@@ -6586,15 +6826,15 @@
 },
 "odds": {
 "american": {
-"value": "+422",
+"value": "+417",
 "open": "-103"
 },
 "decimal": {
-"value": "5.22",
+"value": "5.17",
 "open": "1.97"
 },
 "fraction": {
-"value": "211/50",
+"value": "417/100",
 "open": "100/103"
 },
 "total": {
@@ -6626,15 +6866,15 @@
 },
 "odds": {
 "american": {
-"value": "+640",
+"value": "+620",
 "open": "-103"
 },
 "decimal": {
-"value": "7.40",
+"value": "7.20",
 "open": "1.97"
 },
 "fraction": {
-"value": "32/5",
+"value": "31/5",
 "open": "100/103"
 },
 "total": {
@@ -6658,6 +6898,46 @@
 },
 {
 "athlete": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3448?lang=en&region=us"
+},
+"type": {
+"id": "228",
+"name": "Points Milestones - 1st Quarter"
+},
+"odds": {
+"american": {
+"value": "+980",
+"open": "-103"
+},
+"decimal": {
+"value": "10.80",
+"open": "1.97"
+},
+"fraction": {
+"value": "49/5",
+"open": "100/103"
+},
+"total": {
+"value": "9+",
+"open": "4+"
+}
+},
+"lastUpdated": "2026-12-20T19:43Z",
+"current": {
+"target": {
+"value": 9.0,
+"displayValue": "9+"
+}
+},
+"open": {
+"target": {
+"value": 4.0,
+"displayValue": "4+"
+}
+}
+},
+{
+"athlete": {
 "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3133603?lang=en&region=us"
 },
 "type": {
@@ -6666,15 +6946,15 @@
 },
 "odds": {
 "american": {
-"value": "-478",
+"value": "-473",
 "open": "-117"
 },
 "decimal": {
-"value": "1.20",
+"value": "1.21",
 "open": "1.85"
 },
 "fraction": {
-"value": "50/239",
+"value": "100/473",
 "open": "100/117"
 },
 "total": {
@@ -6706,7 +6986,7 @@
 },
 "odds": {
 "american": {
-"value": "-172",
+"value": "-171",
 "open": "-117"
 },
 "decimal": {
@@ -6714,7 +6994,7 @@
 "open": "1.85"
 },
 "fraction": {
-"value": "25/43",
+"value": "100/171",
 "open": "100/117"
 },
 "total": {
@@ -6746,15 +7026,15 @@
 },
 "odds": {
 "american": {
-"value": "-107",
+"value": "-105",
 "open": "-117"
 },
 "decimal": {
-"value": "1.93",
+"value": "1.95",
 "open": "1.85"
 },
 "fraction": {
-"value": "100/107",
+"value": "20/21",
 "open": "100/117"
 },
 "total": {
@@ -6786,15 +7066,15 @@
 },
 "odds": {
 "american": {
-"value": "+147",
+"value": "+148",
 "open": "-117"
 },
 "decimal": {
-"value": "2.47",
+"value": "2.48",
 "open": "1.85"
 },
 "fraction": {
-"value": "147/100",
+"value": "37/25",
 "open": "100/117"
 },
 "total": {
@@ -6826,15 +7106,15 @@
 },
 "odds": {
 "american": {
-"value": "+249",
+"value": "+246",
 "open": "-117"
 },
 "decimal": {
-"value": "3.49",
+"value": "3.46",
 "open": "1.85"
 },
 "fraction": {
-"value": "249/100",
+"value": "123/50",
 "open": "100/117"
 },
 "total": {
@@ -6866,15 +7146,15 @@
 },
 "odds": {
 "american": {
-"value": "+377",
+"value": "+365",
 "open": "-117"
 },
 "decimal": {
-"value": "4.77",
+"value": "4.65",
 "open": "1.85"
 },
 "fraction": {
-"value": "377/100",
+"value": "73/20",
 "open": "100/117"
 },
 "total": {
@@ -6906,15 +7186,15 @@
 },
 "odds": {
 "american": {
-"value": "+590",
+"value": "+570",
 "open": "-117"
 },
 "decimal": {
-"value": "6.90",
+"value": "6.70",
 "open": "1.85"
 },
 "fraction": {
-"value": "59/10",
+"value": "57/10",
 "open": "100/117"
 },
 "total": {
@@ -6946,15 +7226,15 @@
 },
 "odds": {
 "american": {
-"value": "+920",
+"value": "+890",
 "open": "-117"
 },
 "decimal": {
-"value": "10.20",
+"value": "9.90",
 "open": "1.85"
 },
 "fraction": {
-"value": "46/5",
+"value": "89/10",
 "open": "100/117"
 },
 "total": {
@@ -6986,15 +7266,15 @@
 },
 "odds": {
 "american": {
-"value": "-102",
+"value": "-104",
 "open": "+101"
 },
 "decimal": {
-"value": "1.98",
+"value": "1.96",
 "open": "2.01"
 },
 "fraction": {
-"value": "50/51",
+"value": "25/26",
 "open": "101/100"
 },
 "total": {
@@ -7026,15 +7306,15 @@
 },
 "odds": {
 "american": {
-"value": "+297",
+"value": "+296",
 "open": "+101"
 },
 "decimal": {
-"value": "3.97",
+"value": "3.96",
 "open": "2.01"
 },
 "fraction": {
-"value": "297/100",
+"value": "74/25",
 "open": "101/100"
 },
 "total": {
@@ -7106,15 +7386,15 @@
 },
 "odds": {
 "american": {
-"value": "+135",
+"value": "+139",
 "open": "+144"
 },
 "decimal": {
-"value": "2.35",
+"value": "2.39",
 "open": "2.44"
 },
 "fraction": {
-"value": "27/20",
+"value": "139/100",
 "open": "36/25"
 },
 "total": {
@@ -7146,15 +7426,15 @@
 },
 "odds": {
 "american": {
-"value": "+434",
+"value": "+449",
 "open": "+144"
 },
 "decimal": {
-"value": "5.34",
+"value": "5.49",
 "open": "2.44"
 },
 "fraction": {
-"value": "217/50",
+"value": "449/100",
 "open": "36/25"
 },
 "total": {
@@ -7186,15 +7466,15 @@
 },
 "odds": {
 "american": {
-"value": "+1260",
+"value": "+1320",
 "open": "+144"
 },
 "decimal": {
-"value": "13.60",
+"value": "14.20",
 "open": "2.44"
 },
 "fraction": {
-"value": "63/5",
+"value": "66/5",
 "open": "36/25"
 },
 "total": {
@@ -7426,15 +7706,15 @@
 },
 "odds": {
 "american": {
-"value": "-145",
+"value": "-140",
 "open": "+105"
 },
 "decimal": {
-"value": "1.68",
+"value": "1.71",
 "open": "2.05"
 },
 "fraction": {
-"value": "20/29",
+"value": "5/7",
 "open": "21/20"
 },
 "total": {
@@ -7466,15 +7746,15 @@
 },
 "odds": {
 "american": {
-"value": "-175",
+"value": "-180",
 "open": "+150"
 },
 "decimal": {
-"value": "1.57",
+"value": "1.55",
 "open": "2.50"
 },
 "fraction": {
-"value": "4/7",
+"value": "5/9",
 "open": "6/4"
 },
 "total": {
@@ -7506,15 +7786,15 @@
 },
 "odds": {
 "american": {
-"value": "+165",
+"value": "+160",
 "open": "+150"
 },
 "decimal": {
-"value": "2.65",
+"value": "2.60",
 "open": "2.50"
 },
 "fraction": {
-"value": "33/20",
+"value": "8/5",
 "open": "6/4"
 },
 "total": {
@@ -7586,15 +7866,15 @@
 },
 "odds": {
 "american": {
-"value": "+950",
+"value": "+900",
 "open": "+150"
 },
 "decimal": {
-"value": "10.50",
+"value": "10.00",
 "open": "2.50"
 },
 "fraction": {
-"value": "19/2",
+"value": "9/1",
 "open": "6/4"
 },
 "total": {
