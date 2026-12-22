@@ -22634,8 +22634,12 @@
    "market check: model 87.9% vs books 88.6% -> 88.5% (keeps 17% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-21T08:00:40+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.1031,
+  "graded_at": "2026-12-22T03:35:59+00:00",
+  "final": "MIL 103 \u2013 SA 118",
+  "close_price": -597.0,
+  "clv": -0.05
  },
  {
   "id": "confidence:2026-12-21:NBA-20261221-SAC-ORL-19:moneyline:home",
@@ -22794,8 +22798,12 @@
    "market check: model 72.4% vs books 75.1% -> 74.6% (keeps 17% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-21T08:00:40+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "lost",
+  "profit": -1.0,
+  "graded_at": "2026-12-22T03:35:59+00:00",
+  "final": "PHX 119 \u2013 MIN 113",
+  "close_price": -326.0,
+  "clv": -0.0059
  },
  {
   "id": "confidence:2026-12-21:NBA-20261221-CHI-MIA-19:moneyline:home",
@@ -22833,11 +22841,15 @@
    "market check: model 71.2% vs books 73.1% -> 72.8% (keeps 17% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-21T08:00:40+00:00",
-  "status": "pending",
-  "profit": null,
+  "status": "won",
+  "profit": 0.33,
   "warn": [
    "Confirm Bam Adebayo plays: second night of a back-to-back, and he sat 5 of 47 of those (vs 8 of 147 other games). Rest is often announced shortly before tip-off."
-  ]
+  ],
+  "graded_at": "2026-12-22T03:35:59+00:00",
+  "final": "CHI 122 \u2013 MIA 128",
+  "close_price": -281.0,
+  "clv": -0.0143
  },
  {
   "id": "confidence:2026-12-21:NBA-20261221-POR-BKN-19:moneyline:away",
