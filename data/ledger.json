@@ -23182,8 +23182,10 @@
    "market check: model 71.2% vs books 73.2% -> 72.9% (keeps 16% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-23T08:11:25+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "withdrawn",
+  "profit": null,
+  "withdrawn_at": "2026-12-23T15:47:26+00:00",
+  "note": "Withdrawn before start: probability 69.1% below 70%"
  },
  {
   "id": "confidence:2026-12-23:NBA-20261223-TOR-MEM-20:moneyline:home",
@@ -23226,6 +23228,47 @@
    "market check: model 69.0% vs books 70.5% -> 70.3% (keeps 16% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-23T08:11:25+00:00",
+  "status": "pending",
+  "profit": null
+ },
+ {
+  "id": "confidence:2026-12-23:NBA-20261223-DAL-SAC-22:moneyline:away",
+  "tier": "confidence",
+  "date": "2026-12-23",
+  "league": "NBA",
+  "game_id": "NBA-20261223-DAL-SAC-22",
+  "start": "2026-12-24T03:00:00",
+  "home": "SAC",
+  "away": "DAL",
+  "label": "DAL ML",
+  "market": "moneyline",
+  "side": "away",
+  "line": null,
+  "price": -285.0,
+  "p": 0.7266,
+  "lower": 0.726,
+  "p_model": 0.7614,
+  "upper": 0.7276,
+  "fair": 0.72,
+  "edge": 0.0067,
+  "ev": -0.0184,
+  "value_line": -256,
+  "stake": 0.0,
+  "reasons": [
+   "calibrated P(win)=72.7% \u2265 70%",
+   "80% credible band 72.6%\u201372.8% (lower \u2265 62%)",
+   "price -285 needs 74.0%; EV -1.8% per unit",
+   "no-vig market 72.0% \u2192 edge +0.7%",
+   "home-win components: kalman 25.8%, elo 19.0%, pattern 25.8%",
+   "adjustments: back_to_back +1.50, timezones -0.75, travel -0.70, rest +0.34",
+   "news: Kyrie Irving (DAL, out, G) P(plays)=25% impact\u22481.57\u00b10.55",
+   "news: Leaky Black (SAC, day-to-day) P(plays)=62% impact\u22480.51\u00b10.30",
+   "news: Domantas Sabonis (SAC, day-to-day) P(plays)=62% impact\u22481.75\u00b10.61",
+   "news: Keegan Murray (SAC, out) P(plays)=5% impact\u22480.44\u00b10.30",
+   "news: Cooper Flagg (DAL, back-to-back) rest risk 6%: sat 4 of 23 second nights vs 9 of 85 other games; impact\u22482.03",
+   "market check: model 76.1% vs books 72.0% -> 72.7% (keeps 15% of the model's disagreement, learned from graded games)"
+  ],
+  "published_at": "2026-12-23T15:47:26+00:00",
   "status": "pending",
   "profit": null
  }
