@@ -22991,8 +22991,12 @@
    "market check: model 84.0% vs books 81.9% -> 82.3% (keeps 16% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-23T08:11:25+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.1908,
+  "graded_at": "2026-12-24T03:11:48+00:00",
+  "final": "SA 94 \u2013 BKN 90",
+  "close_price": -514.0,
+  "clv": -0.0026
  },
  {
   "id": "confidence:2026-12-23:NBA-20261223-MIN-MIL-20:moneyline:away",
@@ -23107,8 +23111,12 @@
    "market check: model 73.9% vs books 75.5% -> 75.2% (keeps 16% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-23T08:11:25+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "lost",
+  "profit": -1.0,
+  "graded_at": "2026-12-24T03:11:48+00:00",
+  "final": "CHI 143 \u2013 MIA 110",
+  "close_price": -345.0,
+  "clv": 0.0
  },
  {
   "id": "confidence:2026-12-23:NBA-20261223-CLE-WSH-19:moneyline:away",
@@ -23186,10 +23194,14 @@
    "market check: model 71.2% vs books 73.2% -> 72.9% (keeps 16% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-23T08:11:25+00:00",
-  "status": "pending",
-  "profit": null,
+  "status": "lost",
+  "profit": -1.0,
   "withdrawn_at": "2026-12-23T15:47:26+00:00",
-  "note": "Reinstated after new information"
+  "note": "Reinstated after new information",
+  "graded_at": "2026-12-24T03:11:48+00:00",
+  "final": "UTAH 127 \u2013 NY 114",
+  "close_price": -311.0,
+  "clv": 0.0042
  },
  {
   "id": "confidence:2026-12-23:NBA-20261223-TOR-MEM-20:moneyline:home",
