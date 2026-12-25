@@ -21972,8 +21972,8 @@
    "market check: model 75.4% vs books 71.4% -> 72.4% (keeps 24% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-20T08:10:22+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "void",
+  "profit": 0.0
  },
  {
   "id": "confidence:2026-12-20:NBA-20261220-SAC-MIA-18:moneyline:home",
@@ -23351,7 +23351,11 @@
    "market check: model 73.6% vs books 75.1% -> 74.7% (keeps 32% of the model's disagreement, learned from graded games)"
   ],
   "published_at": "2026-12-24T07:57:05+00:00",
-  "status": "pending",
-  "profit": null
+  "status": "won",
+  "profit": 0.2959,
+  "graded_at": "2026-12-25T08:08:23+00:00",
+  "final": "HOU 17 \u2013 PHI 13",
+  "close_price": -288.0,
+  "clv": -0.0294
  }
 ]

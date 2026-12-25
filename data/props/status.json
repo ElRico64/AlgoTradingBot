@@ -1,14 +1,51 @@
 {
 "boxscores": {
-"days_scanned": 497,
+"days_scanned": 498,
 "errors": 0,
 "games_stored": 2996,
 "new_games": 0,
 "new_rows": 0,
-"seconds": 5.5
+"seconds": 5.2
 },
-"candidate_legs": 0,
-"espn": "",
+"candidate_legs": 1817,
+"espn": "ESPN props: over/under side order confirmed by the data",
+"espn_orientation": {
+"checked_at": "2026-12-25T08:08:56+00:00",
+"first_is_over": true,
+"milestone_first_is_over_share": 1.0,
+"milestone_matches": 199,
+"model_corr": 0.4559640879767646,
+"model_n": 217,
+"results_loglik_diff": 38.12,
+"results_n": 1220
+},
+"espn_types": {
+"(milestone ladders left out: no matching full-game line, or ambiguous)": 27,
+"3-Point Field Goals Milestones": 324,
+"Assists Milestones": 365,
+"Assists Milestones - 1st Quarter": 58,
+"Blocks Milestones": 36,
+"First Basket": 49,
+"Points + Assists + Rebounds Milestones": 365,
+"Points + Assists Milestones": 333,
+"Points + Rebounds Milestones": 418,
+"Points Milestones": 575,
+"Points Milestones - 1st Quarter": 365,
+"Rebounds + Assists Milestones": 291,
+"Rebounds Milestones": 611,
+"Rebounds Milestones - 1st Quarter": 111,
+"Steals + Blocks Milestones": 28,
+"Steals Milestones": 135,
+"To Record a Double Double": 58,
+"Total 3-Point Field Goals": 98,
+"Total Assists": 96,
+"Total Assists and Rebounds": 96,
+"Total Points": 122,
+"Total Points and Assists": 96,
+"Total Points and Rebounds": 118,
+"Total Points, Rebounds, and Assists": 96,
+"Total Rebounds": 118
+},
 "graded_now": 0,
 "market_check": {
 "market_n": 82264,
@@ -253,7 +290,7 @@
 }
 }
 },
-"prices": "prop prices: none (add a free ODDS_API_KEY to price props; nothing is invented)",
+"prices": "prop prices: ESPN (free), 1726 milestones and 217 over/unders on 5 games",
 "rows": 64542,
-"updated_at": "2026-12-25T04:16:37+00:00"
+"updated_at": "2026-12-25T08:08:30+00:00"
 }
