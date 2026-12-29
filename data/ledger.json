@@ -24280,5 +24280,43 @@
   "published_at": "2026-12-29T07:59:25+00:00",
   "status": "pending",
   "profit": null
+ },
+ {
+  "id": "confidence:2026-12-29:NBA-20261229-BKN-POR-22:moneyline:home",
+  "tier": "confidence",
+  "date": "2026-12-29",
+  "league": "NBA",
+  "game_id": "NBA-20261229-BKN-POR-22",
+  "start": "2026-12-30T03:00:00",
+  "home": "POR",
+  "away": "BKN",
+  "label": "POR ML",
+  "market": "moneyline",
+  "side": "home",
+  "line": null,
+  "price": -325.0,
+  "p": 0.7344,
+  "lower": 0.7311,
+  "p_model": 0.6741,
+  "upper": 0.7362,
+  "fair": 0.7442,
+  "edge": -0.0099,
+  "ev": -0.0397,
+  "value_line": -266,
+  "stake": 0.0,
+  "reasons": [
+   "calibrated P(win)=73.4% \u2265 70%",
+   "80% credible band 73.1%\u201373.6% (lower \u2265 62%)",
+   "price -325 needs 76.5%; EV -4.0% per unit",
+   "no-vig market 74.4% \u2192 edge -1.0%",
+   "home-win components: kalman 67.7%, elo 58.4%, pattern 67.7%",
+   "adjustments: news_margin_mean -2.64, travel +0.14, rest -0.01, pattern_logit +0.00",
+   "news: Donovan Clingan (POR, day-to-day) P(plays)=62% impact\u22484.81\u00b11.68",
+   "news: Damian Lillard (POR, out, G) P(plays)=5% impact\u22480.77\u00b10.30",
+   "market check: model 67.4% vs books 74.4% -> 73.4% (keeps 15% of the model's disagreement, learned from graded games)"
+  ],
+  "published_at": "2026-12-29T15:43:49+00:00",
+  "status": "pending",
+  "profit": null
  }
 ]
