@@ -1,259 +1,294 @@
 {
 "boxscores": {
-"days_scanned": 503,
+"days_scanned": 504,
 "errors": 0,
-"games_stored": 3034,
-"new_games": 0,
-"new_rows": 0,
-"seconds": 5.6
+"games_stored": 3040,
+"new_games": 6,
+"new_rows": 128,
+"seconds": 8.7
 },
-"candidate_legs": 0,
-"espn": "",
+"candidate_legs": 1535,
+"espn": "ESPN props: over/under side order confirmed by the data",
+"espn_orientation": {
+"checked_at": "2026-12-31T08:13:42+00:00",
+"first_is_over": true,
+"milestone_first_is_over_share": 1.0,
+"milestone_matches": 175,
+"model_corr": 0.5124260455454679,
+"model_n": 193,
+"results_loglik_diff": 36.08,
+"results_n": 1255
+},
+"espn_types": {
+"(milestone ladders left out: no matching full-game line, or ambiguous)": 13,
+"3-Point Field Goals Milestones": 424,
+"Assists Milestones": 130,
+"First Basket": 70,
+"First Team to Score": 6,
+"Points + Assists + Rebounds Milestones": 143,
+"Points + Assists Milestones": 142,
+"Points + Rebounds Milestones": 150,
+"Points Milestones": 639,
+"Rebounds + Assists Milestones": 107,
+"Rebounds Milestones": 222,
+"Team Total Points": 36,
+"To Record a Double Double": 14,
+"To Record a Triple Double": 5,
+"Total 3-Point Field Goals": 136,
+"Total Assists": 38,
+"Total Assists and Rebounds": 40,
+"Total Points": 166,
+"Total Points and Assists": 42,
+"Total Points and Rebounds": 46,
+"Total Points, Rebounds, and Assists": 40,
+"Total Rebounds": 46,
+"Will There Be Overtime?": 18
+},
 "graded_now": 0,
 "market_check": {
-"market_n": 95236,
-"n": 95236,
-"share": 0.252
+"market_n": 97234,
+"n": 97234,
+"share": 0.25
 },
 "model": {
-"games": 3034,
+"games": 3040,
 "players": 756,
 "stats": {
 "ast": {
 "calibrated": true,
-"dispersion": 8.91,
+"dispersion": 8.9,
 "health": {
-"ll_all": 0.4941,
-"ll_main": 0.6774,
-"mae": 1.344,
-"nll_count": 1.7551,
+"ll_all": 0.4943,
+"ll_main": 0.677,
+"mae": 1.346,
+"nll_count": 1.755,
 "ok": true,
-"worst_gap_60plus": 0.0105
+"worst_gap_60plus": 0.0074
 },
-"oos_rows": 61705,
+"oos_rows": 61832,
 "reliability": [
 {
-"hit": 0.1115,
-"n": 8628,
+"hit": 0.1104,
+"n": 8603,
 "range": "0.00-0.20",
-"said": 0.1169
+"said": 0.1165
 },
 {
-"hit": 0.2814,
-"n": 4947,
+"hit": 0.2792,
+"n": 4849,
 "range": "0.20-0.35",
-"said": 0.2818
+"said": 0.2795
 },
 {
-"hit": 0.4248,
-"n": 2773,
+"hit": 0.4272,
+"n": 3003,
 "range": "0.35-0.50",
-"said": 0.4248
+"said": 0.4223
 },
 {
-"hit": 0.5705,
-"n": 3211,
+"hit": 0.5664,
+"n": 3005,
 "range": "0.50-0.65",
-"said": 0.5716
+"said": 0.5696
 },
 {
-"hit": 0.7311,
-"n": 2979,
+"hit": 0.7258,
+"n": 3016,
 "range": "0.65-0.80",
-"said": 0.7206
+"said": 0.7184
 },
 {
-"hit": 0.8486,
-"n": 1810,
+"hit": 0.842,
+"n": 1797,
 "range": "0.80-0.90",
-"said": 0.8455
+"said": 0.8441
 },
 {
-"hit": 0.9477,
-"n": 1148,
+"hit": 0.9446,
+"n": 1210,
 "range": "0.90-1.00",
-"said": 0.9483
+"said": 0.9464
 }
 ],
 "trusted": true
 },
 "fg3m": {
 "calibrated": true,
-"dispersion": 6.3,
+"dispersion": 6.31,
 "health": {
-"ll_all": 0.4469,
+"ll_all": 0.4454,
 "ll_main": 0.6188,
-"mae": 0.913,
-"nll_count": 1.3239,
+"mae": 0.91,
+"nll_count": 1.3205,
 "ok": true,
-"worst_gap_60plus": 0.0161
+"worst_gap_60plus": 0.0094
 },
-"oos_rows": 61705,
+"oos_rows": 61832,
 "reliability": [
 {
-"hit": 0.0864,
-"n": 10422,
+"hit": 0.0851,
+"n": 10397,
 "range": "0.00-0.20",
-"said": 0.0913
+"said": 0.0916
 },
 {
-"hit": 0.2694,
-"n": 3798,
+"hit": 0.2657,
+"n": 3839,
 "range": "0.20-0.35",
-"said": 0.2654
+"said": 0.2663
 },
 {
-"hit": 0.4108,
-"n": 2785,
+"hit": 0.408,
+"n": 2711,
 "range": "0.35-0.50",
-"said": 0.425
+"said": 0.4256
 },
 {
-"hit": 0.5862,
-"n": 2644,
+"hit": 0.5851,
+"n": 2656,
 "range": "0.50-0.65",
-"said": 0.5797
+"said": 0.5768
 },
 {
-"hit": 0.747,
-"n": 1506,
+"hit": 0.7434,
+"n": 1617,
 "range": "0.65-0.80",
-"said": 0.7309
+"said": 0.734
 },
 {
-"hit": 0.8484,
-"n": 943,
+"hit": 0.8531,
+"n": 892,
 "range": "0.80-0.90",
-"said": 0.8416
+"said": 0.8455
 },
 {
-"hit": 0.9229,
-"n": 441,
+"hit": 0.92,
+"n": 425,
 "range": "0.90-1.00",
-"said": 0.926
+"said": 0.9265
 }
 ],
 "trusted": true
 },
 "pts": {
 "calibrated": true,
-"dispersion": 2.98,
+"dispersion": 2.99,
 "health": {
-"ll_all": 0.524,
-"ll_main": 0.6911,
-"mae": 4.552,
-"nll_count": 3.0556,
+"ll_all": 0.5244,
+"ll_main": 0.6921,
+"mae": 4.555,
+"nll_count": 3.0539,
 "ok": true,
-"worst_gap_60plus": 0.012
+"worst_gap_60plus": 0.0114
 },
-"oos_rows": 61705,
+"oos_rows": 61832,
 "reliability": [
 {
-"hit": 0.1081,
-"n": 6032,
+"hit": 0.1085,
+"n": 6037,
 "range": "0.00-0.20",
-"said": 0.1125
+"said": 0.1124
 },
 {
-"hit": 0.2644,
-"n": 4573,
+"hit": 0.2698,
+"n": 4774,
 "range": "0.20-0.35",
-"said": 0.2703
+"said": 0.2742
 },
 {
-"hit": 0.4064,
-"n": 5927,
+"hit": 0.4077,
+"n": 5734,
 "range": "0.35-0.50",
-"said": 0.4182
+"said": 0.4207
 },
 {
-"hit": 0.5765,
-"n": 3270,
+"hit": 0.5805,
+"n": 3428,
 "range": "0.50-0.65",
-"said": 0.5885
+"said": 0.5922
 },
 {
-"hit": 0.7109,
-"n": 5822,
+"hit": 0.7102,
+"n": 5635,
 "range": "0.65-0.80",
-"said": 0.7181
+"said": 0.7216
 },
 {
-"hit": 0.8652,
-"n": 1417,
+"hit": 0.8641,
+"n": 1479,
 "range": "0.80-0.90",
-"said": 0.856
+"said": 0.8582
 },
 {
-"hit": 0.9184,
-"n": 2744,
+"hit": 0.9195,
+"n": 2695,
 "range": "0.90-1.00",
-"said": 0.9304
+"said": 0.9297
 }
 ],
 "trusted": true
 },
 "reb": {
 "calibrated": true,
-"dispersion": 8.35,
+"dispersion": 8.36,
 "health": {
-"ll_all": 0.493,
-"ll_main": 0.675,
-"mae": 1.822,
-"nll_count": 2.1367,
+"ll_all": 0.4933,
+"ll_main": 0.6752,
+"mae": 1.817,
+"nll_count": 2.1372,
 "ok": true,
-"worst_gap_60plus": 0.0183
+"worst_gap_60plus": 0.0233
 },
-"oos_rows": 61705,
+"oos_rows": 61832,
 "reliability": [
 {
-"hit": 0.1186,
-"n": 7579,
+"hit": 0.1195,
+"n": 7564,
 "range": "0.00-0.20",
-"said": 0.1225
+"said": 0.1218
 },
 {
-"hit": 0.2717,
-"n": 4561,
+"hit": 0.275,
+"n": 4666,
 "range": "0.20-0.35",
-"said": 0.2805
+"said": 0.2803
 },
 {
-"hit": 0.418,
-"n": 4512,
+"hit": 0.4223,
+"n": 4419,
 "range": "0.35-0.50",
-"said": 0.4213
+"said": 0.4215
 },
 {
-"hit": 0.5896,
-"n": 3287,
+"hit": 0.5887,
+"n": 3275,
 "range": "0.50-0.65",
-"said": 0.5846
+"said": 0.5838
 },
 {
-"hit": 0.748,
-"n": 3957,
+"hit": 0.7527,
+"n": 4027,
 "range": "0.65-0.80",
-"said": 0.7297
+"said": 0.7294
 },
 {
-"hit": 0.8591,
-"n": 2157,
+"hit": 0.857,
+"n": 2007,
 "range": "0.80-0.90",
-"said": 0.8517
+"said": 0.8485
 },
 {
-"hit": 0.9582,
-"n": 2558,
+"hit": 0.9574,
+"n": 2650,
 "range": "0.90-1.00",
-"said": 0.9505
+"said": 0.9495
 }
 ],
 "trusted": true
 }
 }
 },
-"prices": "prop prices: none (add a free ODDS_API_KEY to price props; nothing is invented)",
-"rows": 65385,
-"updated_at": "2026-12-31T04:21:18+00:00"
+"prices": "prop prices: ESPN (free), 1352 milestones and 193 over/unders on 7 games",
+"rows": 65513,
+"updated_at": "2026-12-31T08:13:19+00:00"
 }

@@ -1,48 +1,49 @@
 {
 "header": {
-"id": "401803179",
-"uid": "s:70~l:90~e:401803179",
+"id": "401893030",
+"uid": "s:70~l:90~e:401893030",
 "season": {
-"year": 2026,
-"current": false,
+"year": 2027,
+"current": true,
 "type": 2
 },
 "timeValid": true,
 "competitions": [
 {
-"id": "401803179",
-"uid": "s:70~l:90~e:401803179~c:401803179",
-"date": "2026-01-27T00:00Z",
+"id": "401893030",
+"uid": "s:70~l:90~e:401893030~c:401893030",
+"date": "2026-12-30T21:00Z",
 "neutralSite": false,
-"boxscoreAvailable": false,
+"boxscoreAvailable": true,
 "commentaryAvailable": false,
 "liveAvailable": false,
-"shotChartAvailable": false,
+"shotChartAvailable": true,
 "onWatchESPN": true,
-"recent": false,
-"wallclockAvailable": false,
-"boxscoreSource": "none",
-"playByPlaySource": "none",
+"recent": true,
+"wallclockAvailable": true,
+"boxscoreSource": "full",
+"playByPlaySource": "full",
 "competitors": [
 {
-"id": "29",
-"uid": "s:70~l:90~t:29",
+"id": "12",
+"uid": "s:70~l:90~t:12",
 "order": 0,
 "homeAway": "home",
+"winner": false,
 "team": {
-"id": "29",
-"guid": "724d5dd5-197c-6f1d-29ca-a0b4f25eb1b6",
-"uid": "s:70~l:90~t:29",
-"location": "Columbus",
-"name": "Blue Jackets",
-"nickname": "Blue Jackets",
-"abbreviation": "CBJ",
-"displayName": "Columbus Blue Jackets",
-"color": "002d62",
-"alternateColor": "e31937",
+"id": "12",
+"guid": "dab46111-bd72-868c-eff2-340e3cfc4d62",
+"uid": "s:70~l:90~t:12",
+"location": "New York",
+"name": "Islanders",
+"nickname": "Islanders",
+"abbreviation": "NYI",
+"displayName": "New York Islanders",
+"color": "00529b",
+"alternateColor": "f47d31",
 "logos": [
 {
-"href": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png",
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -53,7 +54,7 @@
 "lastUpdated": "2024-07-02T15:51Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/cbj.png",
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nyi.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -64,7 +65,7 @@
 "lastUpdated": "2024-07-02T15:46Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -75,7 +76,7 @@
 "lastUpdated": "2024-07-02T15:51Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/cbj.png",
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/nyi.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -87,7 +88,7 @@
 "lastUpdated": "2024-07-02T15:46Z"
 },
 {
-"href": "https://a.espncdn.com/guid/724d5dd5-197c-6f1d-29ca-a0b4f25eb1b6/logos/primary_logo_on_white_color.png",
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/primary_logo_on_white_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -98,7 +99,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/724d5dd5-197c-6f1d-29ca-a0b4f25eb1b6/logos/primary_logo_on_black_color.png",
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/primary_logo_on_black_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -109,7 +110,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/724d5dd5-197c-6f1d-29ca-a0b4f25eb1b6/logos/primary_logo_on_primary_color.png",
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/primary_logo_on_primary_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -120,7 +121,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/724d5dd5-197c-6f1d-29ca-a0b4f25eb1b6/logos/primary_logo_on_secondary_color.png",
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/primary_logo_on_secondary_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -131,7 +132,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/724d5dd5-197c-6f1d-29ca-a0b4f25eb1b6/logos/primary_logo_black.png",
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/primary_logo_black.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -142,7 +143,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/724d5dd5-197c-6f1d-29ca-a0b4f25eb1b6/logos/primary_logo_white.png",
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/primary_logo_white.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -153,7 +154,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/724d5dd5-197c-6f1d-29ca-a0b4f25eb1b6/logos/secondary_logo_on_white_color.png",
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/secondary_logo_on_white_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -164,7 +165,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/724d5dd5-197c-6f1d-29ca-a0b4f25eb1b6/logos/secondary_logo_on_black_color.png",
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/secondary_logo_on_black_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -175,7 +176,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/724d5dd5-197c-6f1d-29ca-a0b4f25eb1b6/logos/secondary_logo_on_primary_color.png",
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/secondary_logo_on_primary_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -186,7 +187,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/724d5dd5-197c-6f1d-29ca-a0b4f25eb1b6/logos/secondary_logo_on_secondary_color.png",
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/secondary_logo_on_secondary_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -197,7 +198,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/724d5dd5-197c-6f1d-29ca-a0b4f25eb1b6/logos/secondary_logo_black.png",
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/secondary_logo_black.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -208,7 +209,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/724d5dd5-197c-6f1d-29ca-a0b4f25eb1b6/logos/secondary_logo_white.png",
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/secondary_logo_white.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -226,45 +227,57 @@
 "desktop",
 "team"
 ],
-"href": "https://www.espn.com/nhl/team/_/name/cbj/columbus-blue-jackets",
+"href": "https://www.espn.com/nhl/team/_/name/nyi/new-york-islanders",
 "text": "Clubhouse"
 }
 ]
 },
-"score": "0",
+"score": "2",
+"linescores": [
+{
+"displayValue": "0"
+},
+{
+"displayValue": "2"
+},
+{
+"displayValue": "0"
+}
+],
 "record": [
 {
 "type": "total",
-"summary": "40-30-12",
-"displayValue": "40-30-12, 92 PTS"
+"summary": "19-14-7",
+"displayValue": "19-14-7, 45 PTS"
 },
 {
 "type": "home",
-"summary": "20-13-8",
-"displayValue": "20-13-8, 0 PTS"
+"summary": "9-9-3",
+"displayValue": "9-9-3"
 }
 ],
 "possession": false
 },
 {
-"id": "8",
-"uid": "s:70~l:90~t:8",
+"id": "23",
+"uid": "s:70~l:90~t:23",
 "order": 1,
 "homeAway": "away",
+"winner": true,
 "team": {
-"id": "8",
-"guid": "47ce4014-1c1f-c67f-bfe6-ec95d5f57a87",
-"uid": "s:70~l:90~t:8",
-"location": "Los Angeles",
-"name": "Kings",
-"nickname": "Kings",
-"abbreviation": "LA",
-"displayName": "Los Angeles Kings",
-"color": "121212",
-"alternateColor": "a2aaad",
+"id": "23",
+"guid": "cbe677ee-361e-91b4-5cae-6c4c30044743",
+"uid": "s:70~l:90~t:23",
+"location": "Washington",
+"name": "Capitals",
+"nickname": "Capitals",
+"abbreviation": "WSH",
+"displayName": "Washington Capitals",
+"color": "d71830",
+"alternateColor": "0b1f41",
 "logos": [
 {
-"href": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -272,10 +285,10 @@
 "full",
 "default"
 ],
-"lastUpdated": "2025-09-25T18:32Z"
+"lastUpdated": "2025-12-10T22:54Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/la.png",
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/wsh.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -283,10 +296,10 @@
 "full",
 "dark"
 ],
-"lastUpdated": "2025-09-25T18:28Z"
+"lastUpdated": "2025-12-10T22:54Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -294,10 +307,10 @@
 "full",
 "scoreboard"
 ],
-"lastUpdated": "2025-09-25T18:31Z"
+"lastUpdated": "2025-12-10T22:54Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/la.png",
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/wsh.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -306,10 +319,10 @@
 "scoreboard",
 "dark"
 ],
-"lastUpdated": "2025-09-25T18:28Z"
+"lastUpdated": "2025-12-10T22:54Z"
 },
 {
-"href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/primary_logo_on_white_color.png",
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_white_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -320,7 +333,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/primary_logo_on_black_color.png",
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_black_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -331,7 +344,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/primary_logo_on_primary_color.png",
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_primary_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -342,7 +355,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/primary_logo_on_secondary_color.png",
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_secondary_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -353,7 +366,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/primary_logo_black.png",
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_black.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -364,7 +377,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/primary_logo_white.png",
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_white.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -375,7 +388,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/secondary_logo_on_white_color.png",
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_white_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -386,7 +399,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/secondary_logo_on_black_color.png",
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_black_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -397,7 +410,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/secondary_logo_on_primary_color.png",
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_primary_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -408,7 +421,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/secondary_logo_on_secondary_color.png",
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_secondary_color.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -419,7 +432,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/secondary_logo_black.png",
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_black.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -430,7 +443,7 @@
 "lastUpdated": "2026-07-22T20:31Z"
 },
 {
-"href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/secondary_logo_white.png",
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_white.png",
 "width": 4096,
 "height": 4096,
 "alt": "",
@@ -448,22 +461,33 @@
 "desktop",
 "team"
 ],
-"href": "https://www.espn.com/nhl/team/_/name/la/los-angeles-kings",
+"href": "https://www.espn.com/nhl/team/_/name/wsh/washington-capitals",
 "text": "Clubhouse"
 }
 ]
 },
-"score": "0",
+"score": "4",
+"linescores": [
+{
+"displayValue": "0"
+},
+{
+"displayValue": "1"
+},
+{
+"displayValue": "3"
+}
+],
 "record": [
 {
 "type": "total",
-"summary": "35-27-20",
-"displayValue": "35-27-20, 90 PTS"
+"summary": "22-15-0",
+"displayValue": "22-15-0, 44 PTS"
 },
 {
 "type": "road",
-"summary": "20-10-11",
-"displayValue": "20-10-11, 0 PTS"
+"summary": "11-6-0",
+"displayValue": "11-6-0"
 }
 ],
 "possession": false
@@ -471,14 +495,1086 @@
 ],
 "status": {
 "type": {
-"id": "6",
-"name": "STATUS_POSTPONED",
+"id": "3",
+"name": "STATUS_FINAL",
 "state": "post",
-"completed": false,
-"description": "Postponed",
-"detail": "Postponed",
-"shortDetail": "Postponed"
+"completed": true,
+"description": "Final",
+"detail": "Final",
+"shortDetail": "Final"
+},
+"featuredAthletes": [
+{
+"name": "winningGoalie",
+"displayName": "Winning Goalie",
+"playerId": 4272888,
+"athlete": {
+"id": "4272888",
+"uid": "s:70~l:90~a:4272888",
+"guid": "9a228bb1-a952-2dbc-3f17-56ef8faf950b",
+"fullName": "Logan Thompson",
+"displayName": "Logan Thompson",
+"shortName": "L. Thompson",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4272888",
+"text": "Player Card",
+"shortText": "Player Card"
 }
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4272888.png",
+"alt": "Logan Thompson"
+}
+},
+"team": {
+"id": "23",
+"name": "Capitals",
+"nickname": "Capitals",
+"logos": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"scoreboard"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"scoreboard",
+"dark"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_black"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_white"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_black"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_white"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+}
+]
+}
+},
+{
+"name": "losingGoalie",
+"displayName": "Losing Goalie",
+"playerId": 3151981,
+"athlete": {
+"id": "3151981",
+"uid": "s:70~l:90~a:3151981",
+"guid": "ed1de984-6890-c049-c09a-bff41ae18157",
+"fullName": "Ilya Sorokin",
+"displayName": "Ilya Sorokin",
+"shortName": "I. Sorokin",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3151981",
+"text": "Player Card",
+"shortText": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/3151981.png",
+"alt": "Ilya Sorokin"
+}
+},
+"team": {
+"id": "12",
+"name": "Islanders",
+"nickname": "Islanders",
+"logos": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2024-07-02T15:51Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nyi.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2024-07-02T15:46Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"scoreboard"
+],
+"lastUpdated": "2024-07-02T15:51Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/nyi.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"scoreboard",
+"dark"
+],
+"lastUpdated": "2024-07-02T15:46Z"
+},
+{
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/primary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/primary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/primary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/primary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/primary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_black"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/primary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_white"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/secondary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/secondary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/secondary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/secondary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/secondary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_black"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/dab46111-bd72-868c-eff2-340e3cfc4d62/logos/secondary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_white"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+}
+]
+}
+},
+{
+"name": "firstStar",
+"displayName": "First Star",
+"playerId": 4024833,
+"athlete": {
+"id": "4024833",
+"uid": "s:70~l:90~a:4024833",
+"guid": "6c217b33-73ac-0ee9-3324-cfbc779a8eed",
+"fullName": "Pierre-Luc Dubois",
+"displayName": "Pierre-Luc Dubois",
+"shortName": "P. Dubois",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4024833",
+"text": "Player Card",
+"shortText": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4024833.png",
+"alt": "Pierre-Luc Dubois"
+}
+},
+"team": {
+"id": "23",
+"name": "Capitals",
+"nickname": "Capitals",
+"logos": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"scoreboard"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"scoreboard",
+"dark"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_black"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_white"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_black"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_white"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+}
+]
+}
+},
+{
+"name": "secondStar",
+"displayName": "Second Star",
+"playerId": 5229146,
+"athlete": {
+"id": "5229146",
+"uid": "s:70~l:90~a:5229146",
+"guid": "7fd36cdd-8864-3209-956b-c1387a387cfc",
+"fullName": "Ilya Protas",
+"displayName": "Ilya Protas",
+"shortName": "I. Protas",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5229146",
+"text": "Player Card",
+"shortText": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/5229146.png",
+"alt": "Ilya Protas"
+}
+},
+"team": {
+"id": "23",
+"name": "Capitals",
+"nickname": "Capitals",
+"logos": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"scoreboard"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"scoreboard",
+"dark"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_black"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_white"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_black"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_white"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+}
+]
+}
+},
+{
+"name": "thirdStar",
+"displayName": "Third Star",
+"playerId": 3114766,
+"athlete": {
+"id": "3114766",
+"uid": "s:70~l:90~a:3114766",
+"guid": "93e96bec-1f01-9f7c-5643-21b32f4fdf6d",
+"fullName": "Alex Tuch",
+"displayName": "Alex Tuch",
+"shortName": "A. Tuch",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3114766",
+"text": "Player Card",
+"shortText": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/3114766.png",
+"alt": "Alex Tuch"
+}
+},
+"team": {
+"id": "23",
+"name": "Capitals",
+"nickname": "Capitals",
+"logos": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"scoreboard"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"scoreboard",
+"dark"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_black"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/primary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_white"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_black"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+},
+{
+"href": "https://a.espncdn.com/guid/cbe677ee-361e-91b4-5cae-6c4c30044743/logos/secondary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_white"
+],
+"lastUpdated": "2026-07-22T20:31Z"
+}
+]
+}
+}
+]
 },
 "broadcasts": [
 {
@@ -503,27 +1599,11 @@
 "shortName": "TV"
 },
 "market": {
-"id": "3",
-"type": "Away"
-},
-"media": {
-"shortName": "FanDuel SN West"
-},
-"lang": "en",
-"region": "us",
-"isNational": false
-},
-{
-"type": {
-"id": "1",
-"shortName": "TV"
-},
-"market": {
 "id": "2",
 "type": "Home"
 },
 "media": {
-"shortName": "FanDuel SN OH"
+"shortName": "MSGSN"
 },
 "lang": "en",
 "region": "us",
@@ -535,47 +1615,51 @@
 "type": "season",
 "title": "Regular Season Series",
 "description": "Regular Season Series",
-"summary": "CBJ lead series 1-0",
+"summary": "WSH leads series 1-0",
 "completed": false,
-"totalCompetitions": 3,
+"totalCompetitions": 4,
 "competitors": [
 {
-"id": "29",
-"uid": "s:70~l:90~t:29",
-"wins": 1,
-"ties": 0,
-"team": {
-"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2026/teams/29?lang=en&region=us"
-}
-},
-{
-"id": "8",
-"uid": "s:70~l:90~t:8",
+"id": "12",
+"uid": "s:70~l:90~t:12",
 "wins": 0,
 "ties": 0,
 "team": {
-"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2026/teams/8?lang=en&region=us"
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/teams/12?lang=en&region=us"
+}
+},
+{
+"id": "23",
+"uid": "s:70~l:90~t:23",
+"wins": 1,
+"ties": 0,
+"team": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/teams/23?lang=en&region=us"
 }
 }
 ],
 "events": [
 {
-"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/events/401802925?lang=en&region=us",
-"id": "401802925"
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/events/401893030?lang=en&region=us",
+"id": "401893030"
 },
 {
-"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/events/401803179?lang=en&region=us",
-"id": "401803179"
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/events/401893200?lang=en&region=us",
+"id": "401893200"
 },
 {
-"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/events/401857755?lang=en&region=us",
-"id": "401857755"
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/events/401893428?lang=en&region=us",
+"id": "401893428"
+},
+{
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/events/401893545?lang=en&region=us",
+"id": "401893545"
 }
 ],
-"startDate": "2025-12-23T03:00Z"
+"startDate": "2026-12-30T21:00Z"
 }
 ],
-"boxscoreMinutes": false
+"boxscoreMinutes": true
 }
 ],
 "links": [
@@ -585,9 +1669,69 @@
 "desktop",
 "event"
 ],
-"href": "https://www.espn.com/nhl/game/_/gameId/401803179/kings-blue-jackets",
+"href": "https://www.espn.com/nhl/game/_/gameId/401893030/capitals-islanders",
 "text": "Gamecast",
 "shortText": "Gamecast",
+"isExternal": false,
+"isPremium": false
+},
+{
+"rel": [
+"recap",
+"desktop",
+"event"
+],
+"href": "https://www.espn.com/nhl/recap?gameId=401893030",
+"text": "Recap",
+"shortText": "Recap",
+"isExternal": false,
+"isPremium": false
+},
+{
+"rel": [
+"boxscore",
+"desktop",
+"event"
+],
+"href": "https://www.espn.com/nhl/boxscore/_/gameId/401893030",
+"text": "Box Score",
+"shortText": "Box Score",
+"isExternal": false,
+"isPremium": false
+},
+{
+"rel": [
+"pbp",
+"desktop",
+"event"
+],
+"href": "https://www.espn.com/nhl/playbyplay/_/gameId/401893030",
+"text": "Play-by-Play",
+"shortText": "Play-by-Play",
+"isExternal": false,
+"isPremium": false
+},
+{
+"rel": [
+"teamstats",
+"desktop",
+"event"
+],
+"href": "https://www.espn.com/nhl/matchup?gameId=401893030",
+"text": "Team Stats",
+"shortText": "Team Stats",
+"isExternal": false,
+"isPremium": false
+},
+{
+"rel": [
+"videos",
+"desktop",
+"event"
+],
+"href": "https://www.espn.com/nhl/video?gameId=401893030",
+"text": "Videos",
+"shortText": "Videos",
 "isExternal": false,
 "isPremium": false
 }
@@ -798,13 +1942,12 @@
 }
 ]
 },
-"gameNote": "Makeup date March 9",
 "standings": [
 {
-"team": "Los Angeles",
-"link": "https://www.espn.com/nhl/team/_/name/la/los-angeles-kings",
-"id": "8",
-"uid": "s:70~l:90~t:8",
+"team": "NY Islanders",
+"link": "https://www.espn.com/nhl/team/_/name/nyi/new-york-islanders",
+"id": "12",
+"uid": "s:70~l:90~t:12",
 "stats": [
 {
 "name": "otLosses",
@@ -813,8 +1956,8 @@
 "description": "Number of Overtime Losses",
 "abbreviation": "OTL",
 "type": "otlosses",
-"value": 3.0,
-"displayValue": "3"
+"value": 7.0,
+"displayValue": "7"
 },
 {
 "name": "losses",
@@ -823,8 +1966,8 @@
 "description": "Losses",
 "abbreviation": "L",
 "type": "losses",
-"value": 17.0,
-"displayValue": "17"
+"value": 14.0,
+"displayValue": "14"
 },
 {
 "name": "points",
@@ -833,8 +1976,8 @@
 "description": "Total Points",
 "abbreviation": "PTS",
 "type": "points",
-"value": 37.0,
-"displayValue": "37"
+"value": 45.0,
+"displayValue": "45"
 },
 {
 "name": "wins",
@@ -843,13 +1986,13 @@
 "description": "Wins",
 "abbreviation": "W",
 "type": "wins",
-"value": 17.0,
-"displayValue": "17"
+"value": 19.0,
+"displayValue": "19"
 }
 ],
 "logo": [
 {
-"href": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -857,10 +2000,10 @@
 "full",
 "default"
 ],
-"lastUpdated": "2025-09-25T18:32Z"
+"lastUpdated": "2024-07-02T15:51Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/la.png",
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/nyi.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -869,7 +2012,80 @@
 "scoreboard",
 "dark"
 ],
-"lastUpdated": "2025-09-25T18:28Z"
+"lastUpdated": "2024-07-02T15:46Z"
+}
+]
+},
+{
+"team": "Washington",
+"link": "https://www.espn.com/nhl/team/_/name/wsh/washington-capitals",
+"id": "23",
+"uid": "s:70~l:90~t:23",
+"stats": [
+{
+"name": "otLosses",
+"displayName": "Overtime Losses",
+"shortDisplayName": "OTL",
+"description": "Number of Overtime Losses",
+"abbreviation": "OTL",
+"type": "otlosses",
+"value": 0.0,
+"displayValue": "0"
+},
+{
+"name": "losses",
+"displayName": "Losses",
+"shortDisplayName": "L",
+"description": "Losses",
+"abbreviation": "L",
+"type": "losses",
+"value": 15.0,
+"displayValue": "15"
+},
+{
+"name": "points",
+"displayName": "Points",
+"shortDisplayName": "PTS",
+"description": "Total Points",
+"abbreviation": "PTS",
+"type": "points",
+"value": 44.0,
+"displayValue": "44"
+},
+{
+"name": "wins",
+"displayName": "Wins",
+"shortDisplayName": "W",
+"description": "Wins",
+"abbreviation": "W",
+"type": "wins",
+"value": 22.0,
+"displayValue": "22"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2025-12-10T22:54Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/wsh.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"scoreboard",
+"dark"
+],
+"lastUpdated": "2025-12-10T22:54Z"
 }
 ]
 }
@@ -879,92 +2095,3056 @@
 "players": [
 {
 "team": {
-"id": "8",
-"uid": "s:70~l:90~t:8",
-"slug": "los-angeles-kings",
-"location": "Los Angeles",
-"name": "Kings",
-"abbreviation": "LA",
-"displayName": "Los Angeles Kings",
-"shortDisplayName": "Kings",
-"color": "121212",
-"alternateColor": "a2aaad",
-"logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
+"id": "23",
+"uid": "s:70~l:90~t:23",
+"slug": "washington-capitals",
+"location": "Washington",
+"name": "Capitals",
+"abbreviation": "WSH",
+"displayName": "Washington Capitals",
+"shortDisplayName": "Capitals",
+"color": "d71830",
+"alternateColor": "0b1f41",
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
 },
 "statistics": [
 {
 "name": "forwards",
-"keys": [],
-"labels": [],
-"descriptions": [],
-"athletes": []
+"keys": [
+"blockedShots",
+"hits",
+"takeaways",
+"plusMinus",
+"timeOnIce",
+"powerPlayTimeOnIce",
+"shortHandedTimeOnIce",
+"evenStrengthTimeOnIce",
+"shifts",
+"goals",
+"ytdGoals",
+"assists",
+"shotsTotal",
+"shotsMissed",
+"shootoutGoals",
+"faceoffsWon",
+"faceoffsLost",
+"faceoffPercent",
+"giveaways",
+"penalties",
+"penaltyMinutes"
+],
+"labels": [
+"BS",
+"HT",
+"TK",
+"+/-",
+"TOI",
+"PPTOI",
+"SHTOI",
+"ESTOI",
+"SHFT",
+"G",
+"YTDG",
+"A",
+"S",
+"SM",
+"SOG",
+"FW",
+"FL",
+"FO%",
+"GV",
+"PN",
+"PIM"
+],
+"descriptions": [
+"Total shots blocked.",
+"Total hits.",
+"Total takeaways.",
+"Plus/Minus Rating",
+"Total time on ice.",
+"Total power play time on ice.",
+"Total short handed time on ice.",
+"Total even strength time on ice.",
+"Total shifts.",
+"Total goals scored.",
+"Year to date goals/",
+"Total goal assists.",
+"Total shots.",
+"Total missed shots.",
+"Total shootout goals.",
+"Total faceoffs won.",
+"Total faceoffs lost.",
+"Percentage of faceoffs won.",
+"Total giveaways.",
+"Total number of penalties.",
+"Total penalty minutes."
+],
+"athletes": [
+{
+"athlete": {
+"id": "3904107",
+"uid": "s:70~l:90~a:3904107",
+"guid": "0e085fec-7788-f8ac-f53d-eaf6441d2135",
+"lastName": "Beauvillier",
+"displayName": "Anthony Beauvillier",
+"shortName": "A. Beauvillier",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3904107",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/3904107.png",
+"alt": "Anthony Beauvillier"
+},
+"jersey": "72",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/2?lang=en&region=us",
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"1",
+"0",
+"0",
+"15:10",
+"0:00",
+"0:47",
+"14:23",
+"20",
+"0",
+"4",
+"0",
+"4",
+"0",
+"0",
+"2",
+"0",
+"100.0",
+"1",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4024833",
+"uid": "s:70~l:90~a:4024833",
+"guid": "6c217b33-73ac-0ee9-3324-cfbc779a8eed",
+"lastName": "Dubois",
+"displayName": "Pierre-Luc Dubois",
+"shortName": "P. Dubois",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4024833",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4024833.png",
+"alt": "Pierre-Luc Dubois"
+},
+"jersey": "80",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/2?lang=en&region=us",
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"1",
+"1",
+"2",
+"2",
+"18:59",
+"4:03",
+"0:00",
+"14:56",
+"23",
+"2",
+"10",
+"1",
+"3",
+"1",
+"0",
+"8",
+"11",
+"42.1",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4062251",
+"uid": "s:70~l:90~a:4062251",
+"guid": "51ccfdfe-4663-4009-1dc0-486c910294b9",
+"lastName": "Kyrou",
+"displayName": "Jordan Kyrou",
+"shortName": "J. Kyrou",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4062251",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4062251.png",
+"alt": "Jordan Kyrou"
+},
+"jersey": "25",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/3?lang=en&region=us",
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"1",
+"1",
+"-2",
+"11:03",
+"1:37",
+"0:00",
+"9:26",
+"16",
+"0",
+"6",
+"0",
+"1",
+"1",
+"0",
+"0",
+"0",
+"0.0",
+"0",
+"1",
+"2"
+]
+},
+{
+"athlete": {
+"id": "5149172",
+"uid": "s:70~l:90~a:5149172",
+"guid": "ed7fbeaa-ec2d-3d18-9a0a-8d19b6c8ff72",
+"lastName": "Leonard",
+"displayName": "Ryan Leonard",
+"shortName": "R. Leonard",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5149172",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/5149172.png",
+"alt": "Ryan Leonard"
+},
+"jersey": "9",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/3?lang=en&region=us",
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"1",
+"0",
+"0",
+"18:05",
+"3:49",
+"0:00",
+"14:16",
+"20",
+"0",
+"14",
+"0",
+"4",
+"1",
+"0",
+"0",
+"0",
+"0.0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "5080168",
+"uid": "s:70~l:90~a:5080168",
+"guid": "8b67ce3b-0218-3cb0-bcc4-af8966a07bb7",
+"lastName": "Miroshnichenko",
+"displayName": "Ivan Miroshnichenko",
+"shortName": "I. Miroshnichenko",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5080168",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/5080168.png",
+"alt": "Ivan Miroshnichenko"
+},
+"jersey": "63",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/2?lang=en&region=us",
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"0",
+"0",
+"-1",
+"7:20",
+"0:00",
+"0:00",
+"7:20",
+"10",
+"0",
+"2",
+"0",
+"0",
+"1",
+"0",
+"0",
+"0",
+"0.0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "3101",
+"uid": "s:70~l:90~a:3101",
+"guid": "71847c2f-dbf5-92bd-a95f-3857464ad180",
+"lastName": "Ovechkin",
+"displayName": "Alex Ovechkin",
+"shortName": "A. Ovechkin",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3101",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/3101.png",
+"alt": "Alex Ovechkin"
+},
+"jersey": "8",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/2?lang=en&region=us",
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"2",
+"0",
+"0",
+"11:34",
+"1:38",
+"0:00",
+"9:56",
+"14",
+"0",
+"3",
+"0",
+"2",
+"2",
+"0",
+"0",
+"0",
+"0.0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4587943",
+"uid": "s:70~l:90~a:4587943",
+"guid": "de49188c-2c79-29d2-6d54-7a688b23947c",
+"lastName": "Protas",
+"displayName": "Aliaksei Protas",
+"shortName": "A. Protas",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4587943",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4587943.png",
+"alt": "Aliaksei Protas"
+},
+"jersey": "21",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"1",
+"2",
+"0",
+"2",
+"16:34",
+"0:01",
+"0:42",
+"15:51",
+"21",
+"1",
+"7",
+"1",
+"3",
+"2",
+"0",
+"0",
+"0",
+"0.0",
+"2",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "5229146",
+"uid": "s:70~l:90~a:5229146",
+"guid": "7fd36cdd-8864-3209-956b-c1387a387cfc",
+"lastName": "Protas",
+"displayName": "Ilya Protas",
+"shortName": "I. Protas",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5229146",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/5229146.png",
+"alt": "Ilya Protas"
+},
+"jersey": "62",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/2?lang=en&region=us",
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"1",
+"1",
+"0",
+"1",
+"20:28",
+"3:49",
+"0:00",
+"16:39",
+"22",
+"0",
+"7",
+"2",
+"2",
+"0",
+"0",
+"0",
+"3",
+"0.0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4697783",
+"uid": "s:70~l:90~a:4697783",
+"guid": "cf7f0426-9d39-3c77-bead-466d4bc192e0",
+"lastName": "Sourdif",
+"displayName": "Justin Sourdif",
+"shortName": "J. Sourdif",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4697783",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4697783.png",
+"alt": "Justin Sourdif"
+},
+"jersey": "34",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/3?lang=en&region=us",
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"1",
+"0",
+"0",
+"-1",
+"11:41",
+"0:00",
+"0:00",
+"11:41",
+"14",
+"0",
+"5",
+"0",
+"0",
+"0",
+"0",
+"2",
+"4",
+"33.3",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "3899933",
+"uid": "s:70~l:90~a:3899933",
+"guid": "d152f15e-c8d0-c661-0cbf-785770a4a0b9",
+"lastName": "Strome",
+"displayName": "Dylan Strome",
+"shortName": "D. Strome",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3899933",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/3899933.png",
+"alt": "Dylan Strome"
+},
+"jersey": "17",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"0",
+"1",
+"-1",
+"14:34",
+"1:38",
+"0:00",
+"12:56",
+"18",
+"0",
+"8",
+"0",
+"1",
+"0",
+"0",
+"8",
+"7",
+"53.3",
+"2",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "3114766",
+"uid": "s:70~l:90~a:3114766",
+"guid": "93e96bec-1f01-9f7c-5643-21b32f4fdf6d",
+"lastName": "Tuch",
+"displayName": "Alex Tuch",
+"shortName": "A. Tuch",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3114766",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/3114766.png",
+"alt": "Alex Tuch"
+},
+"jersey": "89",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/3?lang=en&region=us",
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"1",
+"2",
+"1",
+"21:33",
+"3:49",
+"1:18",
+"16:26",
+"23",
+"1",
+"20",
+"0",
+"5",
+"0",
+"0",
+"1",
+"6",
+"14.3",
+"2",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "2970615",
+"uid": "s:70~l:90~a:2970615",
+"guid": "ba9da80a-e6e1-15b6-18a4-c6c75ac5877d",
+"lastName": "Wilson",
+"displayName": "Tom Wilson",
+"shortName": "T. Wilson",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/2970615",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/2970615.png",
+"alt": "Tom Wilson"
+},
+"jersey": "43",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/3?lang=en&region=us",
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"1",
+"2",
+"0",
+"2",
+"17:03",
+"1:23",
+"1:13",
+"14:27",
+"21",
+"0",
+"5",
+"1",
+"1",
+"1",
+"0",
+"0",
+"0",
+"0.0",
+"1",
+"0",
+"0"
+]
+}
+]
 },
 {
 "name": "defenses",
-"keys": [],
-"labels": [],
-"descriptions": [],
-"athletes": []
+"keys": [
+"blockedShots",
+"hits",
+"takeaways",
+"plusMinus",
+"timeOnIce",
+"powerPlayTimeOnIce",
+"shortHandedTimeOnIce",
+"evenStrengthTimeOnIce",
+"shifts",
+"goals",
+"ytdGoals",
+"assists",
+"shotsTotal",
+"shotsMissed",
+"shootoutGoals",
+"faceoffsWon",
+"faceoffsLost",
+"faceoffPercent",
+"giveaways",
+"penalties",
+"penaltyMinutes"
+],
+"labels": [
+"BS",
+"HT",
+"TK",
+"+/-",
+"TOI",
+"PPTOI",
+"SHTOI",
+"ESTOI",
+"SHFT",
+"G",
+"YTDG",
+"A",
+"S",
+"SM",
+"SOG",
+"FW",
+"FL",
+"FO%",
+"GV",
+"PN",
+"PIM"
+],
+"descriptions": [
+"Total shots blocked.",
+"Total hits.",
+"Total takeaways.",
+"Plus/Minus Rating",
+"Total time on ice.",
+"Total power play time on ice.",
+"Total short handed time on ice.",
+"Total even strength time on ice.",
+"Total shifts.",
+"Total goals scored.",
+"Year to date goals/",
+"Total goal assists.",
+"Total shots.",
+"Total missed shots.",
+"Total shootout goals.",
+"Total faceoffs won.",
+"Total faceoffs lost.",
+"Percentage of faceoffs won.",
+"Total giveaways.",
+"Total number of penalties.",
+"Total penalty minutes."
+],
+"athletes": [
+{
+"athlete": {
+"id": "4024950",
+"uid": "s:70~l:90~a:4024950",
+"guid": "898a2771-9886-d953-8e88-c95250f23a81",
+"lastName": "Chychrun",
+"displayName": "Jakob Chychrun",
+"shortName": "J. Chychrun",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4024950",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4024950.png",
+"alt": "Jakob Chychrun"
+},
+"jersey": "6",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"2",
+"1",
+"1",
+"-1",
+"20:38",
+"1:22",
+"0:00",
+"19:16",
+"22",
+"0",
+"4",
+"0",
+"3",
+"0",
+"0",
+"0",
+"0",
+"0.0",
+"3",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4392260",
+"uid": "s:70~l:90~a:4392260",
+"guid": "6ea2c385-650a-3c92-b98f-0e1a2ccebcc8",
+"lastName": "Desharnais",
+"displayName": "Vincent Desharnais",
+"shortName": "V. Desharnais",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4392260",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4392260.png",
+"alt": "Vincent Desharnais"
+},
+"jersey": "73",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"4",
+"0",
+"0",
+"14:38",
+"0:00",
+"1:02",
+"13:36",
+"19",
+"0",
+"0",
+"0",
+"1",
+"0",
+"0",
+"0",
+"0",
+"0.0",
+"1",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4378677",
+"uid": "s:70~l:90~a:4378677",
+"guid": "b69f4e8b-7041-e9ce-165a-ea0b362be356",
+"lastName": "Fehervary",
+"displayName": "Martin Fehervary",
+"shortName": "M. Fehervary",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4378677",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4378677.png",
+"alt": "Martin Fehervary"
+},
+"jersey": "42",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"1",
+"6",
+"0",
+"2",
+"20:03",
+"0:01",
+"0:59",
+"19:03",
+"21",
+"0",
+"0",
+"1",
+"4",
+"0",
+"0",
+"0",
+"0",
+"0.0",
+"1",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "5216918",
+"uid": "s:70~l:90~a:5216918",
+"guid": "6e250bde-a11d-3269-8cea-17544f06d068",
+"lastName": "Hutson",
+"displayName": "Cole Hutson",
+"shortName": "C. Hutson",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5216918",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/5216918.png",
+"alt": "Cole Hutson"
+},
+"jersey": "44",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"2",
+"2",
+"1",
+"20:54",
+"4:04",
+"0:00",
+"16:50",
+"21",
+"0",
+"14",
+"1",
+"3",
+"1",
+"0",
+"0",
+"0",
+"0.0",
+"1",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "3942924",
+"uid": "s:70~l:90~a:3942924",
+"guid": "d4586dc8-e17f-6c3a-f15a-a500f6f56e4f",
+"lastName": "Roy",
+"displayName": "Matt Roy",
+"shortName": "M. Roy",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3942924",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/3942924.png",
+"alt": "Matt Roy"
+},
+"jersey": "3",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"3",
+"4",
+"0",
+"0",
+"19:14",
+"0:00",
+"0:57",
+"18:17",
+"20",
+"0",
+"3",
+"0",
+"2",
+"1",
+"0",
+"0",
+"0",
+"0.0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4352803",
+"uid": "s:70~l:90~a:4352803",
+"guid": "6f01887e-3563-9fb3-9641-1719a86e4bff",
+"lastName": "Sandin",
+"displayName": "Rasmus Sandin",
+"shortName": "R. Sandin",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4352803",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4352803.png",
+"alt": "Rasmus Sandin"
+},
+"jersey": "38",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"1",
+"0",
+"0",
+"19:10",
+"0:01",
+"1:02",
+"18:07",
+"20",
+"0",
+"2",
+"0",
+"0",
+"1",
+"0",
+"0",
+"0",
+"0.0",
+"1",
+"0",
+"0"
+]
+}
+]
 },
 {
 "name": "skaters",
-"keys": [],
-"labels": [],
-"descriptions": [],
+"keys": [
+"blockedShots",
+"hits",
+"takeaways",
+"plusMinus",
+"timeOnIce",
+"powerPlayTimeOnIce",
+"shortHandedTimeOnIce",
+"evenStrengthTimeOnIce",
+"shifts",
+"goals",
+"ytdGoals",
+"assists",
+"shotsTotal",
+"shotsMissed",
+"shootoutGoals",
+"faceoffsWon",
+"faceoffsLost",
+"faceoffPercent",
+"giveaways",
+"penalties",
+"penaltyMinutes"
+],
+"labels": [
+"BS",
+"HT",
+"TK",
+"+/-",
+"TOI",
+"PPTOI",
+"SHTOI",
+"ESTOI",
+"SHFT",
+"G",
+"YTDG",
+"A",
+"S",
+"SM",
+"SOG",
+"FW",
+"FL",
+"FO%",
+"GV",
+"PN",
+"PIM"
+],
+"descriptions": [
+"Total shots blocked.",
+"Total hits.",
+"Total takeaways.",
+"Plus/Minus Rating",
+"Total time on ice.",
+"Total power play time on ice.",
+"Total short handed time on ice.",
+"Total even strength time on ice.",
+"Total shifts.",
+"Total goals scored.",
+"Year to date goals/",
+"Total goal assists.",
+"Total shots.",
+"Total missed shots.",
+"Total shootout goals.",
+"Total faceoffs won.",
+"Total faceoffs lost.",
+"Percentage of faceoffs won.",
+"Total giveaways.",
+"Total number of penalties.",
+"Total penalty minutes."
+],
 "athletes": []
 },
 {
 "name": "goalies",
-"keys": [],
-"labels": [],
-"descriptions": [],
-"athletes": []
+"keys": [
+"goalsAgainst",
+"shotsAgainst",
+"shootoutSaves",
+"shootoutShotsAgainst",
+"saves",
+"savePct",
+"evenStrengthSaves",
+"powerPlaySaves",
+"shortHandedSaves",
+"timeOnIce",
+"ytdGoals",
+"penaltyMinutes"
+],
+"labels": [
+"GA",
+"SA",
+"SOS",
+"SOSA",
+"SV",
+"SV%",
+"ESSV",
+"PPSV",
+"SHSV",
+"TOI",
+"YTDG",
+"PIM"
+],
+"descriptions": [
+"Total goals against.",
+"Total shots against.",
+"Total shootout saves.",
+"Total shootout shots against.",
+"Total saves.",
+"Percentage of shots saved.",
+"Saves made at even strength.",
+"Saves made while in a power play.",
+"Saves made while shorthanded",
+"Total time on ice.",
+"Year to date goals/",
+"Total penalty minutes."
+],
+"athletes": [
+{
+"athlete": {
+"id": "4272888",
+"uid": "s:70~l:90~a:4272888",
+"guid": "9a228bb1-a952-2dbc-3f17-56ef8faf950b",
+"lastName": "Thompson",
+"displayName": "Logan Thompson",
+"shortName": "L. Thompson",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4272888",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4272888.png",
+"alt": "Logan Thompson"
+},
+"jersey": "48",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/5?lang=en&region=us",
+"id": "5",
+"name": "Goaltender",
+"displayName": "Goaltender",
+"abbreviation": "G",
+"leaf": false
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"2",
+"20",
+"0",
+"0",
+"18",
+".900",
+"17",
+"0",
+"1",
+"59:19",
+"0",
+"0"
+]
+}
+]
 }
 ],
 "displayOrder": 1
 },
 {
 "team": {
-"id": "29",
-"uid": "s:70~l:90~t:29",
-"slug": "columbus-blue-jackets",
-"location": "Columbus",
-"name": "Blue Jackets",
-"abbreviation": "CBJ",
-"displayName": "Columbus Blue Jackets",
-"shortDisplayName": "Blue Jackets",
-"color": "002d62",
-"alternateColor": "e31937",
-"logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
+"id": "12",
+"uid": "s:70~l:90~t:12",
+"slug": "new-york-islanders",
+"location": "New York",
+"name": "Islanders",
+"abbreviation": "NYI",
+"displayName": "New York Islanders",
+"shortDisplayName": "Islanders",
+"color": "00529b",
+"alternateColor": "f47d31",
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
 },
 "statistics": [
 {
 "name": "forwards",
-"keys": [],
-"labels": [],
-"descriptions": [],
-"athletes": []
+"keys": [
+"blockedShots",
+"hits",
+"takeaways",
+"plusMinus",
+"timeOnIce",
+"powerPlayTimeOnIce",
+"shortHandedTimeOnIce",
+"evenStrengthTimeOnIce",
+"shifts",
+"goals",
+"ytdGoals",
+"assists",
+"shotsTotal",
+"shotsMissed",
+"shootoutGoals",
+"faceoffsWon",
+"faceoffsLost",
+"faceoffPercent",
+"giveaways",
+"penalties",
+"penaltyMinutes"
+],
+"labels": [
+"BS",
+"HT",
+"TK",
+"+/-",
+"TOI",
+"PPTOI",
+"SHTOI",
+"ESTOI",
+"SHFT",
+"G",
+"YTDG",
+"A",
+"S",
+"SM",
+"SOG",
+"FW",
+"FL",
+"FO%",
+"GV",
+"PN",
+"PIM"
+],
+"descriptions": [
+"Total shots blocked.",
+"Total hits.",
+"Total takeaways.",
+"Plus/Minus Rating",
+"Total time on ice.",
+"Total power play time on ice.",
+"Total short handed time on ice.",
+"Total even strength time on ice.",
+"Total shifts.",
+"Total goals scored.",
+"Year to date goals/",
+"Total goal assists.",
+"Total shots.",
+"Total missed shots.",
+"Total shootout goals.",
+"Total faceoffs won.",
+"Total faceoffs lost.",
+"Percentage of faceoffs won.",
+"Total giveaways.",
+"Total number of penalties.",
+"Total penalty minutes."
+],
+"athletes": [
+{
+"athlete": {
+"id": "3899946",
+"uid": "s:70~l:90~a:3899946",
+"guid": "e8b80c09-798e-7e51-7e6b-f7ec54414632",
+"lastName": "Barzal",
+"displayName": "Mathew Barzal",
+"shortName": "M. Barzal",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3899946",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/3899946.png",
+"alt": "Mathew Barzal"
+},
+"jersey": "13",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"1",
+"1",
+"0",
+"-1",
+"17:56",
+"1:13",
+"0:00",
+"16:43",
+"22",
+"0",
+"4",
+"0",
+"0",
+"1",
+"0",
+"2",
+"4",
+"33.3",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "5262",
+"uid": "s:70~l:90~a:5262",
+"guid": "2c528dae-1bbd-4ba5-c620-88e90bcec6c0",
+"lastName": "Cizikas",
+"displayName": "Casey Cizikas",
+"shortName": "C. Cizikas",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5262",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/5262.png",
+"alt": "Casey Cizikas"
+},
+"jersey": "53",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"2",
+"3",
+"0",
+"1",
+"15:57",
+"0:00",
+"1:49",
+"14:08",
+"22",
+"0",
+"2",
+"0",
+"0",
+"1",
+"0",
+"6",
+"1",
+"85.7",
+"0",
+"1",
+"2"
+]
+},
+{
+"athlete": {
+"id": "5291952",
+"uid": "s:70~l:90~a:5291952",
+"guid": "7deb2e76-5cf9-3cea-ae20-84ef8dd7f5b7",
+"lastName": "Eklund",
+"displayName": "Victor Eklund",
+"shortName": "V. Eklund",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5291952",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/5291952.png",
+"alt": "Victor Eklund"
+},
+"jersey": "38",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/3?lang=en&region=us",
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"0",
+"0",
+"0",
+"5:16",
+"0:00",
+"0:00",
+"5:16",
+"6",
+"0",
+"9",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0.0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "3151763",
+"uid": "s:70~l:90~a:3151763",
+"guid": "7526e290-3333-6948-4d71-e72f2d39df42",
+"lastName": "Engvall",
+"displayName": "Pierre Engvall",
+"shortName": "P. Engvall",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3151763",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/3151763.png",
+"alt": "Pierre Engvall"
+},
+"jersey": "18",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/2?lang=en&region=us",
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"1",
+"0",
+"0",
+"7:56",
+"0:00",
+"0:00",
+"7:56",
+"11",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0.0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "5188344",
+"uid": "s:70~l:90~a:5188344",
+"guid": "31c54694-d85c-39df-b330-d48c9ab01c05",
+"lastName": "Finley",
+"displayName": "Quinn Finley",
+"shortName": "Q. Finley",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5188344",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/5188344.png",
+"alt": "Quinn Finley"
+},
+"jersey": "12",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/3?lang=en&region=us",
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"1",
+"0",
+"1",
+"15:46",
+"1:04",
+"0:01",
+"14:41",
+"20",
+"0",
+"4",
+"0",
+"1",
+"1",
+"0",
+"0",
+"0",
+"0.0",
+"1",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4697447",
+"uid": "s:70~l:90~a:4697447",
+"guid": "61ce231d-f988-35de-9c40-e6c3a17acb9b",
+"lastName": "Heineman",
+"displayName": "Emil Heineman",
+"shortName": "E. Heineman",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4697447",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4697447.png",
+"alt": "Emil Heineman"
+},
+"jersey": "51",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/2?lang=en&region=us",
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"1",
+"0",
+"0",
+"19:45",
+"1:04",
+"1:58",
+"16:43",
+"24",
+"1",
+"6",
+"0",
+"1",
+"4",
+"0",
+"0",
+"2",
+"0.0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4565244",
+"uid": "s:70~l:90~a:4565244",
+"guid": "91749fc2-fee3-43fa-dacc-ce52322b1d96",
+"lastName": "Holmstrom",
+"displayName": "Simon Holmstrom",
+"shortName": "S. Holmstrom",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4565244",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4565244.png",
+"alt": "Simon Holmstrom"
+},
+"jersey": "92",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/3?lang=en&region=us",
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"0",
+"0",
+"-2",
+"17:25",
+"0:56",
+"2:17",
+"14:12",
+"25",
+"0",
+"13",
+"0",
+"1",
+"0",
+"0",
+"0",
+"0",
+"0.0",
+"2",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4393199",
+"uid": "s:70~l:90~a:4393199",
+"guid": "bcdf434a-9803-b9d6-a7f1-fcefd751abfc",
+"lastName": "MacLean",
+"displayName": "Kyle MacLean",
+"shortName": "K. MacLean",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4393199",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4393199.png",
+"alt": "Kyle MacLean"
+},
+"jersey": "32",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"1",
+"3",
+"0",
+"0",
+"10:47",
+"0:00",
+"1:13",
+"9:34",
+"13",
+"0",
+"2",
+"0",
+"0",
+"0",
+"0",
+"1",
+"3",
+"25.0",
+"1",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4587580",
+"uid": "s:70~l:90~a:4587580",
+"guid": "51b89335-0f91-c633-fe16-f1b1ee170336",
+"lastName": "Maccelli",
+"displayName": "Matias Maccelli",
+"shortName": "M. Maccelli",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4587580",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4587580.png",
+"alt": "Matias Maccelli"
+},
+"jersey": "63",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/2?lang=en&region=us",
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"3",
+"0",
+"-1",
+"15:47",
+"0:57",
+"0:00",
+"14:50",
+"20",
+"0",
+"5",
+"0",
+"0",
+"2",
+"0",
+"0",
+"0",
+"0.0",
+"2",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "2593131",
+"uid": "s:70~l:90~a:2593131",
+"guid": "61a52cc3-4c9e-10b0-5bd3-2bc21007cf15",
+"lastName": "Pageau",
+"displayName": "Jean-Gabriel Pageau",
+"shortName": "J. Pageau",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/2593131",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/2593131.png",
+"alt": "Jean-Gabriel Pageau"
+},
+"jersey": "44",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"3",
+"1",
+"1",
+"-2",
+"17:42",
+"0:42",
+"3:37",
+"13:23",
+"26",
+"1",
+"5",
+"0",
+"5",
+"0",
+"0",
+"12",
+"5",
+"70.6",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "2590389",
+"uid": "s:70~l:90~a:2590389",
+"guid": "45ba879b-c96a-33b3-1bfb-9b0e42a444f5",
+"lastName": "Palat",
+"displayName": "Ondrej Palat",
+"shortName": "O. Palat",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/2590389",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/2590389.png",
+"alt": "Ondrej Palat"
+},
+"jersey": "81",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/2?lang=en&region=us",
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"1",
+"0",
+"-1",
+"16:44",
+"1:03",
+"0:00",
+"15:41",
+"22",
+"0",
+"5",
+"0",
+"1",
+"1",
+"0",
+"2",
+"1",
+"66.7",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "5219",
+"uid": "s:70~l:90~a:5219",
+"guid": "d5f03dfd-b5ab-1b8c-c0cf-97b9ed6c9d63",
+"lastName": "Schenn",
+"displayName": "Brayden Schenn",
+"shortName": "B. Schenn",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5219",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/5219.png",
+"alt": "Brayden Schenn"
+},
+"jersey": "10",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"2",
+"0",
+"0",
+"16:55",
+"0:47",
+"0:00",
+"16:08",
+"22",
+"0",
+"8",
+"1",
+"2",
+"1",
+"0",
+"8",
+"5",
+"61.5",
+"2",
+"0",
+"0"
+]
+}
+]
 },
 {
 "name": "defenses",
-"keys": [],
-"labels": [],
-"descriptions": [],
-"athletes": []
+"keys": [
+"blockedShots",
+"hits",
+"takeaways",
+"plusMinus",
+"timeOnIce",
+"powerPlayTimeOnIce",
+"shortHandedTimeOnIce",
+"evenStrengthTimeOnIce",
+"shifts",
+"goals",
+"ytdGoals",
+"assists",
+"shotsTotal",
+"shotsMissed",
+"shootoutGoals",
+"faceoffsWon",
+"faceoffsLost",
+"faceoffPercent",
+"giveaways",
+"penalties",
+"penaltyMinutes"
+],
+"labels": [
+"BS",
+"HT",
+"TK",
+"+/-",
+"TOI",
+"PPTOI",
+"SHTOI",
+"ESTOI",
+"SHFT",
+"G",
+"YTDG",
+"A",
+"S",
+"SM",
+"SOG",
+"FW",
+"FL",
+"FO%",
+"GV",
+"PN",
+"PIM"
+],
+"descriptions": [
+"Total shots blocked.",
+"Total hits.",
+"Total takeaways.",
+"Plus/Minus Rating",
+"Total time on ice.",
+"Total power play time on ice.",
+"Total short handed time on ice.",
+"Total even strength time on ice.",
+"Total shifts.",
+"Total goals scored.",
+"Year to date goals/",
+"Total goal assists.",
+"Total shots.",
+"Total missed shots.",
+"Total shootout goals.",
+"Total faceoffs won.",
+"Total faceoffs lost.",
+"Percentage of faceoffs won.",
+"Total giveaways.",
+"Total number of penalties.",
+"Total penalty minutes."
+],
+"athletes": [
+{
+"athlete": {
+"id": "3571762",
+"uid": "s:70~l:90~a:3571762",
+"guid": "689628c4-c53f-7f9d-c7e4-e28c53d6e19b",
+"lastName": "Hutton",
+"displayName": "Ben Hutton",
+"shortName": "B. Hutton",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3571762",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/3571762.png",
+"alt": "Ben Hutton"
+},
+"jersey": "71",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"0",
+"0",
+"0",
+"0",
+"3:00",
+"0:00",
+"0:00",
+"3:00",
+"5",
+"0",
+"2",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0.0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "2563069",
+"uid": "s:70~l:90~a:2563069",
+"guid": "4c76716f-cc1c-9e06-c5a4-24e1b9ff1ecc",
+"lastName": "Mayfield",
+"displayName": "Scott Mayfield",
+"shortName": "S. Mayfield",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/2563069",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/2563069.png",
+"alt": "Scott Mayfield"
+},
+"jersey": "24",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"1",
+"1",
+"0",
+"0",
+"22:09",
+"0:00",
+"2:39",
+"19:30",
+"27",
+"0",
+"0",
+"1",
+"0",
+"1",
+"0",
+"0",
+"0",
+"0.0",
+"3",
+"1",
+"2"
+]
+},
+{
+"athlete": {
+"id": "3069621",
+"uid": "s:70~l:90~a:3069621",
+"guid": "0722008a-3563-77ee-3ef9-885c2657d1ff",
+"lastName": "Pelech",
+"displayName": "Adam Pelech",
+"shortName": "A. Pelech",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3069621",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/3069621.png",
+"alt": "Adam Pelech"
+},
+"jersey": "3",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"2",
+"0",
+"1",
+"0",
+"27:03",
+"0:00",
+"5:07",
+"21:56",
+"30",
+"0",
+"2",
+"1",
+"2",
+"0",
+"0",
+"0",
+"0",
+"0.0",
+"2",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "3042019",
+"uid": "s:70~l:90~a:3042019",
+"guid": "cea85c1f-4f16-bb96-75da-f7e454c55f82",
+"lastName": "Pulock",
+"displayName": "Ryan Pulock",
+"shortName": "R. Pulock",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3042019",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/3042019.png",
+"alt": "Ryan Pulock"
+},
+"jersey": "6",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"2",
+"1",
+"0",
+"0",
+"6:34",
+"0:00",
+"1:34",
+"5:00",
+"9",
+"0",
+"0",
+"0",
+"2",
+"0",
+"0",
+"0",
+"0",
+"0.0",
+"0",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "5291933",
+"uid": "s:70~l:90~a:5291933",
+"guid": "d6f93475-4449-3b08-9eb7-576170d0e60f",
+"lastName": "Schaefer",
+"displayName": "Matthew Schaefer",
+"shortName": "M. Schaefer",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5291933",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/5291933.png",
+"alt": "Matthew Schaefer"
+},
+"jersey": "48",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"5",
+"1",
+"0",
+"-1",
+"29:38",
+"2:00",
+"0:01",
+"27:37",
+"32",
+"0",
+"13",
+"1",
+"4",
+"3",
+"0",
+"0",
+"0",
+"0.0",
+"1",
+"0",
+"0"
+]
+},
+{
+"athlete": {
+"id": "4024968",
+"uid": "s:70~l:90~a:4024968",
+"guid": "0b3cae2e-3259-b396-6996-8b7f599f18e0",
+"lastName": "Stanley",
+"displayName": "Logan Stanley",
+"shortName": "L. Stanley",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4024968",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/4024968.png",
+"alt": "Logan Stanley"
+},
+"jersey": "8",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true,
+"parent": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+}
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"1",
+"0",
+"1",
+"0",
+"28:39",
+"0:14",
+"1:32",
+"26:53",
+"32",
+"0",
+"1",
+"0",
+"1",
+"2",
+"0",
+"0",
+"0",
+"0.0",
+"2",
+"1",
+"2"
+]
+}
+]
 },
 {
 "name": "skaters",
-"keys": [],
-"labels": [],
-"descriptions": [],
+"keys": [
+"blockedShots",
+"hits",
+"takeaways",
+"plusMinus",
+"timeOnIce",
+"powerPlayTimeOnIce",
+"shortHandedTimeOnIce",
+"evenStrengthTimeOnIce",
+"shifts",
+"goals",
+"ytdGoals",
+"assists",
+"shotsTotal",
+"shotsMissed",
+"shootoutGoals",
+"faceoffsWon",
+"faceoffsLost",
+"faceoffPercent",
+"giveaways",
+"penalties",
+"penaltyMinutes"
+],
+"labels": [
+"BS",
+"HT",
+"TK",
+"+/-",
+"TOI",
+"PPTOI",
+"SHTOI",
+"ESTOI",
+"SHFT",
+"G",
+"YTDG",
+"A",
+"S",
+"SM",
+"SOG",
+"FW",
+"FL",
+"FO%",
+"GV",
+"PN",
+"PIM"
+],
+"descriptions": [
+"Total shots blocked.",
+"Total hits.",
+"Total takeaways.",
+"Plus/Minus Rating",
+"Total time on ice.",
+"Total power play time on ice.",
+"Total short handed time on ice.",
+"Total even strength time on ice.",
+"Total shifts.",
+"Total goals scored.",
+"Year to date goals/",
+"Total goal assists.",
+"Total shots.",
+"Total missed shots.",
+"Total shootout goals.",
+"Total faceoffs won.",
+"Total faceoffs lost.",
+"Percentage of faceoffs won.",
+"Total giveaways.",
+"Total number of penalties.",
+"Total penalty minutes."
+],
 "athletes": []
 },
 {
 "name": "goalies",
-"keys": [],
-"labels": [],
-"descriptions": [],
-"athletes": []
+"keys": [
+"goalsAgainst",
+"shotsAgainst",
+"shootoutSaves",
+"shootoutShotsAgainst",
+"saves",
+"savePct",
+"evenStrengthSaves",
+"powerPlaySaves",
+"shortHandedSaves",
+"timeOnIce",
+"ytdGoals",
+"penaltyMinutes"
+],
+"labels": [
+"GA",
+"SA",
+"SOS",
+"SOSA",
+"SV",
+"SV%",
+"ESSV",
+"PPSV",
+"SHSV",
+"TOI",
+"YTDG",
+"PIM"
+],
+"descriptions": [
+"Total goals against.",
+"Total shots against.",
+"Total shootout saves.",
+"Total shootout shots against.",
+"Total saves.",
+"Percentage of shots saved.",
+"Saves made at even strength.",
+"Saves made while in a power play.",
+"Saves made while shorthanded",
+"Total time on ice.",
+"Year to date goals/",
+"Total penalty minutes."
+],
+"athletes": [
+{
+"athlete": {
+"id": "3151981",
+"uid": "s:70~l:90~a:3151981",
+"guid": "ed1de984-6890-c049-c09a-bff41ae18157",
+"lastName": "Sorokin",
+"displayName": "Ilya Sorokin",
+"shortName": "I. Sorokin",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3151981",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/nhl/players/full/3151981.png",
+"alt": "Ilya Sorokin"
+},
+"jersey": "30",
+"position": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/5?lang=en&region=us",
+"id": "5",
+"name": "Goaltender",
+"displayName": "Goaltender",
+"abbreviation": "G",
+"leaf": false
+},
+"active": true,
+"scratched": false
+},
+"stats": [
+"3",
+"38",
+"0",
+"0",
+"35",
+".921",
+"29",
+"5",
+"1",
+"59:34",
+"0",
+"0"
+]
+}
+]
 }
 ],
 "displayOrder": 2
